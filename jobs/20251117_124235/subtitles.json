@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.429,
+    "text": "I'm obsessed with the new portable power bank from Anker!",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 3.429,
+    "end": 7.202,
+    "text": "It's compact, lightweight, and charges my phone up to 3 times.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 7.202,
+    "end": 9.259,
+    "text": "The 20,000mAh battery life is insane.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 9.259,
+    "end": 13.031,
+    "text": "I've taken it on the go and it's been a lifesaver.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 13.031,
+    "end": 13.717,
+    "text": "Highly recommend!",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "main_theme": "product",
+  "sub_theme": "mobile",
+  "language": "english",
+  "length_mode": "long",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "The Samsung S24 is a powerhouse of a smartphone, boasting an impressive 6.8-inch Dynamic AMOLED display and a long-lasting 5000mAh battery. But how does it perform in real-world usage? I've been putting it through its paces for the past week, and I'm excited to share my thoughts with you. From the sleek design to the seamless performance, I'll cover it all in this in-depth review.",
+  "scenes": [
+    "unboxing",
+    "design",
+    "performance",
+    "camera",
+    "battery"
+  ],
+  "title": "Samsung S24 Review: A Powerhouse in Your Hand",
+  "cta": "Get your Samsung S24 now and experience the future of smartphones!",
+  "visuals": {
+    "unboxing": [
+      "hands unboxing new smartphone on table closeup",
+      "unboxing small tech gadget on desk",
+      "person unboxing phone on couch",
+      "hands holding new smartphone box",
+      "unboxing smartphone on coffee table",
+      "person unboxing phone on bed",
+      "hands unboxing tech gadget on floor",
+      "unboxing new phone on nightstand",
+      "person unboxing smartphone on desk",
+      "hands unboxing small device on table"
+    ],
+    "design": [
+      "hands holding new smartphone closeup",
+      "person holding phone on hand",
+      "new smartphone on table closeup",
+      "hands showing phone design",
+      "person showing phone to friend",
+      "new phone on desk closeup",
+      "hands holding phone on couch",
+      "person holding phone on bed",
+      "new smartphone on coffee table closeup",
+      "hands showing phone features"
+    ],
+    "performance": [
+      "person using phone on couch",
+      "hands typing on phone screen",
+      "new smartphone on desk in use",
+      "person gaming on phone",
+      "hands using phone on bed",
+      "new phone on coffee table in use",
+      "person browsing phone",
+      "hands using phone on floor",
+      "new smartphone on nightstand in use",
+      "person using phone on desk"
+    ],
+    "camera": [
+      "person taking photo with phone",
+      "hands holding phone camera closeup",
+      "new smartphone camera on table",
+      "person taking selfie with phone",
+      "hands using phone camera",
+      "new phone camera on desk",
+      "person taking photo of landscape with phone",
+      "hands holding phone camera on couch",
+      "person taking close-up photo with phone",
+      "new smartphone camera on coffee table"
+    ],
+    "battery": [
+      "person charging phone on couch",
+      "hands holding phone charger closeup",
+      "new smartphone on desk charging",
+      "person checking phone battery",
+      "hands using phone on bed with charger",
+      "new phone on coffee table charging",
+      "person charging phone on nightstand",
+      "hands holding phone charger on floor",
+      "person checking phone battery on desk",
+      "new smartphone on table charging"
+    ]
+  },
+  "raw_model_response": {
+    "story": "The Samsung S24 is a powerhouse of a smartphone, boasting an impressive 6.8-inch Dynamic AMOLED display and a long-lasting 5000mAh battery. But how does it perform in real-world usage? I've been putting it through its paces for the past week, and I'm excited to share my thoughts with you. From the sleek design to the seamless performance, I'll cover it all in this in-depth review.",
+    "scenes": [
+      "unboxing",
+      "design",
+      "performance",
+      "camera",
+      "battery"
+    ],
+    "title": "Samsung S24 Review: A Powerhouse in Your Hand",
+    "cta": "Get your Samsung S24 now and experience the future of smartphones!",
+    "visuals": {
+      "unboxing": [
+        "hands unboxing new smartphone on table closeup",
+        "unboxing small tech gadget on desk",
+        "person unboxing phone on couch",
+        "hands holding new smartphone box",
+        "unboxing smartphone on coffee table",
+        "person unboxing phone on bed",
+        "hands unboxing tech gadget on floor",
+        "unboxing new phone on nightstand",
+        "person unboxing smartphone on desk",
+        "hands unboxing small device on table"
+      ],
+      "design": [
+        "hands holding new smartphone closeup",
+        "person holding phone on hand",
+        "new smartphone on table closeup",
+        "hands showing phone design",
+        "person showing phone to friend",
+        "new phone on desk closeup",
+        "hands holding phone on couch",
+        "person holding phone on bed",
+        "new smartphone on coffee table closeup",
+        "hands showing phone features"
+      ],
+      "performance": [
+        "person using phone on couch",
+        "hands typing on phone screen",
+        "new smartphone on desk in use",
+        "person gaming on phone",
+        "hands using phone on bed",
+        "new phone on coffee table in use",
+        "person browsing phone",
+        "hands using phone on floor",
+        "new smartphone on nightstand in use",
+        "person using phone on desk"
+      ],
+      "camera": [
+        "person taking photo with phone",
+        "hands holding phone camera closeup",
+        "new smartphone camera on table",
+        "person taking selfie with phone",
+        "hands using phone camera",
+        "new phone camera on desk",
+        "person taking photo of landscape with phone",
+        "hands holding phone camera on couch",
+        "person taking close-up photo with phone",
+        "new smartphone camera on coffee table"
+      ],
+      "battery": [
+        "person charging phone on couch",
+        "hands holding phone charger closeup",
+        "new smartphone on desk charging",
+        "person checking phone battery",
+        "hands using phone on bed with charger",
+        "new phone on coffee table charging",
+        "person charging phone on nightstand",
+        "hands holding phone charger on floor",
+        "person checking phone battery on desk",
+        "new smartphone on table charging"
+      ]
+    },
+    "main_theme": "product",
+    "sub_theme": "mobile",
+    "language": "english",
+    "length_mode": "long",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-17T15:20:06.821339Z"
+}

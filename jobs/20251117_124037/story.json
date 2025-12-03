@@ -1,0 +1,23 @@
+{
+  "theme": "Tell me a story for for a 1 full paragraph about javascript",
+  "model": "llama-3.1-8b-instant",
+  "story": "As the sun set over the ocean, a young girl named Lily discovered a hidden cave behind a waterfall. She had always been drawn to the water's edge, and now she had stumbled upon a secret world. The cave was filled with glittering crystals and a soft, ethereal glow.",
+  "scenes": [
+    "ocean",
+    "hidden",
+    "discovery"
+  ],
+  "title": "Lily's Secret World",
+  "cta": "Watch more stories on our channel!",
+  "raw_model_response": {
+    "story": "As the sun set over the ocean, a young girl named Lily discovered a hidden cave behind a waterfall. She had always been drawn to the water's edge, and now she had stumbled upon a secret world. The cave was filled with glittering crystals and a soft, ethereal glow.",
+    "scenes": [
+      "ocean",
+      "hidden",
+      "discovery"
+    ],
+    "title": "Lily's Secret World",
+    "cta": "Watch more stories on our channel!"
+  },
+  "created_at": "2025-11-17T12:40:38.055007Z"
+}

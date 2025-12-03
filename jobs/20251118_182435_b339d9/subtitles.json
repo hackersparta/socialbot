@@ -1,0 +1,34 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 3.234,
+    "text": "I've been using the Samsung S24 for a\nweek now",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 3.234,
+    "end": 8.525,
+    "text": "and I'm blown away by its crystal-clear\n4K display and lightning-fast charging.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 8.525,
+    "end": 9.325,
+    "text": "streaming",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 9.325,
+    "end": 10.383,
+    "text": "and everyday use.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

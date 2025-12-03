@@ -1,0 +1,140 @@
+{
+  "main_theme": "product",
+  "sub_theme": "",
+  "language": "english",
+  "length_mode": "short",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "I've been using the Samsung S24 for a week now, and I'm blown away by its crystal-clear 4K display and lightning-fast charging. It's perfect for gaming, streaming, and everyday use.",
+  "scenes": [
+    "unboxing",
+    "first-impressions",
+    "gaming",
+    "charging",
+    "lifestyle"
+  ],
+  "title": "Samsung S24 Review",
+  "cta": "Get yours now with 10% off using my affiliate link!",
+  "visuals": {
+    "unboxing": [
+      "hands unboxing Samsung S24 on table closeup",
+      "Samsung S24 box on table with hands reaching in",
+      "unboxing Samsung S24 with hands holding device",
+      "Samsung S24 on table with hands holding charging cable",
+      "hands holding Samsung S24 with box in background",
+      "Samsung S24 on table with hands unboxing accessories",
+      "hands unboxing Samsung S24 with excited expression",
+      "Samsung S24 box on table with hands opening"
+    ],
+    "first-impressions": [
+      "hands holding Samsung S24 with amazed expression",
+      "Samsung S24 on table with hands scrolling through interface",
+      "hands using Samsung S24 with happy expression",
+      "Samsung S24 on table with hands comparing to other devices",
+      "hands holding Samsung S24 with first impressions thoughts",
+      "Samsung S24 on table with hands taking selfies",
+      "hands using Samsung S24 with friends in background",
+      "Samsung S24 on table with hands showing off features"
+    ],
+    "gaming": [
+      "hands playing games on Samsung S24 closeup",
+      "Samsung S24 on table with hands gaming in dark room",
+      "hands using Samsung S24 with gaming headset",
+      "Samsung S24 on table with hands comparing to other gaming devices",
+      "hands playing games on Samsung S24 with friends in background",
+      "Samsung S24 on table with hands showing off gaming features",
+      "hands using Samsung S24 with gaming controller",
+      "Samsung S24 on table with hands playing games in bright light"
+    ],
+    "charging": [
+      "hands charging Samsung S24 on table closeup",
+      "Samsung S24 on table with hands charging in background",
+      "hands using Samsung S24 with charging cable",
+      "Samsung S24 on table with hands comparing charging speeds",
+      "hands charging Samsung S24 with other devices in background",
+      "Samsung S24 on table with hands showing off charging features",
+      "hands using Samsung S24 with power bank",
+      "Samsung S24 on table with hands charging in car"
+    ],
+    "lifestyle": [
+      "hands using Samsung S24 in daily life closeup",
+      "Samsung S24 on table with hands using in office",
+      "hands using Samsung S24 with friends in background",
+      "Samsung S24 on table with hands showing off features in public",
+      "hands using Samsung S24 with family in background",
+      "Samsung S24 on table with hands taking photos",
+      "hands using Samsung S24 with kids in background",
+      "Samsung S24 on table with hands showing off lifestyle features"
+    ]
+  },
+  "raw_model_response": {
+    "story": "I've been using the Samsung S24 for a week now, and I'm blown away by its crystal-clear 4K display and lightning-fast charging. It's perfect for gaming, streaming, and everyday use.",
+    "scenes": [
+      "unboxing",
+      "first-impressions",
+      "gaming",
+      "charging",
+      "lifestyle"
+    ],
+    "title": "Samsung S24 Review",
+    "cta": "Get yours now with 10% off using my affiliate link!",
+    "visuals": {
+      "unboxing": [
+        "hands unboxing Samsung S24 on table closeup",
+        "Samsung S24 box on table with hands reaching in",
+        "unboxing Samsung S24 with hands holding device",
+        "Samsung S24 on table with hands holding charging cable",
+        "hands holding Samsung S24 with box in background",
+        "Samsung S24 on table with hands unboxing accessories",
+        "hands unboxing Samsung S24 with excited expression",
+        "Samsung S24 box on table with hands opening"
+      ],
+      "first-impressions": [
+        "hands holding Samsung S24 with amazed expression",
+        "Samsung S24 on table with hands scrolling through interface",
+        "hands using Samsung S24 with happy expression",
+        "Samsung S24 on table with hands comparing to other devices",
+        "hands holding Samsung S24 with first impressions thoughts",
+        "Samsung S24 on table with hands taking selfies",
+        "hands using Samsung S24 with friends in background",
+        "Samsung S24 on table with hands showing off features"
+      ],
+      "gaming": [
+        "hands playing games on Samsung S24 closeup",
+        "Samsung S24 on table with hands gaming in dark room",
+        "hands using Samsung S24 with gaming headset",
+        "Samsung S24 on table with hands comparing to other gaming devices",
+        "hands playing games on Samsung S24 with friends in background",
+        "Samsung S24 on table with hands showing off gaming features",
+        "hands using Samsung S24 with gaming controller",
+        "Samsung S24 on table with hands playing games in bright light"
+      ],
+      "charging": [
+        "hands charging Samsung S24 on table closeup",
+        "Samsung S24 on table with hands charging in background",
+        "hands using Samsung S24 with charging cable",
+        "Samsung S24 on table with hands comparing charging speeds",
+        "hands charging Samsung S24 with other devices in background",
+        "Samsung S24 on table with hands showing off charging features",
+        "hands using Samsung S24 with power bank",
+        "Samsung S24 on table with hands charging in car"
+      ],
+      "lifestyle": [
+        "hands using Samsung S24 in daily life closeup",
+        "Samsung S24 on table with hands using in office",
+        "hands using Samsung S24 with friends in background",
+        "Samsung S24 on table with hands showing off features in public",
+        "hands using Samsung S24 with family in background",
+        "Samsung S24 on table with hands taking photos",
+        "hands using Samsung S24 with kids in background",
+        "Samsung S24 on table with hands showing off lifestyle features"
+      ]
+    },
+    "main_theme": "product",
+    "sub_theme": "mobile",
+    "language": "english",
+    "length_mode": "short",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-18T18:24:36.978508Z"
+}

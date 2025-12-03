@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 0.8,
+    "text": "Mars",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 0.8,
+    "end": 4.731,
+    "text": "the second smallest planet in our solar\nsystem",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 4.731,
+    "end": 13.084,
+    "text": "is a rocky world with a thin\natmosphere. It's about half the size of Earth Earth",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 13.084,
+    "end": 19.964,
+    "text": "orbit. Mars has polar ice caps and\nevidence of ancient rivers and lakes. Sc",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 4,
+    "start": 19.964,
+    "end": 22.912,
+    "text": "may have had a watery past",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 5,
+    "start": 22.912,
+    "end": 28.808,
+    "text": "with liquid water flowing on its\nsurface. This discovery has sparked inte",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.109,
+    "text": "As I lay in bed, I couldn't shake the feeling that something was watching me.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 4.109,
+    "end": 9.314,
+    "text": "It wasn't until I heard my own voice whisper 'goodnight' back to me that I realized I wasn't alone.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 9.314,
+    "end": 13.971,
+    "text": "The darkness seemed to coalesce into a presence, its cold breath on the back of my neck.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 13.971,
+    "end": 18.901,
+    "text": "I was paralyzed with fear as it leaned in close, its voice a chilling whisper in my ear.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  }
+]

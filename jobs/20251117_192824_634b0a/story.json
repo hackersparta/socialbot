@@ -1,0 +1,120 @@
+{
+  "main_theme": "product",
+  "sub_theme": "eyeliner",
+  "language": "english",
+  "length_mode": "short",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "I'm obsessed with Kat Von D Tattoo Liner, but is it worth the hype? Let's dive into the details and see if it lives up to its reputation.",
+  "scenes": [
+    "unboxing",
+    "closeup",
+    "hands",
+    "product-in-use",
+    "lifestyle"
+  ],
+  "title": "Kat Von D Tattoo Liner Review",
+  "cta": "Get your Kat Von D Tattoo Liner now and say goodbye to messy lines!",
+  "visuals": {
+    "unboxing": [
+      "hands unboxing eyeliner on table closeup",
+      "Kat Von D Tattoo Liner packaging on desk",
+      "unboxing beauty products on white background",
+      "hands holding eyeliner packaging",
+      "beauty products on table unboxing",
+      "Kat Von D Tattoo Liner box open"
+    ],
+    "closeup": [
+      "closeup of Kat Von D Tattoo Liner tip",
+      "eyeliner closeup on skin",
+      "Kat Von D Tattoo Liner swatch on hand",
+      "closeup of eyeliner packaging details",
+      "Kat Von D Tattoo Liner formula closeup",
+      "eyeliner closeup on makeup brush"
+    ],
+    "hands": [
+      "hands holding Kat Von D Tattoo Liner",
+      "hands applying eyeliner on skin",
+      "hands swatching eyeliner on hand",
+      "hands holding eyeliner brush",
+      "hands unboxing eyeliner on table",
+      "hands holding Kat Von D Tattoo Liner packaging"
+    ],
+    "product-in-use": [
+      "applying Kat Von D Tattoo Liner on eye",
+      "eyeliner on skin closeup",
+      "hands using Kat Von D Tattoo Liner",
+      "Kat Von D Tattoo Liner on makeup brush",
+      "eyeliner on skin in closeup",
+      "hands applying eyeliner on eye"
+    ],
+    "lifestyle": [
+      "woman applying eyeliner in bathroom",
+      "closeup of eyeliner on eye in lifestyle",
+      "woman holding Kat Von D Tattoo Liner in bathroom",
+      "eyeliner on skin in lifestyle closeup",
+      "woman applying eyeliner in front of mirror",
+      "closeup of eyeliner on eye in lifestyle"
+    ]
+  },
+  "raw_model_response": {
+    "story": "I'm obsessed with Kat Von D Tattoo Liner, but is it worth the hype? Let's dive into the details and see if it lives up to its reputation.",
+    "scenes": [
+      "unboxing",
+      "closeup",
+      "hands",
+      "product-in-use",
+      "lifestyle"
+    ],
+    "title": "Kat Von D Tattoo Liner Review",
+    "cta": "Get your Kat Von D Tattoo Liner now and say goodbye to messy lines!",
+    "visuals": {
+      "unboxing": [
+        "hands unboxing eyeliner on table closeup",
+        "Kat Von D Tattoo Liner packaging on desk",
+        "unboxing beauty products on white background",
+        "hands holding eyeliner packaging",
+        "beauty products on table unboxing",
+        "Kat Von D Tattoo Liner box open"
+      ],
+      "closeup": [
+        "closeup of Kat Von D Tattoo Liner tip",
+        "eyeliner closeup on skin",
+        "Kat Von D Tattoo Liner swatch on hand",
+        "closeup of eyeliner packaging details",
+        "Kat Von D Tattoo Liner formula closeup",
+        "eyeliner closeup on makeup brush"
+      ],
+      "hands": [
+        "hands holding Kat Von D Tattoo Liner",
+        "hands applying eyeliner on skin",
+        "hands swatching eyeliner on hand",
+        "hands holding eyeliner brush",
+        "hands unboxing eyeliner on table",
+        "hands holding Kat Von D Tattoo Liner packaging"
+      ],
+      "product-in-use": [
+        "applying Kat Von D Tattoo Liner on eye",
+        "eyeliner on skin closeup",
+        "hands using Kat Von D Tattoo Liner",
+        "Kat Von D Tattoo Liner on makeup brush",
+        "eyeliner on skin in closeup",
+        "hands applying eyeliner on eye"
+      ],
+      "lifestyle": [
+        "woman applying eyeliner in bathroom",
+        "closeup of eyeliner on eye in lifestyle",
+        "woman holding Kat Von D Tattoo Liner in bathroom",
+        "eyeliner on skin in lifestyle closeup",
+        "woman applying eyeliner in front of mirror",
+        "closeup of eyeliner on eye in lifestyle"
+      ]
+    },
+    "main_theme": "product",
+    "sub_theme": "eyeliner",
+    "language": "english",
+    "length_mode": "short",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-17T19:28:26.314821Z"
+}

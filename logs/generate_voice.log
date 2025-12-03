@@ -1,0 +1,246 @@
+2025-11-16 18:29:23,314 - INFO - Starting voice generation for jobdir=jobs/20251116_180909
+2025-11-16 18:29:23,315 - INFO - Loaded story text (248 chars)
+2025-11-16 18:29:23,315 - INFO - Loading Kokoro model...
+2025-11-16 18:29:24,518 - INFO - Using exact requested voice: af_nicole
+2025-11-16 18:29:24,518 - INFO - Final voice chosen: af_nicole
+2025-11-16 18:29:24,518 - INFO - Generating audio...
+2025-11-16 18:30:25,708 - INFO - Saved voice audio: jobs/20251116_180909/voice.wav (len=23s)
+2025-11-16 18:32:08,766 - INFO - Starting voice generation for jobdir=jobs/20251116_180909
+2025-11-16 18:32:08,766 - INFO - Loaded story text (248 chars)
+2025-11-16 18:32:08,767 - INFO - Loading Kokoro model...
+2025-11-16 18:32:09,377 - INFO - Random selected male voice: pm_alex
+2025-11-16 18:32:09,377 - INFO - Final voice chosen: pm_alex
+2025-11-16 18:32:09,377 - INFO - Generating audio...
+2025-11-16 18:32:40,241 - INFO - Saved voice audio: jobs/20251116_180909/voice.wav (len=12s)
+2025-11-16 18:34:57,068 - INFO - Starting voice generation for jobdir=jobs/20251116_180909
+2025-11-16 18:34:57,068 - INFO - Loaded story text (248 chars)
+2025-11-16 18:34:57,069 - INFO - Loading Kokoro model...
+2025-11-16 18:34:58,166 - INFO - Random selected female voice: af_sarah
+2025-11-16 18:34:58,166 - INFO - Final voice chosen: af_sarah
+2025-11-16 18:34:58,167 - INFO - Generating audio...
+2025-11-16 18:35:44,113 - INFO - Saved voice audio: jobs/20251116_180909/voice.wav (len=14s)
+2025-11-16 18:39:33,925 - INFO - Starting voice generation for jobdir=jobs/20251116_180909
+2025-11-16 18:39:33,926 - INFO - Loaded story text (248 chars)
+2025-11-16 18:39:33,926 - INFO - Loading Kokoro model...
+2025-11-16 18:39:35,107 - INFO - Using exact requested voice: am_adam
+2025-11-16 18:39:35,107 - INFO - Final voice chosen: am_adam
+2025-11-16 18:39:35,107 - INFO - Generating audio...
+2025-11-16 18:40:24,323 - INFO - Saved voice audio: jobs/20251116_180909/voice.wav (len=14s)
+2025-11-16 21:19:28,491 - INFO - Starting voice generation for jobdir=jobs/20251116_211833
+2025-11-16 21:19:28,492 - INFO - Loaded story text (425 chars)
+2025-11-16 21:19:28,493 - INFO - Loading Kokoro model...
+2025-11-16 21:19:30,450 - INFO - Using exact requested voice: af_nicole
+2025-11-16 21:19:30,450 - INFO - Final voice chosen: af_nicole
+2025-11-16 21:19:30,450 - INFO - Generating audio...
+2025-11-16 21:22:50,906 - INFO - Saved voice audio: jobs/20251116_211833/voice.wav (len=42s)
+2025-11-16 22:09:00,196 - INFO - Starting voice generation for jobdir=jobs/20251116_220835
+2025-11-16 22:09:00,197 - INFO - Loaded story text (345 chars)
+2025-11-16 22:09:00,197 - INFO - Loading Kokoro model...
+2025-11-16 22:09:02,133 - INFO - Random selected female voice: af_aoede
+2025-11-16 22:09:02,133 - INFO - Final voice chosen: af_aoede
+2025-11-16 22:09:02,133 - INFO - Generating audio...
+2025-11-16 22:10:23,131 - INFO - Saved voice audio: jobs/20251116_220835/voice.wav (len=20s)
+2025-11-16 22:14:44,922 - INFO - Starting voice generation for jobdir=/app/jobs/job_20251116_221443
+2025-11-16 22:14:44,922 - ERROR - story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,923 - INFO - Starting voice generation for jobdir=/app/jobs/job_20251116_221443
+2025-11-16 22:14:44,923 - ERROR - story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,924 - INFO - Starting voice generation for jobdir=/app/jobs/job_20251116_221443
+2025-11-16 22:14:44,924 - ERROR - story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,924 - INFO - Starting voice generation for jobdir=motivational
+2025-11-16 22:14:44,924 - INFO - Starting voice generation for jobdir=/app/jobs/job_20251116_221443
+2025-11-16 22:14:44,925 - ERROR - story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:42:13,935 - INFO - Starting voice generation for jobdir=jobs/20251116_224213
+2025-11-16 22:42:13,936 - INFO - Loaded story text (326 chars)
+2025-11-16 22:42:13,936 - INFO - Loading Kokoro model...
+2025-11-16 22:42:16,030 - INFO - Using exact requested voice: af_bella
+2025-11-16 22:42:16,030 - INFO - Final voice chosen: af_bella
+2025-11-16 22:42:16,030 - INFO - Generating audio...
+2025-11-16 22:43:55,457 - INFO - Saved voice audio: jobs/20251116_224213/voice.wav (len=18s)
+2025-11-16 23:02:36,358 - INFO - Starting voice generation for jobdir=jobs/20251116_230235
+2025-11-16 23:02:36,358 - INFO - Loaded story text (347 chars)
+2025-11-16 23:02:36,366 - INFO - Loading Kokoro model...
+2025-11-16 23:02:38,510 - INFO - Using exact requested voice: af_bella
+2025-11-16 23:02:38,510 - INFO - Final voice chosen: af_bella
+2025-11-16 23:02:38,511 - INFO - Generating audio...
+2025-11-16 23:04:02,727 - INFO - Saved voice audio: jobs/20251116_230235/voice.wav (len=19s)
+2025-11-17 05:05:42,849 - INFO - Starting voice generation for jobdir=jobs/20251117_050542
+2025-11-17 05:05:42,853 - INFO - Loaded story text (312 chars)
+2025-11-17 05:05:42,854 - INFO - Loading Kokoro model...
+2025-11-17 05:05:48,889 - INFO - Using exact requested voice: af_bella
+2025-11-17 05:05:48,890 - INFO - Final voice chosen: af_bella
+2025-11-17 05:05:48,890 - INFO - Generating audio...
+2025-11-17 05:08:23,643 - INFO - Saved voice audio: jobs/20251117_050542/voice.wav (len=19s)
+2025-11-17 12:09:49,213 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_120934
+2025-11-17 12:09:49,214 - INFO - Loaded story text (355 chars)
+2025-11-17 12:09:49,215 - INFO - Loading Kokoro model...
+2025-11-17 12:09:51,922 - INFO - Using exact requested voice: bf_alice
+2025-11-17 12:09:51,922 - INFO - Final voice chosen: bf_alice
+2025-11-17 12:09:51,923 - INFO - Generating audio...
+2025-11-17 12:10:29,247 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_120934
+2025-11-17 12:10:29,248 - INFO - Loaded story text (355 chars)
+2025-11-17 12:10:29,248 - INFO - Loading Kokoro model...
+2025-11-17 12:10:33,530 - INFO - Using exact requested voice: bf_alice
+2025-11-17 12:10:33,534 - INFO - Final voice chosen: bf_alice
+2025-11-17 12:10:33,535 - INFO - Generating audio...
+2025-11-17 12:11:49,726 - INFO - Saved voice audio: /app/jobs/20251117_120934/voice.wav (len=18s)
+2025-11-17 12:12:25,995 - INFO - Saved voice audio: /app/jobs/20251117_120934/voice.wav (len=18s)
+2025-11-17 12:33:27,734 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_123320
+2025-11-17 12:33:27,735 - INFO - Loaded story text (75 chars)
+2025-11-17 12:33:27,736 - INFO - Loading Kokoro model...
+2025-11-17 12:33:33,250 - INFO - Using exact requested voice: af_nicole
+2025-11-17 12:33:33,250 - INFO - Final voice chosen: af_nicole
+2025-11-17 12:33:33,261 - INFO - Generating audio...
+2025-11-17 12:34:38,902 - INFO - Saved voice audio: /app/jobs/20251117_123320/voice.wav (len=6s)
+2025-11-17 12:42:56,364 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_124235
+2025-11-17 12:42:56,365 - INFO - Loaded story text (227 chars)
+2025-11-17 12:42:56,366 - INFO - Loading Kokoro model...
+2025-11-17 12:42:58,737 - INFO - Using exact requested voice: am_adam
+2025-11-17 12:42:58,737 - INFO - Final voice chosen: am_adam
+2025-11-17 12:42:58,738 - INFO - Generating audio...
+2025-11-17 12:44:37,399 - INFO - Saved voice audio: /app/jobs/20251117_124235/voice.wav (len=13s)
+2025-11-17 14:18:30,130 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_141824
+2025-11-17 14:18:30,131 - INFO - Loaded story text (300 chars)
+2025-11-17 14:18:30,132 - INFO - Loading Kokoro model...
+2025-11-17 14:18:32,066 - INFO - Using exact requested voice: am_adam
+2025-11-17 14:18:32,066 - INFO - Final voice chosen: am_adam
+2025-11-17 14:18:32,067 - INFO - Generating audio...
+2025-11-17 14:19:26,432 - INFO - Saved voice audio: /app/jobs/20251117_141824/voice.wav (len=20s)
+2025-11-17 16:07:52,584 - INFO - Starting voice generation for jobdir=jobs/20251117_153116
+2025-11-17 16:07:52,585 - INFO - Loaded story text (277 chars)
+2025-11-17 16:07:52,585 - INFO - Loading Kokoro model...
+2025-11-17 16:07:54,650 - INFO - No voice requested → default to random female
+2025-11-17 16:07:54,650 - INFO - Random selected female voice: bf_emma
+2025-11-17 16:07:54,650 - INFO - Final voice chosen: bf_emma
+2025-11-17 16:07:54,651 - INFO - Generating audio...
+2025-11-17 16:09:43,924 - INFO - Saved voice audio: jobs/20251117_153116/voice.wav (len=19s)
+2025-11-17 16:25:16,015 - INFO - Starting voice generation for jobdir=jobs/20251117_153116
+2025-11-17 16:25:16,016 - INFO - Loaded story text (277 chars)
+2025-11-17 16:25:16,017 - INFO - Loading Kokoro model...
+2025-11-17 16:25:19,318 - INFO - No voice requested → default to random female
+2025-11-17 16:25:19,318 - INFO - Random selected female voice: af_sky
+2025-11-17 16:25:19,318 - INFO - Final voice chosen: af_sky
+2025-11-17 16:25:19,319 - INFO - Generating audio...
+2025-11-17 16:27:16,132 - INFO - Saved voice audio: jobs/20251117_153116/voice.wav (len=20s)
+2025-11-17 17:20:24,084 - INFO - Starting voice generation for jobdir=jobs/20251117_171938
+2025-11-17 17:20:24,085 - INFO - Loaded story text (607 chars)
+2025-11-17 17:20:24,085 - INFO - Loading Kokoro model...
+2025-11-17 17:20:28,088 - INFO - No voice requested → default to random female
+2025-11-17 17:20:28,089 - INFO - Random selected female voice: jf_tebukuro
+2025-11-17 17:20:28,089 - INFO - Final voice chosen: jf_tebukuro
+2025-11-17 17:20:28,089 - INFO - Generating audio...
+2025-11-17 17:23:33,985 - INFO - Saved voice audio: jobs/20251117_171938/voice.wav (len=42s)
+2025-11-17 17:50:08,429 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_174914_84e655
+2025-11-17 17:50:08,430 - INFO - Loaded story text (341 chars)
+2025-11-17 17:50:08,430 - INFO - Loading Kokoro model...
+2025-11-17 17:50:11,127 - WARNING - Requested voice 'nicole' not found → using random female
+2025-11-17 17:50:11,128 - INFO - Random selected female voice: af_sarah
+2025-11-17 17:50:11,128 - INFO - Final voice chosen: af_sarah
+2025-11-17 17:50:11,128 - INFO - Generating audio...
+2025-11-17 17:50:39,993 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_174914_84e655
+2025-11-17 17:50:39,994 - INFO - Loaded story text (341 chars)
+2025-11-17 17:50:39,994 - INFO - Loading Kokoro model...
+2025-11-17 17:50:42,390 - INFO - Using exact requested voice: af_nicole
+2025-11-17 17:50:42,390 - INFO - Final voice chosen: af_nicole
+2025-11-17 17:50:42,390 - INFO - Generating audio...
+2025-11-17 17:52:04,769 - INFO - Saved voice audio: /app/jobs/20251117_174914_84e655/voice.wav (len=21s)
+2025-11-17 17:53:13,174 - INFO - Saved voice audio: /app/jobs/20251117_174914_84e655/voice.wav (len=33s)
+2025-11-17 18:33:02,111 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_174914_84e655
+2025-11-17 18:33:02,112 - INFO - Loaded story text (341 chars)
+2025-11-17 18:33:02,112 - INFO - Loading Kokoro model...
+2025-11-17 18:33:03,300 - INFO - Using exact requested voice: af_nicole
+2025-11-17 18:33:03,300 - INFO - Final voice chosen: af_nicole
+2025-11-17 18:33:03,300 - INFO - Generating audio...
+2025-11-17 18:35:05,632 - INFO - Saved voice audio: /app/jobs/20251117_174914_84e655/voice.wav (len=33s)
+2025-11-17 18:43:27,964 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_184314_16da0c
+2025-11-17 18:43:27,964 - INFO - Loaded story text (239 chars)
+2025-11-17 18:43:27,964 - INFO - Loading Kokoro model...
+2025-11-17 18:43:29,256 - WARNING - Requested voice 'sample_af_nicole.wav' not found → using random female
+2025-11-17 18:43:29,256 - INFO - Random selected female voice: af_kore
+2025-11-17 18:43:29,256 - INFO - Final voice chosen: af_kore
+2025-11-17 18:43:29,256 - INFO - Generating audio...
+2025-11-17 18:44:18,655 - INFO - Saved voice audio: /app/jobs/20251117_184314_16da0c/voice.wav (len=16s)
+2025-11-17 19:28:47,580 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_192824_634b0a
+2025-11-17 19:28:47,581 - INFO - Loaded story text (137 chars)
+2025-11-17 19:28:47,581 - INFO - Loading Kokoro model...
+2025-11-17 19:28:50,537 - WARNING - Requested voice 'sample_bf_alice.wav' not found → using random female
+2025-11-17 19:28:50,537 - INFO - Random selected female voice: af_alloy
+2025-11-17 19:28:50,537 - INFO - Final voice chosen: af_alloy
+2025-11-17 19:28:50,537 - INFO - Generating audio...
+2025-11-17 19:29:42,281 - INFO - Saved voice audio: /app/jobs/20251117_192824_634b0a/voice.wav (len=7s)
+2025-11-17 19:30:09,897 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_192824_634b0a
+2025-11-17 19:30:09,898 - INFO - Loaded story text (137 chars)
+2025-11-17 19:30:09,898 - INFO - Loading Kokoro model...
+2025-11-17 19:30:11,039 - WARNING - Requested voice 'sample_bf_alice.wav' not found → using random female
+2025-11-17 19:30:11,039 - INFO - Random selected female voice: af_nova
+2025-11-17 19:30:11,039 - INFO - Final voice chosen: af_nova
+2025-11-17 19:30:11,039 - INFO - Generating audio...
+2025-11-17 19:30:43,858 - INFO - Saved voice audio: /app/jobs/20251117_192824_634b0a/voice.wav (len=7s)
+2025-11-17 19:41:44,521 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_194136_c0de2f
+2025-11-17 19:41:44,522 - INFO - Loaded story text (374 chars)
+2025-11-17 19:41:44,522 - INFO - Loading Kokoro model...
+2025-11-17 19:41:45,120 - WARNING - Requested voice 'sample_bf_alice.wav' not found → using random female
+2025-11-17 19:41:45,120 - INFO - Random selected female voice: zf_xiaoyi
+2025-11-17 19:41:45,120 - INFO - Final voice chosen: zf_xiaoyi
+2025-11-17 19:41:45,120 - INFO - Generating audio...
+2025-11-17 19:42:23,476 - INFO - Saved voice audio: /app/jobs/20251117_194136_c0de2f/voice.wav (len=17s)
+2025-11-17 19:42:58,473 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_194136_c0de2f
+2025-11-17 19:42:58,473 - INFO - Loaded story text (374 chars)
+2025-11-17 19:42:58,473 - INFO - Loading Kokoro model...
+2025-11-17 19:42:59,088 - WARNING - Requested voice 'sample_bf_isabella.wav' not found → using random female
+2025-11-17 19:42:59,088 - INFO - Random selected female voice: bf_emma
+2025-11-17 19:42:59,088 - INFO - Final voice chosen: bf_emma
+2025-11-17 19:42:59,088 - INFO - Generating audio...
+2025-11-17 19:43:47,808 - INFO - Saved voice audio: /app/jobs/20251117_194136_c0de2f/voice.wav (len=21s)
+2025-11-17 21:13:38,233 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_211313_489aa7
+2025-11-17 21:13:38,234 - INFO - Loaded story text (88 chars)
+2025-11-17 21:13:38,235 - INFO - Loading Kokoro model...
+2025-11-17 21:13:40,063 - WARNING - Requested voice 'sample_am_adam.wav' not found → using random female
+2025-11-17 21:13:40,063 - INFO - Random selected female voice: af_nicole
+2025-11-17 21:13:40,063 - INFO - Final voice chosen: af_nicole
+2025-11-17 21:13:40,063 - INFO - Generating audio...
+2025-11-17 21:14:14,983 - INFO - Saved voice audio: /app/jobs/20251117_211313_489aa7/voice.wav (len=9s)
+2025-11-17 21:19:25,246 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_211907_22fc25
+2025-11-17 21:19:25,246 - INFO - Loaded story text (430 chars)
+2025-11-17 21:19:25,246 - INFO - Loading Kokoro model...
+2025-11-17 21:19:26,128 - WARNING - Requested voice 'sample_bf_alice.wav' not found → using random female
+2025-11-17 21:19:26,128 - INFO - Random selected female voice: af_bella
+2025-11-17 21:19:26,128 - INFO - Final voice chosen: af_bella
+2025-11-17 21:19:26,128 - INFO - Generating audio...
+2025-11-17 21:21:01,465 - INFO - Saved voice audio: /app/jobs/20251117_211907_22fc25/voice.wav (len=28s)
+2025-11-17 21:31:35,055 - INFO - Starting voice generation for jobdir=/app/jobs/20251117_213129_ae5e9d
+2025-11-17 21:31:35,056 - INFO - Loaded story text (115 chars)
+2025-11-17 21:31:35,056 - INFO - Loading Kokoro model...
+2025-11-17 21:31:36,281 - WARNING - Requested voice 'sample_bf_alice.wav' not found → using random female
+2025-11-17 21:31:36,282 - INFO - Random selected female voice: jf_alpha
+2025-11-17 21:31:36,283 - INFO - Final voice chosen: jf_alpha
+2025-11-17 21:31:36,283 - INFO - Generating audio...
+2025-11-17 21:32:02,008 - INFO - Saved voice audio: /app/jobs/20251117_213129_ae5e9d/voice.wav (len=7s)
+2025-11-18 18:24:41,060 - INFO - Starting voice generation for jobdir=/app/jobs/20251118_182435_b339d9
+2025-11-18 18:24:41,060 - INFO - Loaded story text (181 chars)
+2025-11-18 18:24:41,060 - INFO - Loading Kokoro model...
+2025-11-18 18:24:41,966 - INFO - No voice requested → default to random female
+2025-11-18 18:24:41,966 - INFO - Random selected female voice: if_sara
+2025-11-18 18:24:41,966 - INFO - Final voice chosen: if_sara
+2025-11-18 18:24:41,966 - INFO - Generating audio...
+2025-11-18 18:25:15,907 - INFO - Saved voice audio: /app/jobs/20251118_182435_b339d9/voice.wav (len=10s)
+2025-11-18 19:11:42,624 - INFO - Starting voice generation for jobdir=/app/jobs/20251118_191133_8ad900
+2025-11-18 19:11:42,624 - INFO - Loaded story text (130 chars)
+2025-11-18 19:11:42,625 - INFO - Loading Kokoro model...
+2025-11-18 19:11:45,538 - INFO - Using exact requested voice: af_nicole
+2025-11-18 19:11:45,539 - INFO - Final voice chosen: af_nicole
+2025-11-18 19:11:45,539 - INFO - Generating audio...
+2025-11-18 19:12:39,818 - INFO - Starting voice generation for jobdir=/app/jobs/20251118_191133_8ad900
+2025-11-18 19:12:39,818 - INFO - Loaded story text (130 chars)
+2025-11-18 19:12:39,819 - INFO - Loading Kokoro model...
+2025-11-18 19:12:44,563 - INFO - Using exact requested voice: af_nicole
+2025-11-18 19:12:44,564 - INFO - Final voice chosen: af_nicole
+2025-11-18 19:12:44,564 - INFO - Generating audio...
+2025-11-18 19:13:49,331 - INFO - Saved voice audio: /app/jobs/20251118_191133_8ad900/voice.wav (len=13s)
+2025-11-18 19:13:51,062 - INFO - Starting voice generation for jobdir=/app/jobs/20251118_191341_0de45d
+2025-11-18 19:13:51,074 - INFO - Loaded story text (400 chars)
+2025-11-18 19:13:51,075 - INFO - Loading Kokoro model...
+2025-11-18 19:13:56,224 - INFO - Using exact requested voice: af_nicole
+2025-11-18 19:13:56,225 - INFO - Final voice chosen: af_nicole
+2025-11-18 19:13:56,225 - INFO - Generating audio...
+2025-11-18 19:15:07,257 - INFO - Saved voice audio: /app/jobs/20251118_191133_8ad900/voice.wav (len=13s)
+2025-11-18 19:18:01,616 - INFO - Saved voice audio: /app/jobs/20251118_191341_0de45d/voice.wav (len=38s)

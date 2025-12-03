@@ -1,0 +1,6 @@
+2025-11-16 12:31:41,175 - INFO - Loaded story text (326 chars)
+2025-11-16 12:31:41,175 - INFO - Generating Bella voice...
+2025-11-16 12:31:41,175 - INFO - Loading Kokoro model from /app/kokoro_models/kokoro-v1.0.int8.onnx
+2025-11-16 12:31:41,966 - INFO - Kokoro model loaded successfully
+2025-11-16 12:32:26,375 - INFO - Voice created (20.39 seconds)
+2025-11-16 12:32:26,395 - INFO - Saved voice to outputs/story.wav

@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AutoVideo — Creator</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <style>
+    :root{
+      --bg:#07121a;
+      --card:#071922;
+      --muted:#9fb3c8;
+      --accent:#06b6d4;
+      --panel:#041018;
+    }
+    html,body{
+      height:100%; margin:0;
+      font-family:Inter,Helvetica,Arial,sans-serif;
+      background:var(--bg); color:#e6eef6;
+    }
+    #bg-canvas{
+      position:fixed; inset:0;
+      z-index:0; pointer-events:none;
+    }
+    .wrap{
+      position:relative; z-index:2;
+      max-width:1200px;
+      margin:28px auto;
+      padding:18px;
+    }
+    header{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+    h1{margin:0;font-size:21px;font-weight:700;color:#dff7fb}
+    .card{
+      background:rgba(9,18,24,0.55);
+      border-radius:12px;
+      padding:14px; margin-bottom:14px;
+      border:1px solid rgba(255,255,255,0.06);
+      box-shadow:0 5px 22px rgba(0,0,0,0.55);
+    }
+    label{font-size:13px;color:var(--muted);}
+    input,select,textarea{
+      width:100%;
+      padding:8px 10px;
+      border-radius:8px;
+      border:1px solid rgba(255,255,255,0.08);
+      background:#0b1e27;
+      color:#e6eef6;
+    }
+    option{
+      background:#0b1e27 !important;
+      color:#e6eef6 !important;
+    }
+    .row{display:flex;gap:12px;align-items:center}
+    .col{flex:1}
+    button{
+      background:var(--accent);
+      color:#002528;
+      border:none;
+      padding:9px 12px;
+      border-radius:8px;
+      font-weight:700;
+      cursor:pointer;
+    }
+    button.ghost{
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.09);
+      color:#bfe8ef;
+    }
+    .log{
+      background:var(--panel);
+      border-radius:8px;
+      padding:10px;
+      height:220px;
+      overflow:auto;
+      font-size:12px;
+      color:#bfe8ef;
+      font-family:monospace;
+    }
+    .thumbs{display:flex;flex-wrap:wrap;gap:8px}
+    .thumb{
+      width:120px;
+      height:213px;
+      border-radius:8px;
+      background:#0b1e27;
+      border:1px dashed rgba(255,255,255,0.08);
+      display:flex;align-items:center;justify-content:center;
+      color:#8ab9c7;font-size:12px;text-align:center;padding:5px;
+    }
+    @media(max-width:980px){
+      .row{flex-direction:column;align-items:stretch}
+    }
+  </style>
+</head>
+
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<div class="wrap">
+
+<header>
+  <div style="width:48px;height:48px;border-radius:10px;background:#0b1e27;"></div>
+  <div>
+    <h1>AutoVideo — Creator (Step-by-step)</h1>
+    <div style="color:var(--muted);font-size:13px;">
+      Create, preview and assemble short-form videos for Instagram / Facebook / YouTube Shorts
+    </div>
+  </div>
+</header>
+
+<!-- ============ JOB CREATION PANEL ============ -->
+<div class="card">
+
+  <div class="row">
+    <div class="col">
+      <label>Main Theme</label>
+      <select id="mainTheme">
+        <option value="product">Product / Affiliate</option>
+        <option value="techfacts">Tech Facts</option>
+        <option value="motivational">Motivational</option>
+        <option value="quotes">Quotes</option>
+        <option value="news">News</option>
+        <option value="meme">Meme</option>
+        <option value="horror">Horror</option>
+        <option value="local">Local Business</option>
+        <option value="educational">Educational</option>
+        <option value="fitness">Fitness</option>
+        <option value="food">Food / Recipes</option>
+        <option value="travel">Travel</option>
+        <option value="animals">Animals</option>
+        <option value="business">Business / Finance</option>
+      </select>
+    </div>
+
+    <div class="col">
+      <label>Sub-theme (pick)</label>
+      <select id="subTheme"></select>
+    </div>
+
+    <div class="col">
+      <label>Custom sub-theme</label>
+      <input id="customSub" type="text" placeholder="e.g. Samsung S24, Python facts">
+    </div>
+  </div>
+
+  <div style="margin-top:12px">
+    <label>Extra prompt</label>
+    <textarea id="extraPrompt" rows="2"></textarea>
+  </div>
+
+  <div class="row" style="margin-top:12px">
+    <div class="col">
+      <label>Language</label>
+      <select id="language">
+        <option value="english">English</option>
+        <option value="tamil">Tamil</option>
+        <option value="hindi">Hindi</option>
+        <option value="telugu">Telugu</option>
+      </select>
+    </div>
+
+    <div class="col">
+      <label>Length</label>
+      <select id="lengthMode">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="long">Long</option>
+      </select>
+    </div>
+
+    <div class="col">
+      <label>Visuals per scene</label>
+      <input id="visualsPerScene" type="number" min="4" max="12" value="8">
+    </div>
+
+    <div class="col">
+      <label>Trending</label>
+      <input id="trending" type="checkbox" style="transform:scale(1.3)">
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:12px">
+    <div class="col">
+      <label>Voice (compact)</label>
+      <select id="voiceSelect"></select>
+    </div>
+
+    <button class="ghost" onclick="playSampleVoice()">▶ Play sample</button>
+    <button onclick="createJob()">Create Story</button>
+  </div>
+</div>
+
+<!-- ============ PROCESS PANEL ============ -->
+<div class="card">
+
+  <div class="row">
+    <div class="col">
+      <label>Job ID</label>
+      <input id="jobId" type="text">
+    </div>
+
+    <button onclick="generateVoice()">Voice</button>
+    <button onclick="generateSubtitles()">Subtitles</button>
+    <button onclick="fetchClips()">Fetch</button>
+    <button onclick="assemble()">Assemble</button>
+  </div>
+
+  <div class="row" style="margin-top:12px">
+    <div class="col">
+      <label>Logs</label>
+      <div id="log" class="log"></div>
+    </div>
+
+    <div class="col">
+      <label>Preview Player</label>
+      <video id="videoPreview" controls style="width:100%;background:#000;border-radius:8px;">
+        <source id="videoSrc" src="" type="video/mp4">
+      </video>
+
+      <div style="margin-top:10px">
+        <button class="ghost" onclick="refreshPreview()">Reload Preview</button>
+        <a id="downloadLink" class="ghost" href="#" download>Download</a>
+      </div>
+
+      <div style="margin-top:10px">
+        <label>Subtitle Font</label>
+        <select id="fontSelect">
+          <option>DejaVu Sans</option>
+          <option>Arial</option>
+          <option>Impact</option>
+          <option>Roboto</option>
+        </select>
+        <input type="color" id="subtitleColor" value="#ffffff">
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:12px">
+    <label>Clips</label>
+    <div id="previewThumbs" class="thumbs"></div>
+  </div>
+
+</div>
+
+<div class="card">
+  <label>Saved Jobs</label>
+  <div id="jobsList" style="margin-top:10px;font-size:13px;color:#9fb3c8;"></div>
+</div>
+
+</div> <!-- wrap -->
+
+<!-- ============ SCRIPT ============ -->
+<script>
+/* ------------ BACKGROUND CANVAS FIXED VERSION ------------ */
+const canvas=document.getElementById("bg-canvas");
+const ctx=canvas.getContext("2d");
+let W=0,H=0,stars=[],dust=[];
+
+function resizeCanvas(){
+  W=canvas.width=window.innerWidth;
+  H=canvas.height=window.innerHeight;
+  initStars();
+}
+window.addEventListener("resize",resizeCanvas);
+resizeCanvas();
+
+function rand(a,b){return a+Math.random()*(b-a);}
+
+function initStars(){
+  stars=[];
+  const count=Math.round((W*H)/120000);
+  for(let i=0;i<count;i++){
+    stars.push({x:rand(0,W),y:rand(0,H),r:rand(0.3,1.1),a:rand(0.4,1)});
+  }
+  dust=[];
+  for(let i=0;i<60;i++){
+    dust.push({
+      x:rand(0,W),y:rand(0,H),s:rand(0.2,1.2),
+      vx:rand(-0.05,0.05),vy:rand(0.02,0.08),
+      c:`rgba(255,255,255,${rand(0.02,0.07)})`
+    });
+  }
+}
+
+function drawBG(t){
+  if(!W||!H) return;
+  ctx.clearRect(0,0,W,H);
+
+  const g=ctx.createRadialGradient(W*0.8,H*0.2,60,W*0.5,H*0.4,Math.max(W,H)*0.9);
+  g.addColorStop(0,'rgba(10,20,30,0.2)');
+  g.addColorStop(0.4,'rgba(20,30,45,0.15)');
+  g.addColorStop(1,'rgba(6,12,18,1)');
+  ctx.fillStyle=g;
+  ctx.fillRect(0,0,W,H);
+
+  for(const s of stars){
+    ctx.globalAlpha=s.a;
+    ctx.fillStyle="white";
+    ctx.fillRect(s.x,s.y,s.r,s.r);
+  }
+
+  for(const d of dust){
+    d.x+=d.vx; d.y+=d.vy;
+    if(d.x < -30) d.x=W+30;
+    if(d.x > W+30) d.x=-30;
+    if(d.y > H+30) d.y=-30;
+
+    ctx.globalAlpha=1;
+    ctx.fillStyle=d.c;
+    ctx.beginPath();
+    ctx.ellipse(d.x,d.y,8*d.s,3*d.s,0,0,Math.PI*2);
+    ctx.fill();
+  }
+}
+
+(function anim(t){
+  drawBG(t||0);
+  requestAnimationFrame(anim);
+})();
+
+/* ------------ SUBTHEMES ------------ */
+const subthemeMap={
+  product:["mobile","tv","laptop","earbuds","kitchen","beauty","gadgets"],
+  techfacts:["python","ai","space","cybersecurity","blockchain"],
+  motivational:["business","study","gym","success"],
+  quotes:["life","love","attitude","sad","girl","boy"],
+  news:["crypto","finance","tech","sports"],
+  meme:["reaction","sarcastic","dialogue"],
+  horror:["ghost","urban","forest"],
+  local:["restaurant","salon","bakery"],
+  educational:["history","math","science"],
+  fitness:["home_workout","yoga","gym"],
+  food:["recipes","street_food","desserts"],
+  travel:["nature","cities","adventure"],
+  animals:["pets","wildlife","cute"],
+  business:["startups","finance","investing"]
+};
+
+function onMainThemeChange(){
+  const mt=document.getElementById("mainTheme").value;
+  const sel=document.getElementById("subTheme");
+  sel.innerHTML="";
+  (subthemeMap[mt]||[]).forEach(s=>{
+    const o=document.createElement("option");
+    o.value=s; o.text=s;
+    sel.appendChild(o);
+  });
+}
+
+/* ------------ LOG ------------ */
+function log(m){
+  const el=document.getElementById("log");
+  el.innerText+=new Date().toLocaleTimeString()+" — "+m+"\n";
+  el.scrollTop=el.scrollHeight;
+}
+function err(m){log("[ERR] "+m);}
+
+/* ------------ VOICES ------------ */
+let voicesList=[];
+
+async function loadVoices(){
+  try{
+    const r=await fetch("/api/voices");
+    const j=await r.json();
+    const sel=document.getElementById("voiceSelect");
+    sel.innerHTML="";
+    voicesList=[];
+
+    (j.voices||[])
+      .filter(v=>v.startsWith("sample_"))
+      .forEach(fname=>{
+        const clean=fname.replace(/^sample_/,"").replace(/\.(wav|mp3)$/,"");
+        const id=clean;
+        const label=id.split("_").slice(1).join(" ").replace(/\b\w/g,x=>x.toUpperCase());
+        const display=`${label} (${id})`;
+        voicesList.push({fname,id,label,display});
+
+        const o=document.createElement("option");
+        o.value=id; o.text=display;
+        sel.appendChild(o);
+      });
+
+  }catch(e){err("voice load: "+e);}
+}
+
+function playSampleVoice(){
+  const id=document.getElementById("voiceSelect").value;
+  const v=voicesList.find(x=>x.id===id);
+  if(!v) return;
+  new Audio("/api/sample_voice/"+v.fname).play();
+  log("Sample: "+v.display);
+}
+
+/* ------------ CREATE JOB ------------ */
+async function createJob(){
+  const payload={
+    main_theme:document.getElementById("mainTheme").value,
+    sub_theme:document.getElementById("subTheme").value,
+    custom_sub_theme:document.getElementById("customSub").value,
+    extra_prompt:document.getElementById("extraPrompt").value,
+    language:document.getElementById("language").value,
+    length_mode:document.getElementById("lengthMode").value,
+    visuals_per_scene:parseInt(document.getElementById("visualsPerScene").value),
+    trending_mode:document.getElementById("trending").checked
+  };
+
+  log("Creating job...");
+  const r=await fetch("/api/create_job",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+  const j=await r.json();
+  document.getElementById("jobId").value=j.job_id;
+  log("Created: "+j.job_id);
+  refreshJobs();
+}
+
+/* ------------ PIPELINE ------------ */
+async function generateVoice(){
+  const job_id=document.getElementById("jobId").value;
+  const voice=document.getElementById("voiceSelect").value;
+  log("Voice...");
+  await fetch("/api/generate_voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({job_id,voice})});
+  log("Voice OK");
+}
+
+async function generateSubtitles(){
+  const job_id=document.getElementById("jobId").value;
+  log("Subs...");
+  await fetch("/api/generate_subtitles",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({job_id,mode:"auto",pacing:"normal"})});
+  log("Subs OK");
+}
+
+async function fetchClips(){
+  const job_id=document.getElementById("jobId").value;
+  log("Clips...");
+  await fetch("/api/fetch_clips",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({job_id})});
+  log("Clips OK");
+  refreshPreview(job_id);
+}
+
+async function assemble(){
+  const job_id=document.getElementById("jobId").value;
+  log("Assemble...");
+  await fetch("/api/assemble",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({job_id})});
+  log("Assemble OK");
+  refreshPreview(job_id);
+}
+
+/* ------------ PREVIEW ------------ */
+async function refreshPreview(job_id){
+  job_id=job_id||document.getElementById("jobId").value;
+  if(!job_id) return;
+
+  try{
+    const st=await (await fetch("/api/job_status/"+job_id)).json();
+
+    const vid=document.getElementById("videoPreview");
+    const src=document.getElementById("videoSrc");
+
+    if(st.final){
+      const url="/api/files/"+job_id+"/final_video.mp4";
+      src.src=url;
+      vid.load();
+      document.getElementById("downloadLink").href=url;
+    }
+
+    const thumbs=document.getElementById("previewThumbs");
+    thumbs.innerHTML="";
+    (st.clips||[]).forEach(c=>{
+      const d=document.createElement("div");
+      d.className="thumb";
+      const a=document.createElement("a");
+      a.href="/api/files/"+job_id+"/clips/"+c;
+      a.target="_blank";
+      a.innerText=c;
+      d.appendChild(a);
+      thumbs.appendChild(d);
+    });
+
+  }catch(e){err("preview "+e);}
+}
+
+/* ------------ JOB LIST ------------ */
+async function refreshJobs(){
+  const r=await fetch("/api/list_jobs");
+  const j=await r.json();
+  const el=document.getElementById("jobsList");
+  el.innerHTML="";
+  (j.jobs||[]).forEach(x=>{
+    const d=document.createElement("div");
+    d.style.marginBottom="5px";
+    d.innerHTML=`<b>${x.job_id}</b> 
+      <button onclick="document.getElementById('jobId').value='${x.job_id}'; refreshPreview('${x.job_id}')">load</button>`;
+    el.appendChild(d);
+  });
+}
+
+/* ------------ INIT ------------ */
+window.onload=function(){
+  document.getElementById("mainTheme").addEventListener("change",onMainThemeChange);
+  onMainThemeChange();
+  loadVoices();
+  refreshJobs();
+};
+</script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 1.574,
+    "text": "A majestic lion",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 1.574,
+    "end": 3.149,
+    "text": "roams the savannah,",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 3.149,
+    "end": 4.723,
+    "text": "its mane a",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 4.723,
+    "end": 6.297,
+    "text": "fiery halo in",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 4,
+    "start": 6.297,
+    "end": 7.871,
+    "text": "the golden light",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 5,
+    "start": 7.871,
+    "end": 9.131,
+    "text": "of sunset.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

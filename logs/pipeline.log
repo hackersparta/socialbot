@@ -1,0 +1,143 @@
+2025-11-16 21:52:33,222 - INFO - Attempt 1/1 for orchestrate
+2025-11-16 21:52:33,224 - INFO - Created jobdir: /app/jobs/bakery_test_20251116_215233_9d0e2e
+2025-11-16 21:52:33,224 - INFO - Wrote job meta: /app/jobs/bakery_test_20251116_215233_9d0e2e/job_meta.json
+2025-11-16 21:52:33,224 - INFO - === STEP: generate_story ===
+2025-11-16 21:52:33,224 - INFO - Attempt 1/3 for step_generate_story
+2025-11-16 21:52:33,224 - INFO - STEP generate_story starting (script=generate_story.py)
+2025-11-16 21:52:33,354 - WARNING - Module generate_story loaded but no callable runner found
+2025-11-16 21:52:33,355 - INFO - Wrote job meta: /app/jobs/bakery_test_20251116_215233_9d0e2e/job_meta.json
+2025-11-16 21:52:33,355 - INFO - Wrote job meta: /app/jobs/bakery_test_20251116_215233_9d0e2e/job_meta.json
+2025-11-16 21:52:33,355 - INFO - === STEP: generate_voice (voice=af_bella) ===
+2025-11-16 21:52:33,355 - INFO - Attempt 1/3 for step_generate_voice
+2025-11-16 21:52:33,355 - INFO - STEP generate_voice starting (script=generate_voice.py)
+2025-11-16 21:52:34,155 - WARNING - Module generate_voice loaded but no callable runner found
+2025-11-16 21:52:34,155 - INFO - Wrote job meta: /app/jobs/bakery_test_20251116_215233_9d0e2e/job_meta.json
+2025-11-16 21:52:34,155 - INFO - === STEP: generate_subtitles ===
+2025-11-16 21:52:34,155 - INFO - Attempt 1/3 for step_generate_subtitles
+2025-11-16 21:52:34,156 - INFO - STEP generate_subtitles starting (script=generate_subtitles.py)
+2025-11-16 21:52:34,157 - WARNING - Module generate_subtitles loaded but no callable runner found
+2025-11-16 21:52:34,157 - INFO - Wrote job meta: /app/jobs/bakery_test_20251116_215233_9d0e2e/job_meta.json
+2025-11-16 21:52:34,157 - INFO - === STEP: fetch_clips ===
+2025-11-16 21:52:34,157 - INFO - Attempt 1/3 for step_fetch_clips
+2025-11-16 21:52:34,157 - INFO - STEP fetch_clips starting (script=fetch_clips.py)
+2025-11-16 21:52:34,163 - INFO - Calling fetch_clips.main()
+2025-11-16 21:52:34,163 - ERROR - Import of module fetch_clips failed: main() got an unexpected keyword argument 'jobdir'
+Traceback (most recent call last):
+  File "/app/main.py", line 92, in call_module_runner
+    return getattr(mod, fn)(**kwargs) if kwargs else getattr(mod, fn)()
+TypeError: main() got an unexpected keyword argument 'jobdir'
+2025-11-16 21:52:34,163 - INFO - Calling fetch_clips.main()
+2025-11-16 21:53:04,681 - INFO - Attempt 1/1 for orchestrate
+2025-11-16 21:53:04,684 - INFO - Created jobdir: /app/jobs/20251116_215304_80a90f
+2025-11-16 21:53:04,684 - INFO - Wrote job meta: /app/jobs/20251116_215304_80a90f/job_meta.json
+2025-11-16 21:53:04,685 - INFO - === STEP: generate_story ===
+2025-11-16 21:53:04,685 - INFO - Attempt 1/3 for step_generate_story
+2025-11-16 21:53:04,685 - INFO - STEP generate_story starting (script=generate_story.py)
+2025-11-16 21:53:04,787 - WARNING - Module generate_story loaded but no callable runner found
+2025-11-16 21:53:04,787 - INFO - Wrote job meta: /app/jobs/20251116_215304_80a90f/job_meta.json
+2025-11-16 21:53:04,788 - INFO - Wrote job meta: /app/jobs/20251116_215304_80a90f/job_meta.json
+2025-11-16 21:53:04,788 - INFO - === STEP: generate_voice (voice=af_bella) ===
+2025-11-16 21:53:04,788 - INFO - Attempt 1/3 for step_generate_voice
+2025-11-16 21:53:04,788 - INFO - STEP generate_voice starting (script=generate_voice.py)
+2025-11-16 21:53:05,481 - WARNING - Module generate_voice loaded but no callable runner found
+2025-11-16 21:53:05,481 - INFO - Wrote job meta: /app/jobs/20251116_215304_80a90f/job_meta.json
+2025-11-16 21:53:05,481 - INFO - === STEP: generate_subtitles ===
+2025-11-16 21:53:05,481 - INFO - Attempt 1/3 for step_generate_subtitles
+2025-11-16 21:53:05,482 - INFO - STEP generate_subtitles starting (script=generate_subtitles.py)
+2025-11-16 21:53:05,482 - WARNING - Module generate_subtitles loaded but no callable runner found
+2025-11-16 21:53:05,482 - INFO - Wrote job meta: /app/jobs/20251116_215304_80a90f/job_meta.json
+2025-11-16 21:53:05,482 - INFO - === STEP: fetch_clips ===
+2025-11-16 21:53:05,482 - INFO - Attempt 1/3 for step_fetch_clips
+2025-11-16 21:53:05,482 - INFO - STEP fetch_clips starting (script=fetch_clips.py)
+2025-11-16 21:53:05,485 - INFO - Calling fetch_clips.main()
+2025-11-16 21:53:05,485 - ERROR - Import of module fetch_clips failed: main() got an unexpected keyword argument 'jobdir'
+Traceback (most recent call last):
+  File "/app/main.py", line 92, in call_module_runner
+    return getattr(mod, fn)(**kwargs) if kwargs else getattr(mod, fn)()
+TypeError: main() got an unexpected keyword argument 'jobdir'
+2025-11-16 21:53:05,486 - INFO - Calling fetch_clips.main()
+2025-11-16 22:14:43,261 - INFO - Pipeline started for jobdir=/app/jobs/job_20251116_221443 theme=motivational
+2025-11-16 22:14:43,262 - INFO - Wrote pipeline meta to /app/jobs/job_20251116_221443/pipeline_meta.json
+2025-11-16 22:14:43,263 - INFO - ==== STEP: generate_story (preferred=generate_story_job) ====
+2025-11-16 22:14:43,365 - INFO - Attempting direct call: generate_story.generate_story_job()
+2025-11-16 22:14:43,721 - INFO - Direct call generate_story.generate_story_job() succeeded
+2025-11-16 22:14:43,721 - INFO - Step generate_story completed. Result: jobs/20251116_221443
+2025-11-16 22:14:43,721 - INFO - ==== STEP: generate_voice (preferred=generate_voice) ====
+2025-11-16 22:14:44,922 - INFO - Attempting direct call: generate_voice.generate_voice()
+2025-11-16 22:14:44,922 - ERROR - Callable raised exception with positional args (PosixPath('/app/jobs/job_20251116_221443'), 'motivational')
+Traceback (most recent call last):
+  File "/app/main.py", line 101, in try_call_callable
+    return func(*args)
+  File "/app/generate_voice.py", line 105, in generate_voice
+    story_text = load_story(jobdir)
+  File "/app/generate_voice.py", line 45, in load_story
+    raise FileNotFoundError(f"story.json not found in {jobdir}")
+FileNotFoundError: story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,923 - ERROR - Callable raised exception with positional args (PosixPath('/app/jobs/job_20251116_221443'), 'A short story about a roadshop vendor who wins')
+Traceback (most recent call last):
+  File "/app/main.py", line 101, in try_call_callable
+    return func(*args)
+  File "/app/generate_voice.py", line 105, in generate_voice
+    story_text = load_story(jobdir)
+  File "/app/generate_voice.py", line 45, in load_story
+    raise FileNotFoundError(f"story.json not found in {jobdir}")
+FileNotFoundError: story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,924 - ERROR - Callable raised exception with positional args (PosixPath('/app/jobs/job_20251116_221443'), 'af_bella')
+Traceback (most recent call last):
+  File "/app/main.py", line 101, in try_call_callable
+    return func(*args)
+  File "/app/generate_voice.py", line 105, in generate_voice
+    story_text = load_story(jobdir)
+  File "/app/generate_voice.py", line 45, in load_story
+    raise FileNotFoundError(f"story.json not found in {jobdir}")
+FileNotFoundError: story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,925 - ERROR - Callable raised exception with kwargs {'jobdir': PosixPath('/app/jobs/job_20251116_221443'), 'voice': 'af_bella'}
+Traceback (most recent call last):
+  File "/app/main.py", line 111, in try_call_callable
+    return func(**{k: v for k, v in kw.items() if v is not None})
+  File "/app/generate_voice.py", line 105, in generate_voice
+    story_text = load_story(jobdir)
+  File "/app/generate_voice.py", line 45, in load_story
+    raise FileNotFoundError(f"story.json not found in {jobdir}")
+FileNotFoundError: story.json not found in /app/jobs/job_20251116_221443
+2025-11-16 22:14:44,925 - INFO - Attempting direct call: generate_voice._cli()
+2025-11-16 22:32:15,799 - INFO - Attempt 1/1 for orchestrate
+2025-11-16 22:32:15,801 - INFO - Created jobdir: /app/jobs/20251116_223215_6b660c
+2025-11-16 22:32:15,802 - INFO - Wrote job meta: /app/jobs/20251116_223215_6b660c/job_meta.json
+2025-11-16 22:32:15,802 - INFO - === STEP: generate_story ===
+2025-11-16 22:32:15,802 - INFO - Attempt 1/3 for step_generate_story
+2025-11-16 22:32:15,802 - INFO - STEP generate_story starting (script=generate_story.py)
+2025-11-16 22:32:16,074 - WARNING - Module generate_story loaded but no callable runner found
+2025-11-16 22:32:16,074 - INFO - Wrote job meta: /app/jobs/20251116_223215_6b660c/job_meta.json
+2025-11-16 22:32:16,075 - INFO - Wrote job meta: /app/jobs/20251116_223215_6b660c/job_meta.json
+2025-11-16 22:32:16,075 - INFO - === STEP: generate_voice (voice=af_bella) ===
+2025-11-16 22:32:16,075 - INFO - Attempt 1/3 for step_generate_voice
+2025-11-16 22:32:16,076 - INFO - STEP generate_voice starting (script=generate_voice.py)
+2025-11-16 22:32:17,722 - WARNING - Module generate_voice loaded but no callable runner found
+2025-11-16 22:32:17,722 - INFO - Wrote job meta: /app/jobs/20251116_223215_6b660c/job_meta.json
+2025-11-16 22:32:17,723 - INFO - === STEP: generate_subtitles ===
+2025-11-16 22:32:17,723 - INFO - Attempt 1/3 for step_generate_subtitles
+2025-11-16 22:32:17,723 - INFO - STEP generate_subtitles starting (script=generate_subtitles.py)
+2025-11-16 22:32:17,724 - WARNING - Module generate_subtitles loaded but no callable runner found
+2025-11-16 22:32:17,725 - INFO - Wrote job meta: /app/jobs/20251116_223215_6b660c/job_meta.json
+2025-11-16 22:32:17,725 - INFO - === STEP: fetch_clips ===
+2025-11-16 22:32:17,725 - INFO - Attempt 1/3 for step_fetch_clips
+2025-11-16 22:32:17,725 - INFO - STEP fetch_clips starting (script=fetch_clips.py)
+2025-11-16 22:32:17,731 - INFO - Calling fetch_clips.main()
+2025-11-16 22:32:17,731 - ERROR - Import of module fetch_clips failed: main() got an unexpected keyword argument 'jobdir'
+Traceback (most recent call last):
+  File "/app/main.py", line 92, in call_module_runner
+    return getattr(mod, fn)(**kwargs) if kwargs else getattr(mod, fn)()
+TypeError: main() got an unexpected keyword argument 'jobdir'
+2025-11-16 22:32:17,732 - INFO - Calling fetch_clips.main()
+2025-11-17 05:05:42,247 - INFO - === PIPELINE START (theme=romantic, voice=af_bella) ===
+2025-11-17 05:05:42,248 - INFO - STEP 1: generate_story
+2025-11-17 05:05:42,848 - INFO - Story written to jobs/20251117_050542/story.json
+2025-11-17 05:05:42,849 - INFO - STEP 2: generate_voice
+2025-11-17 05:08:23,745 - INFO - Voice generated successfully.
+2025-11-17 05:08:23,758 - INFO - STEP 3: generate_subtitles
+2025-11-17 05:08:23,779 - INFO - Subtitles generated successfully.
+2025-11-17 05:08:23,779 - INFO - STEP 4: fetch_clips_for_job
+2025-11-17 05:08:34,329 - INFO - Clips downloaded successfully.
+2025-11-17 05:08:34,330 - INFO - STEP 5: assemble_from_job
+2025-11-17 05:17:09,195 - INFO - Final video created: jobs/20251117_050542/final_video.mp4

@@ -1,0 +1,34 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.988,
+    "text": "As she stood at the edge of the cliff, the wind whipping her hair into a frenzy, Sarah felt the weight of her",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 6.988,
+    "end": 8.507,
+    "text": "doubts bearing down on her.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 8.507,
+    "end": 14.888,
+    "text": "But then she remembered the words of her grandfather: 'The only way to reach the top is to take the first",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 14.888,
+    "end": 18.837,
+    "text": "step.' With newfound determination, Sarah took a deep breath and began her ascent.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  }
+]

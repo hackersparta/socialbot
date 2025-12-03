@@ -1,0 +1,78 @@
+{
+  "main_theme": "food",
+  "sub_theme": "indian",
+  "language": "english",
+  "length_mode": "short",
+  "trending_mode": true,
+  "model": "llama-3.1-8b-instant",
+  "story": "Experience the vibrant flavors and aromas of Indian cuisine, with a blend of spices and herbs that will tantalize your taste buds.",
+  "scenes": [
+    "spices being ground",
+    "chicken being marinated",
+    "curry being cooked"
+  ],
+  "title": "Discover Indian Food",
+  "cta": "Try our recipe today!",
+  "visuals": {
+    "spices being ground": [
+      "hands grinding spices in mortar and pestle closeup",
+      "spices being ground in grinder closeup",
+      "spices being ground on wooden board closeup",
+      "spices being ground with pestle closeup",
+      "spices being ground in bowl closeup"
+    ],
+    "chicken being marinated": [
+      "hands marinating chicken in bowl closeup",
+      "chicken being marinated in yogurt sauce closeup",
+      "chicken being marinated in spices closeup",
+      "hands mixing marinade for chicken closeup",
+      "chicken being marinated in bowl with spices closeup"
+    ],
+    "curry being cooked": [
+      "hands stirring curry in pan closeup",
+      "curry being cooked in pan closeup",
+      "curry being simmered in pan closeup",
+      "hands adding spices to curry closeup",
+      "curry being cooked with naan bread closeup"
+    ]
+  },
+  "raw_model_response": {
+    "story": "Experience the vibrant flavors and aromas of Indian cuisine, with a blend of spices and herbs that will tantalize your taste buds.",
+    "scenes": [
+      "spices being ground",
+      "chicken being marinated",
+      "curry being cooked"
+    ],
+    "title": "Discover Indian Food",
+    "cta": "Try our recipe today!",
+    "visuals": {
+      "spices being ground": [
+        "hands grinding spices in mortar and pestle closeup",
+        "spices being ground in grinder closeup",
+        "spices being ground on wooden board closeup",
+        "spices being ground with pestle closeup",
+        "spices being ground in bowl closeup"
+      ],
+      "chicken being marinated": [
+        "hands marinating chicken in bowl closeup",
+        "chicken being marinated in yogurt sauce closeup",
+        "chicken being marinated in spices closeup",
+        "hands mixing marinade for chicken closeup",
+        "chicken being marinated in bowl with spices closeup"
+      ],
+      "curry being cooked": [
+        "hands stirring curry in pan closeup",
+        "curry being cooked in pan closeup",
+        "curry being simmered in pan closeup",
+        "hands adding spices to curry closeup",
+        "curry being cooked with naan bread closeup"
+      ]
+    },
+    "main_theme": "food",
+    "sub_theme": "indian",
+    "language": "english",
+    "length_mode": "short",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-18T19:11:34.701338Z"
+}

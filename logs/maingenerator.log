@@ -1,0 +1,29 @@
+2025-11-16 22:42:13,570 - INFO - === PIPELINE START (theme=motivational, voice=af_bella) ===
+2025-11-16 22:42:13,570 - INFO - STEP 1: generate_story
+2025-11-16 22:42:13,935 - INFO - Story written to jobs/20251116_224213/story.json
+2025-11-16 22:42:13,935 - INFO - STEP 2: generate_voice
+2025-11-16 22:43:55,497 - INFO - Voice generated successfully.
+2025-11-16 22:43:55,498 - INFO - STEP 3: generate_subtitles
+2025-11-16 22:43:55,529 - INFO - Subtitles generated successfully.
+2025-11-16 22:43:55,529 - INFO - STEP 4: fetch_clips_for_job
+2025-11-16 22:44:04,816 - INFO - Clips downloaded successfully.
+2025-11-16 22:44:04,816 - INFO - STEP 5: assemble_from_job
+2025-11-16 22:44:04,816 - ERROR - assemble_video failed: assemble_from_job() missing 1 required positional argument: 'outpath'
+2025-11-16 22:44:04,817 - ERROR - Pipeline failed.
+Traceback (most recent call last):
+  File "/app/main.py", line 116, in _cli
+    run_pipeline(theme=args.theme, jobdir=args.jobdir, voice=args.voice)
+  File "/app/main.py", line 93, in run_pipeline
+    assemble_video.assemble_from_job(jobdir=job_path)
+TypeError: assemble_from_job() missing 1 required positional argument: 'outpath'
+2025-11-16 23:02:35,991 - INFO - === PIPELINE START (theme=motivational, voice=af_bella) ===
+2025-11-16 23:02:35,991 - INFO - STEP 1: generate_story
+2025-11-16 23:02:36,357 - INFO - Story written to jobs/20251116_230235/story.json
+2025-11-16 23:02:36,358 - INFO - STEP 2: generate_voice
+2025-11-16 23:04:02,754 - INFO - Voice generated successfully.
+2025-11-16 23:04:02,754 - INFO - STEP 3: generate_subtitles
+2025-11-16 23:04:02,761 - INFO - Subtitles generated successfully.
+2025-11-16 23:04:02,762 - INFO - STEP 4: fetch_clips_for_job
+2025-11-16 23:04:13,556 - INFO - Clips downloaded successfully.
+2025-11-16 23:04:13,556 - INFO - STEP 5: assemble_from_job
+2025-11-16 23:10:49,353 - INFO - Final video created: jobs/20251116_230235/final_video.mp4

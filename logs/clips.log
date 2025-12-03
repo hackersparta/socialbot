@@ -1,0 +1,656 @@
+
+2025-11-16 12:24:50,229 - INFO - Pixabay status 200
+2025-11-16 12:24:50,230 - INFO - Downloading clip -> clips/scene_2.mp4
+2025-11-16 12:24:50,405 - INFO - Saved clip (1969359 bytes)
+2025-11-16 12:24:50,406 - INFO - Fetched 2 clips.
+2025-11-16 19:36:55,201 - INFO - Loaded job: scenes=['midnight', 'abandoned', 'mysterious'], subtitles=present
+2025-11-16 19:36:55,202 - INFO - Desired clips computed: 4 (min=4 max=6)
+2025-11-16 19:36:55,203 - INFO - Existing job clips: []
+2025-11-16 19:36:55,203 - INFO - Trying query 'midnight' for scene 'midnight'
+2025-11-16 19:36:55,203 - INFO - Pixabay search q='midnight'
+2025-11-16 19:36:55,695 - INFO - Pixabay status 200 for q='midnight'
+2025-11-16 19:36:55,698 - INFO - Downloading https://cdn.pixabay.com/video/2019/11/08/28860-372055467_tiny.mp4 -> jobs/20251116_180909/clips/scene_0.mp4.download
+2025-11-16 19:36:56,089 - INFO - Saved jobs/20251116_180909/clips/scene_0.mp4.download (2019150 bytes)
+2025-11-16 19:36:56,091 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_180909/clips/scene_0.mp4.download -c:v copy -an jobs/20251116_180909/clips/scene_0.mp4
+2025-11-16 19:36:57,226 - INFO - Audio-stripped file saved: jobs/20251116_180909/clips/scene_0.mp4
+2025-11-16 19:36:57,227 - INFO - Saved clip for query 'midnight' -> jobs/20251116_180909/clips/scene_0.mp4
+2025-11-16 19:36:57,627 - INFO - Trying query 'abandoned' for scene 'abandoned'
+2025-11-16 19:36:57,628 - INFO - Pixabay search q='abandoned'
+2025-11-16 19:36:58,052 - INFO - Pixabay status 200 for q='abandoned'
+2025-11-16 19:36:58,055 - INFO - Downloading https://cdn.pixabay.com/video/2020/04/28/37417-414024531_tiny.mp4 -> jobs/20251116_180909/clips/scene_1.mp4.download
+2025-11-16 19:36:58,328 - INFO - Saved jobs/20251116_180909/clips/scene_1.mp4.download (839961 bytes)
+2025-11-16 19:36:58,333 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_180909/clips/scene_1.mp4.download -c:v copy -an jobs/20251116_180909/clips/scene_1.mp4
+2025-11-16 19:36:58,771 - INFO - Audio-stripped file saved: jobs/20251116_180909/clips/scene_1.mp4
+2025-11-16 19:36:58,772 - INFO - Saved clip for query 'abandoned' -> jobs/20251116_180909/clips/scene_1.mp4
+2025-11-16 19:36:59,172 - INFO - Trying query 'mysterious' for scene 'mysterious'
+2025-11-16 19:36:59,173 - INFO - Pixabay search q='mysterious'
+2025-11-16 19:36:59,521 - INFO - Pixabay status 200 for q='mysterious'
+2025-11-16 19:36:59,523 - INFO - Downloading https://cdn.pixabay.com/video/2016/02/13/2145-155246345_tiny.mp4 -> jobs/20251116_180909/clips/scene_2.mp4.download
+2025-11-16 19:37:00,192 - INFO - Saved jobs/20251116_180909/clips/scene_2.mp4.download (1686353 bytes)
+2025-11-16 19:37:00,211 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_180909/clips/scene_2.mp4.download -c:v copy -an jobs/20251116_180909/clips/scene_2.mp4
+2025-11-16 19:37:00,940 - INFO - Audio-stripped file saved: jobs/20251116_180909/clips/scene_2.mp4
+2025-11-16 19:37:00,941 - INFO - Saved clip for query 'mysterious' -> jobs/20251116_180909/clips/scene_2.mp4
+2025-11-16 19:37:01,341 - INFO - Trying fallback query: cinematic landscape
+2025-11-16 19:37:01,341 - INFO - Pixabay search q='cinematic landscape'
+2025-11-16 19:37:01,791 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-16 19:37:01,794 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> jobs/20251116_180909/clips/fallback_3.mp4.download
+2025-11-16 19:37:02,353 - INFO - Saved jobs/20251116_180909/clips/fallback_3.mp4.download (3349656 bytes)
+2025-11-16 19:37:02,356 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_180909/clips/fallback_3.mp4.download -c:v copy -an jobs/20251116_180909/clips/fallback_3.mp4
+2025-11-16 19:37:02,921 - INFO - Audio-stripped file saved: jobs/20251116_180909/clips/fallback_3.mp4
+2025-11-16 19:37:02,921 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251116_180909/clips/fallback_3.mp4
+2025-11-16 19:37:03,322 - INFO - Final clips (4): ['jobs/20251116_180909/clips/scene_0.mp4', 'jobs/20251116_180909/clips/scene_1.mp4', 'jobs/20251116_180909/clips/scene_2.mp4', 'jobs/20251116_180909/clips/fallback_3.mp4']
+2025-11-16 21:25:58,731 - INFO - Loaded job: scenes=['war', 'dictionary', 'reef'], subtitles=present
+2025-11-16 21:25:58,732 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-16 21:25:58,734 - INFO - Existing job clips: []
+2025-11-16 21:25:59,105 - INFO - Trying query '[' for scene 'war'
+2025-11-16 21:25:59,105 - INFO - Pixabay search q='['
+2025-11-16 21:25:59,455 - INFO - Pixabay status 200 for q='['
+2025-11-16 21:25:59,757 - INFO - Trying query 'war' for scene 'war'
+2025-11-16 21:25:59,758 - INFO - Pixabay search q='war'
+2025-11-16 21:26:00,143 - INFO - Pixabay status 200 for q='war'
+2025-11-16 21:26:00,146 - INFO - Downloading https://cdn.pixabay.com/video/2022/11/07/138115-768324070_tiny.mp4 -> jobs/20251116_211833/clips/scene_0.mp4.download
+2025-11-16 21:26:00,617 - INFO - Saved jobs/20251116_211833/clips/scene_0.mp4.download (4421943 bytes)
+2025-11-16 21:26:00,619 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_211833/clips/scene_0.mp4.download -c:v copy -an jobs/20251116_211833/clips/scene_0.mp4
+2025-11-16 21:26:01,276 - INFO - Audio-stripped file saved: jobs/20251116_211833/clips/scene_0.mp4
+2025-11-16 21:26:01,277 - INFO - Saved clip for query 'war' -> jobs/20251116_211833/clips/scene_0.mp4
+2025-11-16 21:26:01,922 - INFO - Trying query '```json' for scene 'dictionary'
+2025-11-16 21:26:01,922 - INFO - Pixabay search q='```json'
+2025-11-16 21:26:02,252 - INFO - Pixabay status 200 for q='```json'
+2025-11-16 21:26:02,554 - INFO - Trying query 'dictionary' for scene 'dictionary'
+2025-11-16 21:26:02,555 - INFO - Pixabay search q='dictionary'
+2025-11-16 21:26:03,431 - INFO - Pixabay status 200 for q='dictionary'
+2025-11-16 21:26:03,433 - INFO - Downloading https://cdn.pixabay.com/video/2019/03/11/21941-323198485_tiny.mp4 -> jobs/20251116_211833/clips/scene_1.mp4.download
+2025-11-16 21:26:04,889 - INFO - Saved jobs/20251116_211833/clips/scene_1.mp4.download (9827346 bytes)
+2025-11-16 21:26:04,891 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_211833/clips/scene_1.mp4.download -c:v copy -an jobs/20251116_211833/clips/scene_1.mp4
+2025-11-16 21:26:05,300 - INFO - Audio-stripped file saved: jobs/20251116_211833/clips/scene_1.mp4
+2025-11-16 21:26:05,300 - INFO - Saved clip for query 'dictionary' -> jobs/20251116_211833/clips/scene_1.mp4
+2025-11-16 21:26:05,996 - INFO - Trying query 'coral reef underwater tropical paradise' for scene 'reef'
+2025-11-16 21:26:05,996 - INFO - Pixabay search q='coral reef underwater tropical paradise'
+2025-11-16 21:26:06,418 - INFO - Pixabay status 200 for q='coral reef underwater tropical paradise'
+2025-11-16 21:26:06,420 - INFO - Downloading https://cdn.pixabay.com/video/2021/08/19/85674-591865490_tiny.mp4 -> jobs/20251116_211833/clips/scene_2.mp4.download
+2025-11-16 21:26:06,898 - INFO - Saved jobs/20251116_211833/clips/scene_2.mp4.download (3076834 bytes)
+2025-11-16 21:26:06,900 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_211833/clips/scene_2.mp4.download -c:v copy -an jobs/20251116_211833/clips/scene_2.mp4
+2025-11-16 21:26:07,216 - INFO - Audio-stripped file saved: jobs/20251116_211833/clips/scene_2.mp4
+2025-11-16 21:26:07,216 - INFO - Saved clip for query 'coral reef underwater tropical paradise' -> jobs/20251116_211833/clips/scene_2.mp4
+2025-11-16 21:26:07,617 - INFO - Trying query 'reef' for scene 'reef'
+2025-11-16 21:26:07,617 - INFO - Pixabay search q='reef'
+2025-11-16 21:26:08,122 - INFO - Pixabay status 200 for q='reef'
+2025-11-16 21:26:08,125 - INFO - Downloading https://cdn.pixabay.com/video/2021/08/19/85674-591865490_tiny.mp4 -> jobs/20251116_211833/clips/scene_3.mp4.download
+2025-11-16 21:26:08,499 - INFO - Saved jobs/20251116_211833/clips/scene_3.mp4.download (3076834 bytes)
+2025-11-16 21:26:08,503 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_211833/clips/scene_3.mp4.download -c:v copy -an jobs/20251116_211833/clips/scene_3.mp4
+2025-11-16 21:26:08,755 - INFO - Audio-stripped file saved: jobs/20251116_211833/clips/scene_3.mp4
+2025-11-16 21:26:08,755 - INFO - Saved clip for query 'reef' -> jobs/20251116_211833/clips/scene_3.mp4
+2025-11-16 21:26:09,156 - INFO - Trying fallback query: cinematic landscape
+2025-11-16 21:26:09,156 - INFO - Pixabay search q='cinematic landscape'
+2025-11-16 21:26:09,528 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-16 21:26:09,530 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> jobs/20251116_211833/clips/fallback_4.mp4.download
+2025-11-16 21:26:09,969 - INFO - Saved jobs/20251116_211833/clips/fallback_4.mp4.download (3349656 bytes)
+2025-11-16 21:26:09,971 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_211833/clips/fallback_4.mp4.download -c:v copy -an jobs/20251116_211833/clips/fallback_4.mp4
+2025-11-16 21:26:10,296 - INFO - Audio-stripped file saved: jobs/20251116_211833/clips/fallback_4.mp4
+2025-11-16 21:26:10,296 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251116_211833/clips/fallback_4.mp4
+2025-11-16 21:26:10,697 - INFO - Final clips (5): ['jobs/20251116_211833/clips/scene_0.mp4', 'jobs/20251116_211833/clips/scene_1.mp4', 'jobs/20251116_211833/clips/scene_2.mp4', 'jobs/20251116_211833/clips/scene_3.mp4', 'jobs/20251116_211833/clips/fallback_4.mp4']
+2025-11-16 22:43:55,530 - INFO - Loaded job: scenes=['cliff', 'wind', 'ascent'], subtitles=present
+2025-11-16 22:43:55,531 - INFO - Desired clips computed: 4 (min=4 max=6)
+2025-11-16 22:43:55,533 - INFO - Existing job clips: []
+2025-11-16 22:43:55,851 - INFO - Trying query '```json' for scene 'cliff'
+2025-11-16 22:43:55,851 - INFO - Pixabay search q='```json'
+2025-11-16 22:43:56,333 - INFO - Pixabay status 200 for q='```json'
+2025-11-16 22:43:56,636 - INFO - Trying query 'cliff' for scene 'cliff'
+2025-11-16 22:43:56,638 - INFO - Pixabay search q='cliff'
+2025-11-16 22:43:57,046 - INFO - Pixabay status 200 for q='cliff'
+2025-11-16 22:43:57,050 - INFO - Downloading https://cdn.pixabay.com/video/2020/04/24/37088-413229662_tiny.mp4 -> jobs/20251116_224213/clips/scene_0.mp4.download
+2025-11-16 22:43:57,995 - INFO - Saved jobs/20251116_224213/clips/scene_0.mp4.download (7176683 bytes)
+2025-11-16 22:43:57,999 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_224213/clips/scene_0.mp4.download -c:v copy -an jobs/20251116_224213/clips/scene_0.mp4
+2025-11-16 22:43:58,874 - INFO - Audio-stripped file saved: jobs/20251116_224213/clips/scene_0.mp4
+2025-11-16 22:43:58,874 - INFO - Saved clip for query 'cliff' -> jobs/20251116_224213/clips/scene_0.mp4
+2025-11-16 22:43:59,536 - INFO - Trying query '```json' for scene 'wind'
+2025-11-16 22:43:59,536 - INFO - Pixabay search q='```json'
+2025-11-16 22:43:59,844 - INFO - Pixabay status 200 for q='```json'
+2025-11-16 22:44:00,147 - INFO - Trying query 'wind' for scene 'wind'
+2025-11-16 22:44:00,148 - INFO - Pixabay search q='wind'
+2025-11-16 22:44:00,490 - INFO - Pixabay status 200 for q='wind'
+2025-11-16 22:44:00,493 - INFO - Downloading https://cdn.pixabay.com/video/2018/05/11/16160-269534741_tiny.mp4 -> jobs/20251116_224213/clips/scene_1.mp4.download
+2025-11-16 22:44:00,825 - INFO - Saved jobs/20251116_224213/clips/scene_1.mp4.download (3159221 bytes)
+2025-11-16 22:44:00,827 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_224213/clips/scene_1.mp4.download -c:v copy -an jobs/20251116_224213/clips/scene_1.mp4
+2025-11-16 22:44:01,053 - INFO - Audio-stripped file saved: jobs/20251116_224213/clips/scene_1.mp4
+2025-11-16 22:44:01,053 - INFO - Saved clip for query 'wind' -> jobs/20251116_224213/clips/scene_1.mp4
+2025-11-16 22:44:01,753 - INFO - Trying query '```json' for scene 'ascent'
+2025-11-16 22:44:01,753 - INFO - Pixabay search q='```json'
+2025-11-16 22:44:02,062 - INFO - Pixabay status 200 for q='```json'
+2025-11-16 22:44:02,366 - INFO - Trying query 'ascent' for scene 'ascent'
+2025-11-16 22:44:02,367 - INFO - Pixabay search q='ascent'
+2025-11-16 22:44:02,733 - INFO - Pixabay status 200 for q='ascent'
+2025-11-16 22:44:02,736 - INFO - Downloading https://cdn.pixabay.com/video/2019/12/15/30221-380473792_tiny.mp4 -> jobs/20251116_224213/clips/scene_2.mp4.download
+2025-11-16 22:44:02,877 - INFO - Saved jobs/20251116_224213/clips/scene_2.mp4.download (1014146 bytes)
+2025-11-16 22:44:02,879 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_224213/clips/scene_2.mp4.download -c:v copy -an jobs/20251116_224213/clips/scene_2.mp4
+2025-11-16 22:44:03,051 - INFO - Audio-stripped file saved: jobs/20251116_224213/clips/scene_2.mp4
+2025-11-16 22:44:03,052 - INFO - Saved clip for query 'ascent' -> jobs/20251116_224213/clips/scene_2.mp4
+2025-11-16 22:44:03,453 - INFO - Trying fallback query: cinematic landscape
+2025-11-16 22:44:03,453 - INFO - Pixabay search q='cinematic landscape'
+2025-11-16 22:44:03,805 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-16 22:44:03,807 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> jobs/20251116_224213/clips/fallback_3.mp4.download
+2025-11-16 22:44:04,159 - INFO - Saved jobs/20251116_224213/clips/fallback_3.mp4.download (3349656 bytes)
+2025-11-16 22:44:04,161 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_224213/clips/fallback_3.mp4.download -c:v copy -an jobs/20251116_224213/clips/fallback_3.mp4
+2025-11-16 22:44:04,414 - INFO - Audio-stripped file saved: jobs/20251116_224213/clips/fallback_3.mp4
+2025-11-16 22:44:04,415 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251116_224213/clips/fallback_3.mp4
+2025-11-16 22:44:04,815 - INFO - Final clips (4): ['jobs/20251116_224213/clips/scene_0.mp4', 'jobs/20251116_224213/clips/scene_1.mp4', 'jobs/20251116_224213/clips/scene_2.mp4', 'jobs/20251116_224213/clips/fallback_3.mp4']
+2025-11-16 23:04:02,762 - INFO - Loaded job: scenes=['cliff', 'fear', 'victory'], subtitles=present
+2025-11-16 23:04:02,763 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-16 23:04:02,764 - INFO - Existing job clips: []
+2025-11-16 23:04:03,026 - INFO - Trying query 'person standing on edge of cliff' for scene 'cliff'
+2025-11-16 23:04:03,026 - INFO - Pixabay search q='person standing on edge of cliff'
+2025-11-16 23:04:03,421 - INFO - Pixabay status 200 for q='person standing on edge of cliff'
+2025-11-16 23:04:03,424 - INFO - Downloading https://cdn.pixabay.com/video/2020/04/24/37088-413229662_tiny.mp4 -> jobs/20251116_230235/clips/scene_0.mp4.download
+2025-11-16 23:04:04,195 - INFO - Saved jobs/20251116_230235/clips/scene_0.mp4.download (7176683 bytes)
+2025-11-16 23:04:04,197 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_0.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_0.mp4
+2025-11-16 23:04:04,468 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_0.mp4
+2025-11-16 23:04:04,469 - INFO - Saved clip for query 'person standing on edge of cliff' -> jobs/20251116_230235/clips/scene_0.mp4
+2025-11-16 23:04:04,869 - INFO - Trying query 'cliff' for scene 'cliff'
+2025-11-16 23:04:04,870 - INFO - Pixabay search q='cliff'
+2025-11-16 23:04:05,805 - INFO - Pixabay status 200 for q='cliff'
+2025-11-16 23:04:05,808 - INFO - Downloading https://cdn.pixabay.com/video/2020/04/24/37088-413229662_tiny.mp4 -> jobs/20251116_230235/clips/scene_1.mp4.download
+2025-11-16 23:04:06,585 - INFO - Saved jobs/20251116_230235/clips/scene_1.mp4.download (7176683 bytes)
+2025-11-16 23:04:06,587 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_1.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_1.mp4
+2025-11-16 23:04:06,869 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_1.mp4
+2025-11-16 23:04:06,869 - INFO - Saved clip for query 'cliff' -> jobs/20251116_230235/clips/scene_1.mp4
+2025-11-16 23:04:07,498 - INFO - Trying query '```json' for scene 'fear'
+2025-11-16 23:04:07,498 - INFO - Pixabay search q='```json'
+2025-11-16 23:04:07,834 - INFO - Pixabay status 200 for q='```json'
+2025-11-16 23:04:08,137 - INFO - Trying query 'fear' for scene 'fear'
+2025-11-16 23:04:08,138 - INFO - Pixabay search q='fear'
+2025-11-16 23:04:09,046 - INFO - Pixabay status 200 for q='fear'
+2025-11-16 23:04:09,049 - INFO - Downloading https://cdn.pixabay.com/video/2019/10/24/28237-368501613_tiny.mp4 -> jobs/20251116_230235/clips/scene_2.mp4.download
+2025-11-16 23:04:09,277 - INFO - Saved jobs/20251116_230235/clips/scene_2.mp4.download (1960616 bytes)
+2025-11-16 23:04:09,279 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_2.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_2.mp4
+2025-11-16 23:04:09,430 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_2.mp4
+2025-11-16 23:04:09,430 - INFO - Saved clip for query 'fear' -> jobs/20251116_230235/clips/scene_2.mp4
+2025-11-16 23:04:10,072 - INFO - Trying query '```json' for scene 'victory'
+2025-11-16 23:04:10,072 - INFO - Pixabay search q='```json'
+2025-11-16 23:04:10,401 - INFO - Pixabay status 200 for q='```json'
+2025-11-16 23:04:10,704 - INFO - Trying query 'victory' for scene 'victory'
+2025-11-16 23:04:10,705 - INFO - Pixabay search q='victory'
+2025-11-16 23:04:11,093 - INFO - Pixabay status 200 for q='victory'
+2025-11-16 23:04:11,097 - INFO - Downloading https://cdn.pixabay.com/video/2018/03/04/14721-258543668_tiny.mp4 -> jobs/20251116_230235/clips/scene_3.mp4.download
+2025-11-16 23:04:11,264 - INFO - Saved jobs/20251116_230235/clips/scene_3.mp4.download (619648 bytes)
+2025-11-16 23:04:11,267 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_3.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_3.mp4
+2025-11-16 23:04:11,548 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_3.mp4
+2025-11-16 23:04:11,549 - INFO - Saved clip for query 'victory' -> jobs/20251116_230235/clips/scene_3.mp4
+2025-11-16 23:04:11,950 - INFO - Trying fallback query: cinematic landscape
+2025-11-16 23:04:11,950 - INFO - Pixabay search q='cinematic landscape'
+2025-11-16 23:04:12,330 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-16 23:04:12,334 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> jobs/20251116_230235/clips/fallback_4.mp4.download
+2025-11-16 23:04:12,930 - INFO - Saved jobs/20251116_230235/clips/fallback_4.mp4.download (3349656 bytes)
+2025-11-16 23:04:12,933 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/fallback_4.mp4.download -c:v copy -an jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-16 23:04:13,154 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-16 23:04:13,155 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-16 23:04:13,555 - INFO - Final clips (5): ['jobs/20251116_230235/clips/scene_0.mp4', 'jobs/20251116_230235/clips/scene_1.mp4', 'jobs/20251116_230235/clips/scene_2.mp4', 'jobs/20251116_230235/clips/scene_3.mp4', 'jobs/20251116_230235/clips/fallback_4.mp4']
+2025-11-17 05:08:23,780 - INFO - Loaded job: scenes=['midnight', 'abandoned', 'portrait'], subtitles=present
+2025-11-17 05:08:23,780 - INFO - Desired clips computed: 4 (min=4 max=6)
+2025-11-17 05:08:23,790 - INFO - Existing job clips: []
+2025-11-17 05:08:24,153 - INFO - Trying query '```json' for scene 'midnight'
+2025-11-17 05:08:24,154 - INFO - Pixabay search q='```json'
+2025-11-17 05:08:24,589 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 05:08:24,893 - INFO - Trying query 'midnight' for scene 'midnight'
+2025-11-17 05:08:24,895 - INFO - Pixabay search q='midnight'
+2025-11-17 05:08:25,403 - INFO - Pixabay status 200 for q='midnight'
+2025-11-17 05:08:25,415 - INFO - Downloading https://cdn.pixabay.com/video/2019/11/08/28860-372055467_tiny.mp4 -> jobs/20251117_050542/clips/scene_0.mp4.download
+2025-11-17 05:08:26,131 - INFO - Saved jobs/20251117_050542/clips/scene_0.mp4.download (2019150 bytes)
+2025-11-17 05:08:26,138 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_050542/clips/scene_0.mp4.download -c:v copy -an jobs/20251117_050542/clips/scene_0.mp4
+2025-11-17 05:08:26,978 - INFO - Audio-stripped file saved: jobs/20251117_050542/clips/scene_0.mp4
+2025-11-17 05:08:26,979 - INFO - Saved clip for query 'midnight' -> jobs/20251117_050542/clips/scene_0.mp4
+2025-11-17 05:08:27,731 - INFO - Trying query '```json' for scene 'abandoned'
+2025-11-17 05:08:27,732 - INFO - Pixabay search q='```json'
+2025-11-17 05:08:28,119 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 05:08:28,423 - INFO - Trying query 'abandoned' for scene 'abandoned'
+2025-11-17 05:08:28,425 - INFO - Pixabay search q='abandoned'
+2025-11-17 05:08:28,820 - INFO - Pixabay status 200 for q='abandoned'
+2025-11-17 05:08:28,825 - INFO - Downloading https://cdn.pixabay.com/video/2020/04/28/37417-414024531_tiny.mp4 -> jobs/20251117_050542/clips/scene_1.mp4.download
+2025-11-17 05:08:29,049 - INFO - Saved jobs/20251117_050542/clips/scene_1.mp4.download (839961 bytes)
+2025-11-17 05:08:29,053 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_050542/clips/scene_1.mp4.download -c:v copy -an jobs/20251117_050542/clips/scene_1.mp4
+2025-11-17 05:08:29,451 - INFO - Audio-stripped file saved: jobs/20251117_050542/clips/scene_1.mp4
+2025-11-17 05:08:29,451 - INFO - Saved clip for query 'abandoned' -> jobs/20251117_050542/clips/scene_1.mp4
+2025-11-17 05:08:30,155 - INFO - Trying query '```json' for scene 'portrait'
+2025-11-17 05:08:30,156 - INFO - Pixabay search q='```json'
+2025-11-17 05:08:30,567 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 05:08:30,871 - INFO - Trying query 'portrait' for scene 'portrait'
+2025-11-17 05:08:30,872 - INFO - Pixabay search q='portrait'
+2025-11-17 05:08:31,493 - INFO - Pixabay status 200 for q='portrait'
+2025-11-17 05:08:31,497 - INFO - Downloading https://cdn.pixabay.com/video/2018/03/31/15305-262921865_tiny.mp4 -> jobs/20251117_050542/clips/scene_2.mp4.download
+2025-11-17 05:08:31,736 - INFO - Saved jobs/20251117_050542/clips/scene_2.mp4.download (1111945 bytes)
+2025-11-17 05:08:31,740 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_050542/clips/scene_2.mp4.download -c:v copy -an jobs/20251117_050542/clips/scene_2.mp4
+2025-11-17 05:08:32,012 - INFO - Audio-stripped file saved: jobs/20251117_050542/clips/scene_2.mp4
+2025-11-17 05:08:32,013 - INFO - Saved clip for query 'portrait' -> jobs/20251117_050542/clips/scene_2.mp4
+2025-11-17 05:08:32,414 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 05:08:32,414 - INFO - Pixabay search q='cinematic landscape'
+2025-11-17 05:08:32,848 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-17 05:08:32,851 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> jobs/20251117_050542/clips/fallback_3.mp4.download
+2025-11-17 05:08:33,448 - INFO - Saved jobs/20251117_050542/clips/fallback_3.mp4.download (3349656 bytes)
+2025-11-17 05:08:33,451 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_050542/clips/fallback_3.mp4.download -c:v copy -an jobs/20251117_050542/clips/fallback_3.mp4
+2025-11-17 05:08:33,927 - INFO - Audio-stripped file saved: jobs/20251117_050542/clips/fallback_3.mp4
+2025-11-17 05:08:33,928 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251117_050542/clips/fallback_3.mp4
+2025-11-17 05:08:34,329 - INFO - Final clips (4): ['jobs/20251117_050542/clips/scene_0.mp4', 'jobs/20251117_050542/clips/scene_1.mp4', 'jobs/20251117_050542/clips/scene_2.mp4', 'jobs/20251117_050542/clips/fallback_3.mp4']
+2025-11-17 12:12:22,046 - INFO - Loaded job: scenes=['bedroom', 'paralysis', 'presence'], subtitles=present
+2025-11-17 12:12:22,047 - INFO - Desired clips computed: 4 (min=4 max=6)
+2025-11-17 12:12:22,050 - INFO - Existing job clips: []
+2025-11-17 12:12:22,474 - INFO - Trying query '```json' for scene 'bedroom'
+2025-11-17 12:12:22,475 - INFO - Pixabay search q='```json'
+2025-11-17 12:12:22,987 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:12:23,291 - INFO - Trying query 'bedroom' for scene 'bedroom'
+2025-11-17 12:12:23,293 - INFO - Pixabay search q='bedroom'
+2025-11-17 12:12:23,699 - INFO - Pixabay status 200 for q='bedroom'
+2025-11-17 12:12:23,709 - INFO - Downloading https://cdn.pixabay.com/video/2015/09/08/729-138678099_tiny.mp4 -> /app/jobs/20251117_120934/clips/scene_0.mp4.download
+2025-11-17 12:12:24,092 - INFO - Saved /app/jobs/20251117_120934/clips/scene_0.mp4.download (331595 bytes)
+2025-11-17 12:12:24,104 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_120934/clips/scene_0.mp4.download -c:v copy -an /app/jobs/20251117_120934/clips/scene_0.mp4
+2025-11-17 12:12:25,971 - INFO - Audio-stripped file saved: /app/jobs/20251117_120934/clips/scene_0.mp4
+2025-11-17 12:12:25,980 - INFO - Saved clip for query 'bedroom' -> /app/jobs/20251117_120934/clips/scene_0.mp4
+2025-11-17 12:12:26,664 - INFO - Trying query '```json' for scene 'paralysis'
+2025-11-17 12:12:26,665 - INFO - Pixabay search q='```json'
+2025-11-17 12:12:27,102 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:12:27,411 - INFO - Trying query 'paralysis' for scene 'paralysis'
+2025-11-17 12:12:27,413 - INFO - Pixabay search q='paralysis'
+2025-11-17 12:12:27,948 - INFO - Pixabay status 200 for q='paralysis'
+2025-11-17 12:12:27,952 - INFO - Downloading https://cdn.pixabay.com/video/2020/05/19/39521-422803379_tiny.mp4 -> /app/jobs/20251117_120934/clips/scene_1.mp4.download
+2025-11-17 12:12:28,168 - INFO - Saved /app/jobs/20251117_120934/clips/scene_1.mp4.download (387686 bytes)
+2025-11-17 12:12:28,173 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_120934/clips/scene_1.mp4.download -c:v copy -an /app/jobs/20251117_120934/clips/scene_1.mp4
+2025-11-17 12:12:28,571 - INFO - Audio-stripped file saved: /app/jobs/20251117_120934/clips/scene_1.mp4
+2025-11-17 12:12:28,572 - INFO - Saved clip for query 'paralysis' -> /app/jobs/20251117_120934/clips/scene_1.mp4
+2025-11-17 12:12:29,315 - INFO - Trying query '```json' for scene 'presence'
+2025-11-17 12:12:29,316 - INFO - Pixabay search q='```json'
+2025-11-17 12:12:29,720 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:12:30,024 - INFO - Trying query 'presence' for scene 'presence'
+2025-11-17 12:12:30,026 - INFO - Pixabay search q='presence'
+2025-11-17 12:12:30,386 - INFO - Pixabay status 200 for q='presence'
+2025-11-17 12:12:30,390 - INFO - Downloading https://cdn.pixabay.com/video/2020/04/25/37152-413256612_tiny.mp4 -> /app/jobs/20251117_120934/clips/scene_2.mp4.download
+2025-11-17 12:12:30,808 - INFO - Saved /app/jobs/20251117_120934/clips/scene_2.mp4.download (2063275 bytes)
+2025-11-17 12:12:30,811 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_120934/clips/scene_2.mp4.download -c:v copy -an /app/jobs/20251117_120934/clips/scene_2.mp4
+2025-11-17 12:12:31,260 - INFO - Audio-stripped file saved: /app/jobs/20251117_120934/clips/scene_2.mp4
+2025-11-17 12:12:31,260 - INFO - Saved clip for query 'presence' -> /app/jobs/20251117_120934/clips/scene_2.mp4
+2025-11-17 12:12:31,661 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 12:12:31,662 - INFO - Pixabay search q='cinematic landscape'
+2025-11-17 12:12:32,117 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-17 12:12:32,123 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> /app/jobs/20251117_120934/clips/fallback_3.mp4.download
+2025-11-17 12:12:32,787 - INFO - Saved /app/jobs/20251117_120934/clips/fallback_3.mp4.download (3349656 bytes)
+2025-11-17 12:12:32,790 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_120934/clips/fallback_3.mp4.download -c:v copy -an /app/jobs/20251117_120934/clips/fallback_3.mp4
+2025-11-17 12:12:33,211 - INFO - Audio-stripped file saved: /app/jobs/20251117_120934/clips/fallback_3.mp4
+2025-11-17 12:12:33,211 - INFO - Saved fallback clip 'cinematic landscape' -> /app/jobs/20251117_120934/clips/fallback_3.mp4
+2025-11-17 12:12:33,612 - INFO - Final clips (4): ['/app/jobs/20251117_120934/clips/scene_0.mp4', '/app/jobs/20251117_120934/clips/scene_1.mp4', '/app/jobs/20251117_120934/clips/scene_2.mp4', '/app/jobs/20251117_120934/clips/fallback_3.mp4']
+2025-11-17 12:35:03,508 - INFO - Loaded job: scenes=['text-overlay', 'reaction', 'meme-image'], subtitles=present
+2025-11-17 12:35:03,508 - INFO - Desired clips computed: 4 (min=4 max=6)
+2025-11-17 12:35:03,511 - INFO - Existing job clips: []
+2025-11-17 12:35:03,923 - INFO - Trying query '```json' for scene 'text-overlay'
+2025-11-17 12:35:03,923 - INFO - Pixabay search q='```json'
+2025-11-17 12:35:04,280 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:35:04,584 - INFO - Trying query 'text-overlay' for scene 'text-overlay'
+2025-11-17 12:35:04,586 - INFO - Pixabay search q='text-overlay'
+2025-11-17 12:35:04,952 - INFO - Pixabay status 200 for q='text-overlay'
+2025-11-17 12:35:04,956 - INFO - Downloading https://cdn.pixabay.com/video/2020/08/30/48569-454825064_tiny.mp4 -> /app/jobs/20251117_123320/clips/scene_0.mp4.download
+2025-11-17 12:35:05,356 - INFO - Saved /app/jobs/20251117_123320/clips/scene_0.mp4.download (3138656 bytes)
+2025-11-17 12:35:05,358 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_123320/clips/scene_0.mp4.download -c:v copy -an /app/jobs/20251117_123320/clips/scene_0.mp4
+2025-11-17 12:35:05,769 - INFO - Audio-stripped file saved: /app/jobs/20251117_123320/clips/scene_0.mp4
+2025-11-17 12:35:05,769 - INFO - Saved clip for query 'text-overlay' -> /app/jobs/20251117_123320/clips/scene_0.mp4
+2025-11-17 12:35:06,483 - INFO - Trying query '```json' for scene 'reaction'
+2025-11-17 12:35:06,484 - INFO - Pixabay search q='```json'
+2025-11-17 12:35:06,947 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:35:07,252 - INFO - Trying query 'reaction' for scene 'reaction'
+2025-11-17 12:35:07,254 - INFO - Pixabay search q='reaction'
+2025-11-17 12:35:07,776 - INFO - Pixabay status 200 for q='reaction'
+2025-11-17 12:35:07,780 - INFO - Downloading https://cdn.pixabay.com/video/2021/02/13/65133-512069343_tiny.mp4 -> /app/jobs/20251117_123320/clips/scene_1.mp4.download
+2025-11-17 12:35:08,468 - INFO - Saved /app/jobs/20251117_123320/clips/scene_1.mp4.download (2350387 bytes)
+2025-11-17 12:35:08,472 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_123320/clips/scene_1.mp4.download -c:v copy -an /app/jobs/20251117_123320/clips/scene_1.mp4
+2025-11-17 12:35:08,879 - INFO - Audio-stripped file saved: /app/jobs/20251117_123320/clips/scene_1.mp4
+2025-11-17 12:35:08,879 - INFO - Saved clip for query 'reaction' -> /app/jobs/20251117_123320/clips/scene_1.mp4
+2025-11-17 12:35:09,596 - INFO - Trying query '```json' for scene 'meme-image'
+2025-11-17 12:35:09,597 - INFO - Pixabay search q='```json'
+2025-11-17 12:35:09,990 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:35:10,294 - INFO - Trying query 'meme-image' for scene 'meme-image'
+2025-11-17 12:35:10,296 - INFO - Pixabay search q='meme-image'
+2025-11-17 12:35:10,709 - INFO - Pixabay status 200 for q='meme-image'
+2025-11-17 12:35:10,725 - INFO - Downloading https://cdn.pixabay.com/video/2017/01/07/7127-336300875_tiny.mp4 -> /app/jobs/20251117_123320/clips/scene_2.mp4.download
+2025-11-17 12:35:11,493 - INFO - Saved /app/jobs/20251117_123320/clips/scene_2.mp4.download (4306501 bytes)
+2025-11-17 12:35:11,499 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_123320/clips/scene_2.mp4.download -c:v copy -an /app/jobs/20251117_123320/clips/scene_2.mp4
+2025-11-17 12:35:11,844 - INFO - Audio-stripped file saved: /app/jobs/20251117_123320/clips/scene_2.mp4
+2025-11-17 12:35:11,844 - INFO - Saved clip for query 'meme-image' -> /app/jobs/20251117_123320/clips/scene_2.mp4
+2025-11-17 12:35:12,245 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 12:35:12,246 - INFO - Pixabay search q='cinematic landscape'
+2025-11-17 12:35:12,772 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-17 12:35:12,775 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> /app/jobs/20251117_123320/clips/fallback_3.mp4.download
+2025-11-17 12:35:13,400 - INFO - Saved /app/jobs/20251117_123320/clips/fallback_3.mp4.download (3349656 bytes)
+2025-11-17 12:35:13,404 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_123320/clips/fallback_3.mp4.download -c:v copy -an /app/jobs/20251117_123320/clips/fallback_3.mp4
+2025-11-17 12:35:13,730 - INFO - Audio-stripped file saved: /app/jobs/20251117_123320/clips/fallback_3.mp4
+2025-11-17 12:35:13,730 - INFO - Saved fallback clip 'cinematic landscape' -> /app/jobs/20251117_123320/clips/fallback_3.mp4
+2025-11-17 12:35:14,131 - INFO - Final clips (4): ['/app/jobs/20251117_123320/clips/scene_0.mp4', '/app/jobs/20251117_123320/clips/scene_1.mp4', '/app/jobs/20251117_123320/clips/scene_2.mp4', '/app/jobs/20251117_123320/clips/fallback_3.mp4']
+2025-11-17 12:45:31,498 - INFO - Loaded job: scenes=['unboxing', 'usage', 'closeup'], subtitles=present
+2025-11-17 12:45:31,499 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 12:45:31,501 - INFO - Existing job clips: []
+2025-11-17 12:45:31,958 - INFO - Trying query '```json' for scene 'unboxing'
+2025-11-17 12:45:31,959 - INFO - Pixabay search q='```json'
+2025-11-17 12:45:32,436 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:45:32,740 - INFO - Trying query 'unboxing' for scene 'unboxing'
+2025-11-17 12:45:32,742 - INFO - Pixabay search q='unboxing'
+2025-11-17 12:45:33,096 - INFO - Pixabay status 200 for q='unboxing'
+2025-11-17 12:45:33,702 - INFO - Trying query '```json' for scene 'usage'
+2025-11-17 12:45:33,702 - INFO - Pixabay search q='```json'
+2025-11-17 12:45:34,083 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:45:34,387 - INFO - Trying query 'usage' for scene 'usage'
+2025-11-17 12:45:34,390 - INFO - Pixabay search q='usage'
+2025-11-17 12:45:34,738 - INFO - Pixabay status 200 for q='usage'
+2025-11-17 12:45:35,337 - INFO - Trying query '```json' for scene 'closeup'
+2025-11-17 12:45:35,338 - INFO - Pixabay search q='```json'
+2025-11-17 12:45:35,772 - INFO - Pixabay status 200 for q='```json'
+2025-11-17 12:45:36,077 - INFO - Trying query 'closeup' for scene 'closeup'
+2025-11-17 12:45:36,079 - INFO - Pixabay search q='closeup'
+2025-11-17 12:45:36,500 - INFO - Pixabay status 200 for q='closeup'
+2025-11-17 12:45:36,505 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/01/11066-228113758_tiny.mp4 -> /app/jobs/20251117_124235/clips/scene_0.mp4.download
+2025-11-17 12:45:36,935 - INFO - Saved /app/jobs/20251117_124235/clips/scene_0.mp4.download (1912160 bytes)
+2025-11-17 12:45:36,943 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_124235/clips/scene_0.mp4.download -c:v copy -an /app/jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 12:45:37,349 - INFO - Audio-stripped file saved: /app/jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 12:45:37,349 - INFO - Saved clip for query 'closeup' -> /app/jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 12:45:37,751 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 12:45:37,751 - INFO - Pixabay search q='cinematic landscape'
+2025-11-17 12:45:38,258 - INFO - Pixabay status 200 for q='cinematic landscape'
+2025-11-17 12:45:38,263 - INFO - Downloading https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4 -> /app/jobs/20251117_124235/clips/fallback_1.mp4.download
+2025-11-17 12:45:38,906 - INFO - Saved /app/jobs/20251117_124235/clips/fallback_1.mp4.download (3349656 bytes)
+2025-11-17 12:45:38,914 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_124235/clips/fallback_1.mp4.download -c:v copy -an /app/jobs/20251117_124235/clips/fallback_1.mp4
+2025-11-17 12:45:39,436 - INFO - Audio-stripped file saved: /app/jobs/20251117_124235/clips/fallback_1.mp4
+2025-11-17 12:45:39,437 - INFO - Saved fallback clip 'cinematic landscape' -> /app/jobs/20251117_124235/clips/fallback_1.mp4
+2025-11-17 12:45:39,837 - INFO - Trying fallback query: motivational nature
+2025-11-17 12:45:39,838 - INFO - Pixabay search q='motivational nature'
+2025-11-17 12:45:40,316 - INFO - Pixabay status 200 for q='motivational nature'
+2025-11-17 12:45:40,322 - INFO - Downloading https://cdn.pixabay.com/video/2020/02/19/32589-393989916_tiny.mp4 -> /app/jobs/20251117_124235/clips/fallback_2.mp4.download
+2025-11-17 12:45:40,630 - INFO - Saved /app/jobs/20251117_124235/clips/fallback_2.mp4.download (605939 bytes)
+2025-11-17 12:45:40,635 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_124235/clips/fallback_2.mp4.download -c:v copy -an /app/jobs/20251117_124235/clips/fallback_2.mp4
+2025-11-17 12:45:41,071 - INFO - Audio-stripped file saved: /app/jobs/20251117_124235/clips/fallback_2.mp4
+2025-11-17 12:45:41,071 - INFO - Saved fallback clip 'motivational nature' -> /app/jobs/20251117_124235/clips/fallback_2.mp4
+2025-11-17 12:45:41,472 - INFO - Trying fallback query: city skyline sunrise
+2025-11-17 12:45:41,473 - INFO - Pixabay search q='city skyline sunrise'
+2025-11-17 12:45:41,996 - INFO - Pixabay status 200 for q='city skyline sunrise'
+2025-11-17 12:45:42,001 - INFO - Downloading https://cdn.pixabay.com/video/2021/07/08/80724-573496156_tiny.mp4 -> /app/jobs/20251117_124235/clips/fallback_3.mp4.download
+2025-11-17 12:45:43,649 - INFO - Saved /app/jobs/20251117_124235/clips/fallback_3.mp4.download (7311563 bytes)
+2025-11-17 12:45:43,655 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_124235/clips/fallback_3.mp4.download -c:v copy -an /app/jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 12:45:44,182 - INFO - Audio-stripped file saved: /app/jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 12:45:44,183 - INFO - Saved fallback clip 'city skyline sunrise' -> /app/jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 12:45:44,584 - INFO - Trying fallback query: people celebrating
+2025-11-17 12:45:44,584 - INFO - Pixabay search q='people celebrating'
+2025-11-17 12:45:44,969 - INFO - Pixabay status 200 for q='people celebrating'
+2025-11-17 12:45:44,973 - INFO - Downloading https://cdn.pixabay.com/video/2015/12/11/1630-148614385_tiny.mp4 -> /app/jobs/20251117_124235/clips/fallback_4.mp4.download
+2025-11-17 12:45:45,257 - INFO - Saved /app/jobs/20251117_124235/clips/fallback_4.mp4.download (1208161 bytes)
+2025-11-17 12:45:45,261 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i /app/jobs/20251117_124235/clips/fallback_4.mp4.download -c:v copy -an /app/jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 12:45:45,547 - INFO - Audio-stripped file saved: /app/jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 12:45:45,548 - INFO - Saved fallback clip 'people celebrating' -> /app/jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 12:45:45,949 - INFO - Final clips (5): ['/app/jobs/20251117_124235/clips/scene_0.mp4', '/app/jobs/20251117_124235/clips/fallback_1.mp4', '/app/jobs/20251117_124235/clips/fallback_2.mp4', '/app/jobs/20251117_124235/clips/fallback_3.mp4', '/app/jobs/20251117_124235/clips/fallback_4.mp4']
+2025-11-17 13:21:25,722 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:21:25,724 - INFO - Existing job clips: ['jobs/20251116_230235/clips/fallback_4.mp4', 'jobs/20251116_230235/clips/scene_0.mp4', 'jobs/20251116_230235/clips/scene_1.mp4', 'jobs/20251116_230235/clips/scene_2.mp4', 'jobs/20251116_230235/clips/scene_3.mp4']
+2025-11-17 13:21:25,724 - INFO - Enough existing clips found in job folder (5) — reusing.
+2025-11-17 13:21:57,395 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:21:57,396 - INFO - Existing job clips: []
+2025-11-17 13:22:11,048 - INFO - Downloading https://videos.pexels.com/video-files/3123961/3123961-sd_426_240_24fps.mp4 -> jobs/20251116_230235/clips/scene_0.mp4.download
+2025-11-17 13:22:11,198 - INFO - Saved jobs/20251116_230235/clips/scene_0.mp4.download (1837298 bytes)
+2025-11-17 13:22:11,199 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_0.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_0.mp4
+2025-11-17 13:22:11,734 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_0.mp4
+2025-11-17 13:22:11,735 - INFO - Saved clip for scene 'cliff' -> jobs/20251116_230235/clips/scene_0.mp4 (score=60.0 source=pexels)
+2025-11-17 13:22:24,283 - INFO - Downloading https://videos.pexels.com/video-files/34659098/14690795_640_360_30fps.mp4 -> jobs/20251116_230235/clips/scene_1.mp4.download
+2025-11-17 13:22:24,411 - INFO - Saved jobs/20251116_230235/clips/scene_1.mp4.download (558109 bytes)
+2025-11-17 13:22:24,413 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_1.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_1.mp4
+2025-11-17 13:22:24,553 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_1.mp4
+2025-11-17 13:22:24,554 - INFO - Saved clip for scene 'fear' -> jobs/20251116_230235/clips/scene_1.mp4 (score=71.0 source=pexels)
+2025-11-17 13:22:38,172 - INFO - Downloading https://videos.pexels.com/video-files/34659098/14690795_640_360_30fps.mp4 -> jobs/20251116_230235/clips/scene_2.mp4.download
+2025-11-17 13:22:38,302 - INFO - Saved jobs/20251116_230235/clips/scene_2.mp4.download (558109 bytes)
+2025-11-17 13:22:38,304 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/scene_2.mp4.download -c:v copy -an jobs/20251116_230235/clips/scene_2.mp4
+2025-11-17 13:22:38,437 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/scene_2.mp4
+2025-11-17 13:22:38,438 - INFO - Saved clip for scene 'victory' -> jobs/20251116_230235/clips/scene_2.mp4 (score=100.0 source=pexels)
+2025-11-17 13:22:38,738 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 13:22:40,494 - INFO - Downloading https://videos.pexels.com/video-files/34724032/14719083_640_360_30fps.mp4 -> jobs/20251116_230235/clips/fallback_3.mp4.download
+2025-11-17 13:22:40,719 - INFO - Saved jobs/20251116_230235/clips/fallback_3.mp4.download (1434534 bytes)
+2025-11-17 13:22:40,720 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/fallback_3.mp4.download -c:v copy -an jobs/20251116_230235/clips/fallback_3.mp4
+2025-11-17 13:22:40,801 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/fallback_3.mp4
+2025-11-17 13:22:40,801 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251116_230235/clips/fallback_3.mp4
+2025-11-17 13:22:41,101 - INFO - Trying fallback query: motivational nature
+2025-11-17 13:22:42,849 - INFO - Downloading https://videos.pexels.com/video-files/3191899/3191899-sd_426_240_25fps.mp4 -> jobs/20251116_230235/clips/fallback_4.mp4.download
+2025-11-17 13:22:44,540 - INFO - Saved jobs/20251116_230235/clips/fallback_4.mp4.download (508362 bytes)
+2025-11-17 13:22:44,541 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251116_230235/clips/fallback_4.mp4.download -c:v copy -an jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-17 13:22:44,615 - INFO - Audio-stripped file saved: jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-17 13:22:44,615 - INFO - Saved fallback clip 'motivational nature' -> jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-17 13:22:44,915 - INFO - Final clips (5): ['jobs/20251116_230235/clips/scene_0.mp4', 'jobs/20251116_230235/clips/scene_1.mp4', 'jobs/20251116_230235/clips/scene_2.mp4', 'jobs/20251116_230235/clips/fallback_3.mp4', 'jobs/20251116_230235/clips/fallback_4.mp4']
+2025-11-17 13:43:48,136 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:43:48,136 - INFO - Existing job clips: ['jobs/20251116_230235/clips/fallback_3.mp4', 'jobs/20251116_230235/clips/fallback_4.mp4', 'jobs/20251116_230235/clips/scene_0.mp4', 'jobs/20251116_230235/clips/scene_1.mp4', 'jobs/20251116_230235/clips/scene_2.mp4']
+2025-11-17 13:43:48,136 - INFO - Enough existing clips found in job folder (5) — reusing.
+2025-11-17 13:44:34,380 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:44:34,381 - INFO - Existing job clips: ['jobs/20251116_230235/clips/fallback_3.mp4', 'jobs/20251116_230235/clips/fallback_4.mp4', 'jobs/20251116_230235/clips/scene_0.mp4', 'jobs/20251116_230235/clips/scene_1.mp4', 'jobs/20251116_230235/clips/scene_2.mp4']
+2025-11-17 13:44:34,381 - INFO - Enough existing clips found in job folder (5) — reusing.
+2025-11-17 13:46:42,449 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:46:42,450 - INFO - Existing job clips: ['/app/jobs/20251116_230235/clips/fallback_3.mp4', '/app/jobs/20251116_230235/clips/fallback_4.mp4', '/app/jobs/20251116_230235/clips/scene_0.mp4', '/app/jobs/20251116_230235/clips/scene_1.mp4', '/app/jobs/20251116_230235/clips/scene_2.mp4']
+2025-11-17 13:46:42,450 - INFO - Enough existing clips found in job folder (5) — reusing.
+2025-11-17 13:47:43,314 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:47:43,315 - INFO - Existing job clips: []
+2025-11-17 13:47:55,221 - INFO - Downloading https://videos.pexels.com/video-files/34659098/14690795_640_360_30fps.mp4 -> jobs/20251117_124235/clips/scene_0.mp4.download
+2025-11-17 13:47:55,378 - INFO - Saved jobs/20251117_124235/clips/scene_0.mp4.download (558109 bytes)
+2025-11-17 13:47:55,379 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/scene_0.mp4.download -c:v copy -an jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 13:47:55,663 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 13:47:55,663 - INFO - Saved clip for scene 'unboxing' -> jobs/20251117_124235/clips/scene_0.mp4 (score=0.0 source=pexels)
+2025-11-17 13:48:08,672 - INFO - Downloading https://videos.pexels.com/video-files/34659098/14690795_640_360_30fps.mp4 -> jobs/20251117_124235/clips/scene_1.mp4.download
+2025-11-17 13:48:08,748 - INFO - Saved jobs/20251117_124235/clips/scene_1.mp4.download (558109 bytes)
+2025-11-17 13:48:08,749 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/scene_1.mp4.download -c:v copy -an jobs/20251117_124235/clips/scene_1.mp4
+2025-11-17 13:48:08,835 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/scene_1.mp4
+2025-11-17 13:48:08,835 - INFO - Saved clip for scene 'usage' -> jobs/20251117_124235/clips/scene_1.mp4 (score=100.0 source=pexels)
+2025-11-17 13:48:21,249 - INFO - Downloading https://cdn.pixabay.com/video/2016/01/05/1844-150885307_medium.mp4 -> jobs/20251117_124235/clips/scene_2.mp4.download
+2025-11-17 13:48:22,352 - INFO - Saved jobs/20251117_124235/clips/scene_2.mp4.download (15609840 bytes)
+2025-11-17 13:48:22,355 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/scene_2.mp4.download -c:v copy -an jobs/20251117_124235/clips/scene_2.mp4
+2025-11-17 13:48:22,533 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/scene_2.mp4
+2025-11-17 13:48:22,534 - INFO - Saved clip for scene 'closeup' -> jobs/20251117_124235/clips/scene_2.mp4 (score=59.0 source=pixabay)
+2025-11-17 13:48:22,834 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 13:48:24,132 - INFO - Downloading https://videos.pexels.com/video-files/34724032/14719083_640_360_30fps.mp4 -> jobs/20251117_124235/clips/fallback_3.mp4.download
+2025-11-17 13:48:24,269 - INFO - Saved jobs/20251117_124235/clips/fallback_3.mp4.download (1434534 bytes)
+2025-11-17 13:48:24,270 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/fallback_3.mp4.download -c:v copy -an jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 13:48:24,353 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 13:48:24,354 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 13:48:24,654 - INFO - Trying fallback query: motivational nature
+2025-11-17 13:48:26,464 - INFO - Downloading https://videos.pexels.com/video-files/3191899/3191899-sd_426_240_25fps.mp4 -> jobs/20251117_124235/clips/fallback_4.mp4.download
+2025-11-17 13:48:26,565 - INFO - Saved jobs/20251117_124235/clips/fallback_4.mp4.download (508362 bytes)
+2025-11-17 13:48:26,566 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/fallback_4.mp4.download -c:v copy -an jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 13:48:26,690 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 13:48:26,690 - INFO - Saved fallback clip 'motivational nature' -> jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 13:48:26,991 - INFO - Final clips (5): ['jobs/20251117_124235/clips/scene_0.mp4', 'jobs/20251117_124235/clips/scene_1.mp4', 'jobs/20251117_124235/clips/scene_2.mp4', 'jobs/20251117_124235/clips/fallback_3.mp4', 'jobs/20251117_124235/clips/fallback_4.mp4']
+2025-11-17 13:50:21,082 - INFO - Desired clips computed: 5 (min=4 max=6)
+2025-11-17 13:50:21,083 - INFO - Existing job clips: []
+2025-11-17 13:50:33,437 - INFO - Downloading https://videos.pexels.com/video-files/34659098/14690795_640_360_30fps.mp4 -> jobs/20251117_124235/clips/scene_0.mp4.download
+2025-11-17 13:50:33,524 - INFO - Saved jobs/20251117_124235/clips/scene_0.mp4.download (558109 bytes)
+2025-11-17 13:50:33,525 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/scene_0.mp4.download -c:v copy -an jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 13:50:33,613 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 13:50:33,613 - INFO - Saved clip for scene 'unboxing' -> jobs/20251117_124235/clips/scene_0.mp4 (score=0.0 source=pexels)
+2025-11-17 13:50:45,572 - INFO - Downloading https://videos.pexels.com/video-files/5607901/5607901-sd_426_240_24fps.mp4 -> jobs/20251117_124235/clips/scene_1.mp4.download
+2025-11-17 13:50:47,463 - INFO - Saved jobs/20251117_124235/clips/scene_1.mp4.download (681255 bytes)
+2025-11-17 13:50:47,464 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/scene_1.mp4.download -c:v copy -an jobs/20251117_124235/clips/scene_1.mp4
+2025-11-17 13:50:47,534 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/scene_1.mp4
+2025-11-17 13:50:47,534 - INFO - Saved clip for scene 'usage' -> jobs/20251117_124235/clips/scene_1.mp4 (score=100.0 source=pexels)
+2025-11-17 13:51:00,631 - INFO - Downloading https://cdn.pixabay.com/video/2016/01/05/1844-150885307_medium.mp4 -> jobs/20251117_124235/clips/scene_2.mp4.download
+2025-11-17 13:51:01,683 - INFO - Saved jobs/20251117_124235/clips/scene_2.mp4.download (15609840 bytes)
+2025-11-17 13:51:01,684 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/scene_2.mp4.download -c:v copy -an jobs/20251117_124235/clips/scene_2.mp4
+2025-11-17 13:51:01,853 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/scene_2.mp4
+2025-11-17 13:51:01,853 - INFO - Saved clip for scene 'closeup' -> jobs/20251117_124235/clips/scene_2.mp4 (score=59.0 source=pixabay)
+2025-11-17 13:51:02,154 - INFO - Trying fallback query: cinematic landscape
+2025-11-17 13:51:03,950 - INFO - Downloading https://videos.pexels.com/video-files/34724032/14719083_640_360_30fps.mp4 -> jobs/20251117_124235/clips/fallback_3.mp4.download
+2025-11-17 13:51:04,098 - INFO - Saved jobs/20251117_124235/clips/fallback_3.mp4.download (1434534 bytes)
+2025-11-17 13:51:04,099 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/fallback_3.mp4.download -c:v copy -an jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 13:51:04,182 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 13:51:04,182 - INFO - Saved fallback clip 'cinematic landscape' -> jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 13:51:04,483 - INFO - Trying fallback query: motivational nature
+2025-11-17 13:51:06,345 - INFO - Downloading https://videos.pexels.com/video-files/3191899/3191899-sd_426_240_25fps.mp4 -> jobs/20251117_124235/clips/fallback_4.mp4.download
+2025-11-17 13:51:06,432 - INFO - Saved jobs/20251117_124235/clips/fallback_4.mp4.download (508362 bytes)
+2025-11-17 13:51:06,433 - INFO - Running ffmpeg to strip audio: ffmpeg -y -i jobs/20251117_124235/clips/fallback_4.mp4.download -c:v copy -an jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 13:51:06,545 - INFO - Audio-stripped file saved: jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 13:51:06,545 - INFO - Saved fallback clip 'motivational nature' -> jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 13:51:06,846 - INFO - Final clips (5): ['jobs/20251117_124235/clips/scene_0.mp4', 'jobs/20251117_124235/clips/scene_1.mp4', 'jobs/20251117_124235/clips/scene_2.mp4', 'jobs/20251117_124235/clips/fallback_3.mp4', 'jobs/20251117_124235/clips/fallback_4.mp4']
+2025-11-17 14:00:23,172 - INFO - Need 5 clips
+2025-11-17 15:40:10,562 - INFO - fetch_clips_for_job: scenes=['scene1', 'scene2', 'scene3'] desired=3
+2025-11-17 15:40:18,414 - INFO - Scene 'scene1' -> trying 11 queries
+2025-11-17 15:41:18,312 - INFO - Downloading https://videos.pexels.com/video-files/4065630/4065630-sd_226_426_25fps.mp4 -> jobs/20251117_153116/clips/clip_0.raw.mp4
+2025-11-17 15:41:18,573 - INFO - Selected clip for scene 'scene1' -> jobs/20251117_153116/clips/clip_0.mp4 (score=100.0 source=pexels)
+2025-11-17 15:41:26,192 - INFO - Scene 'scene2' -> trying 10 queries
+2025-11-17 15:42:01,314 - INFO - Downloading https://videos.pexels.com/video-files/6633341/6633341-sd_240_426_25fps.mp4 -> jobs/20251117_153116/clips/clip_1.raw.mp4
+2025-11-17 15:42:01,563 - INFO - Selected clip for scene 'scene2' -> jobs/20251117_153116/clips/clip_1.mp4 (score=55.0 source=pexels)
+2025-11-17 15:42:09,031 - INFO - Scene 'scene3' -> trying 11 queries
+2025-11-17 15:42:55,099 - INFO - Downloading https://videos.pexels.com/video-files/5989753/5989753-sd_240_426_25fps.mp4 -> jobs/20251117_153116/clips/clip_2.raw.mp4
+2025-11-17 15:42:55,369 - INFO - Selected clip for scene 'scene3' -> jobs/20251117_153116/clips/clip_2.mp4 (score=100.0 source=pexels)
+2025-11-17 15:42:55,569 - INFO - Final clips: ['jobs/20251117_153116/clips/clip_0.mp4', 'jobs/20251117_153116/clips/clip_1.mp4', 'jobs/20251117_153116/clips/clip_2.mp4']
+2025-11-17 16:11:58,854 - INFO - Subtitle-based clip fetch → 7 clips needed
+2025-11-17 16:12:06,722 - INFO - Subtitle 0: “Python3 என்பது ஒரு திறன்படுத்தப்பட்ட” → 12 queries
+2025-11-17 16:13:51,282 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/5944210/5944210-sd_240_426_30fps.mp4
+2025-11-17 16:14:00,087 - INFO - Subtitle 1: “பயன்பாட்டு மொழியாகும். இது பெரும்பாலும்” → 11 queries
+2025-11-17 16:15:36,644 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/6633341/6633341-sd_240_426_25fps.mp4
+2025-11-17 16:15:44,472 - INFO - Subtitle 2: “பயன்பாட்டு மொழிகளில் ஒன்றாக கருதப்படுகிறது.” → 12 queries
+2025-11-17 16:17:09,421 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/34767687/14740028_360_640_24fps.mp4
+2025-11-17 16:17:18,208 - INFO - Subtitle 3: “பைத்தான் மற்றும் செல்லியால் உருவாக்கப்பட்டது.” → 12 queries
+2025-11-17 16:18:38,691 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/7576801/7576801-sd_360_640_30fps.mp4
+2025-11-17 16:18:46,919 - INFO - Subtitle 4: “இது பல்வேறு நிரலாக்க நோக்கங்களுக்கு” → 12 queries
+2025-11-17 16:20:18,469 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/7977564/7977564-sd_240_426_30fps.mp4
+2025-11-17 16:20:26,470 - INFO - Subtitle 5: “பயன்படுத்தப்படுகிறது. இது பல நிரலாக்க” → 12 queries
+2025-11-17 16:21:53,820 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/5925283/5925283-sd_240_426_24fps.mp4
+2025-11-17 16:22:02,826 - INFO - Subtitle 6: “நோக்கங்களுக்கு பயன்படுத்தப்படுகிறது.” → 12 queries
+2025-11-17 16:23:31,465 - INFO - Selected clip 6 → https://videos.pexels.com/video-files/12893577/12893577-sd_240_426_24fps.mp4
+2025-11-17 16:23:31,716 - INFO - Final selected clips = 7
+2025-11-17 17:24:42,026 - INFO - Subtitle-based clip fetch → 11 clips needed
+2025-11-17 17:24:50,510 - INFO - Subtitle 0: “Python 3 is the latest version of the
+Python programming language” → 12 queries
+2025-11-17 17:26:39,150 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/10994870/10994870-sd_240_426_25fps.mp4
+2025-11-17 17:26:47,698 - INFO - Subtitle 1: “released in 2008. It includes several
+improvements over its predecessor” → 12 queries
+2025-11-17 17:29:50,921 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/4821447/4821447-sd_240_426_25fps.mp4
+2025-11-17 17:29:58,932 - INFO - Subtitle 2: “Python 2. Some of the key features of
+Python 3 include better Unicode support” → 12 queries
+2025-11-17 17:32:28,084 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/7382293/7382293-sd_360_640_30fps.mp4
+2025-11-17 17:32:36,299 - INFO - Subtitle 3: “improved exception handling” → 12 queries
+2025-11-17 17:34:23,926 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/34679079/14699224_360_640_30fps.mp4
+2025-11-17 17:34:32,208 - INFO - Subtitle 4: “and a more consistent syntax. Python 3
+also includes a number of built-in data” → 12 queries
+2025-11-17 17:35:52,150 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/7308291/7308291-sd_360_640_24fps.mp4
+2025-11-17 17:36:00,395 - INFO - Subtitle 5: “such as bytes and bytearray” → 12 queries
+2025-11-17 17:37:17,974 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/6781918/6781918-sd_240_426_30fps.mp4
+2025-11-17 17:37:26,029 - INFO - Subtitle 6: “which are not available in Python 2.
+Additionally” → 12 queries
+2025-11-17 17:38:43,719 - INFO - Selected clip 6 → https://videos.pexels.com/video-files/25935023/11922054_360_640_24fps.mp4
+2025-11-17 17:38:51,625 - INFO - Subtitle 7: “Python 3 has a number of built-in
+functions” → 12 queries
+2025-11-17 17:40:39,966 - INFO - Selected clip 7 → https://videos.pexels.com/video-files/5801986/5801986-sd_240_426_25fps.mp4
+2025-11-17 17:40:47,979 - INFO - Subtitle 8: “such as the print function” → 12 queries
+2025-11-17 17:42:31,179 - INFO - Selected clip 8 → https://videos.pexels.com/video-files/34718457/14716717_360_438_30fps.mp4
+2025-11-17 17:42:39,476 - INFO - Subtitle 9: “which replaces the old print statement.
+Overall” → 12 queries
+2025-11-17 17:44:12,291 - INFO - Selected clip 9 → https://videos.pexels.com/video-files/5390854/5390854-sd_226_426_30fps.mp4
+2025-11-17 17:44:20,297 - INFO - Subtitle 10: “Python 3 is a more modern and efficient
+version of the Python language.” → 12 queries
+2025-11-17 17:45:45,104 - INFO - Selected clip 10 → https://videos.pexels.com/video-files/6177737/6177737-sd_240_426_24fps.mp4
+2025-11-17 17:45:45,355 - INFO - Final selected clips = 11
+2025-11-17 17:54:06,565 - INFO - Subtitle-based clip fetch → 7 clips needed
+2025-11-17 17:54:16,098 - INFO - Subtitle 0: “Facebook's latest algorithm update aims to reduce misinformation” → 12 queries
+2025-11-17 17:57:06,858 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/5583184/5583184-sd_240_426_30fps.mp4
+2025-11-17 17:57:16,181 - INFO - Subtitle 1: “and promote high-quality content. The update will prioritize” → 12 queries
+2025-11-17 18:00:14,373 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/7565387/7565387-sd_240_426_25fps.mp4
+2025-11-17 18:00:24,574 - INFO - Subtitle 2: “posts from trusted sources and reduce the visibility” → 12 queries
+2025-11-17 18:03:00,235 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/4728249/4728249-sd_240_426_25fps.mp4
+2025-11-17 18:03:09,319 - INFO - Subtitle 3: “of posts that contain false information. This change” → 12 queries
+2025-11-17 18:04:38,964 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/6771767/6771767-sd_240_426_30fps.mp4
+2025-11-17 18:04:48,272 - INFO - Subtitle 4: “is part of Facebook's ongoing efforts to improve” → 12 queries
+2025-11-17 18:06:38,773 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/7841583/7841583-sd_240_426_30fps.mp4
+2025-11-17 18:06:48,472 - INFO - Subtitle 5: “the user experience and combat the spread of” → 12 queries
+2025-11-17 18:08:49,766 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/4058009/4058009-sd_240_426_20fps.mp4
+2025-11-17 18:08:58,563 - INFO - Subtitle 6: “misinformation.” → 12 queries
+2025-11-17 18:10:23,537 - INFO - Selected clip 6 → https://videos.pexels.com/video-files/7870936/7870936-sd_226_426_25fps.mp4
+2025-11-17 18:10:23,788 - INFO - Final selected clips = 7
+2025-11-17 18:44:55,463 - INFO - Subtitle-based clip fetch → 6 clips needed
+2025-11-17 18:45:03,282 - INFO - Subtitle 0: “Dogs have an incredible sense of smell,” → 10 queries
+2025-11-17 18:48:42,529 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/5534290/5534290-sd_240_426_30fps.mp4
+2025-11-17 18:48:50,930 - INFO - Subtitle 1: “with up to 300 million olfactory receptors” → 10 queries
+2025-11-17 18:51:33,977 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/31861348/13572256_360_640_24fps.mp4
+2025-11-17 18:51:41,725 - INFO - Subtitle 2: “compared to only 6 million in humans.” → 10 queries
+2025-11-17 18:54:45,668 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/2834230/2834230-sd_240_426_15fps.mp4
+2025-11-17 18:54:53,176 - INFO - Subtitle 3: “They can detect scents 10,000 times better” → 10 queries
+2025-11-17 18:56:28,626 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/19147636/19147636-sd_240_426_30fps.mp4
+2025-11-17 18:56:36,396 - INFO - Subtitle 4: “than us. Their keen sense of smell” → 10 queries
+2025-11-17 18:58:04,671 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/34478393/14610257_360_640_30fps.mp4
+2025-11-17 18:58:12,989 - INFO - Subtitle 5: “helps them track prey and detect danger.” → 10 queries
+2025-11-17 18:59:58,751 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/17029736/17029736-sd_240_426_24fps.mp4
+2025-11-17 18:59:59,002 - INFO - Final selected clips = 6
+2025-11-17 19:44:20,760 - INFO - Subtitle-based clip fetch → 6 clips needed
+2025-11-17 19:44:29,519 - INFO - Subtitle 0: “The Apple 17 Pro camera is a
+game-changer. With its advanced quad-cam” → 10 queries
+2025-11-17 19:47:36,426 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/4065921/4065921-sd_226_426_25fps.mp4
+2025-11-17 19:47:45,665 - INFO - Subtitle 1: “you can capture stunning photos and
+videos. But how does it perform in real-” → 10 queries
+2025-11-17 19:49:16,016 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/9075530/9075530-sd_360_640_30fps.mp4
+2025-11-17 19:49:24,664 - INFO - Subtitle 2: “testing its low-light capabilities” → 10 queries
+2025-11-17 19:51:50,259 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/7390070/7390070-sd_360_640_30fps.mp4
+2025-11-17 19:51:59,390 - INFO - Subtitle 3: “portrait mode” → 10 queries
+2025-11-17 19:54:10,526 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/19057033/19057033-sd_240_426_30fps.mp4
+2025-11-17 19:54:20,765 - INFO - Subtitle 4: “and video recording. The results are
+impressive” → 10 queries
+2025-11-17 19:56:14,284 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/9032408/9032408-sd_240_426_25fps.mp4
+2025-11-17 19:56:23,447 - INFO - Subtitle 5: “but is it worth the hefty price tag?” → 10 queries
+2025-11-17 19:58:43,602 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/34221571/14503994_360_640_25fps.mp4
+2025-11-17 19:58:43,853 - INFO - Final selected clips = 6
+2025-11-17 21:14:45,916 - INFO - Subtitle-based clip fetch → 6 clips needed
+2025-11-17 21:14:54,034 - INFO - Subtitle 0: “A majestic lion” → 6 queries
+2025-11-17 21:16:45,944 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/30393112/13025091_360_640_24fps.mp4
+2025-11-17 21:16:54,293 - INFO - Subtitle 1: “roams the savannah,” → 6 queries
+2025-11-17 21:18:32,456 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/11760755/11760755-sd_226_426_30fps.mp4
+2025-11-17 21:32:15,468 - INFO - Subtitle-based clip fetch → 7 clips needed
+2025-11-17 21:32:23,690 - INFO - Subtitle 0: “In the savannah,” → 6 queries
+2025-11-17 21:33:43,534 - INFO - Selected clip 0 → https://cdn.pixabay.com/video/2025/03/13/264385_large.mp4
+2025-11-17 21:33:51,956 - INFO - Subtitle 1: “a majestic lion” → 6 queries
+2025-11-17 21:35:04,913 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/11760752/11760752-sd_226_426_30fps.mp4
+2025-11-17 21:35:12,634 - INFO - Subtitle 2: “roams, its golden” → 6 queries
+2025-11-17 21:36:40,105 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/32043391/13659112_360_640_30fps.mp4
+2025-11-17 21:36:47,843 - INFO - Subtitle 3: “fur glistening in” → 6 queries
+2025-11-17 21:37:46,265 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/5981556/5981556-sd_226_426_25fps.mp4
+2025-11-17 21:37:53,943 - INFO - Subtitle 4: “the sunlight as” → 6 queries
+2025-11-17 21:38:48,166 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/20054216/20054216-sd_240_426_30fps.mp4
+2025-11-17 21:38:56,300 - INFO - Subtitle 5: “it searches for” → 6 queries
+2025-11-17 21:39:51,842 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/29551101/12720559_360_640_30fps.mp4
+2025-11-17 21:39:59,336 - INFO - Subtitle 6: “its next meal.” → 6 queries
+2025-11-17 21:40:46,045 - INFO - Selected clip 6 → https://videos.pexels.com/video-files/28612967/12432797_360_640_60fps.mp4
+2025-11-17 21:40:46,296 - INFO - Final selected clips = 7
+2025-11-18 18:25:30,409 - INFO - Subtitle-based clip fetch → 4 clips needed
+2025-11-18 18:25:38,858 - INFO - Subtitle 0: “I've been using the Samsung S24 for a
+week now” → 10 queries
+2025-11-18 18:28:10,431 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/30742633/13150648_360_640_30fps.mp4
+2025-11-18 18:28:19,019 - INFO - Subtitle 1: “and I'm blown away by its crystal-clear
+4K display and lightning-fast charging.” → 10 queries
+2025-11-18 18:30:59,535 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/3710529/3710529-sd_226_426_25fps.mp4
+2025-11-18 18:31:08,452 - INFO - Subtitle 2: “streaming” → 10 queries
+2025-11-18 18:34:59,818 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/7914927/7914927-sd_240_426_30fps.mp4
+2025-11-18 18:35:08,516 - INFO - Subtitle 3: “and everyday use.” → 10 queries
+2025-11-18 18:37:54,981 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/4035096/4035096-sd_240_426_16fps.mp4
+2025-11-18 18:37:55,231 - INFO - Final selected clips = 4
+2025-11-18 19:12:23,427 - INFO - Subtitle-based clip fetch → 8 clips needed
+2025-11-18 19:12:34,556 - INFO - Subtitle 0: “Experience the vibrant” → 7 queries
+2025-11-18 19:15:47,774 - INFO - Subtitle-based clip fetch → 6 clips needed
+2025-11-18 19:15:56,907 - INFO - Subtitle 0: “Mars” → 10 queries
+2025-11-18 19:16:21,300 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/6693848/6693848-sd_226_426_30fps.mp4
+2025-11-18 19:16:31,415 - INFO - Subtitle 1: “flavors and aromas” → 7 queries
+2025-11-18 19:18:04,551 - INFO - Selected clip 0 → https://videos.pexels.com/video-files/8474631/8474631-sd_240_426_30fps.mp4
+2025-11-18 19:18:12,739 - INFO - Subtitle 1: “the second smallest planet in our solar
+system” → 10 queries
+2025-11-18 19:18:53,519 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/10200316/10200316-sd_360_640_25fps.mp4
+2025-11-18 19:19:01,995 - INFO - Subtitle 2: “of Indian cuisine,” → 7 queries
+2025-11-19 04:52:10,258 - INFO - Selected clip 1 → https://videos.pexels.com/video-files/34042082/14437035_360_640_30fps.mp4
+2025-11-19 04:52:20,290 - INFO - Subtitle 2: “is a rocky world with a thin
+atmosphere. It's about half the size of Earth Earth” → 10 queries
+2025-11-19 04:54:02,465 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/12035998/12035998-sd_240_426_24fps.mp4
+2025-11-19 04:54:12,207 - INFO - Subtitle 3: “with a blend” → 7 queries
+2025-11-19 04:56:23,619 - INFO - Selected clip 2 → https://videos.pexels.com/video-files/7041996/7041996-sd_240_426_24fps.mp4
+2025-11-19 04:56:34,526 - INFO - Subtitle 3: “orbit. Mars has polar ice caps and
+evidence of ancient rivers and lakes. Sc” → 10 queries
+2025-11-19 04:57:31,395 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/13019800/13019800-sd_240_426_25fps.mp4
+2025-11-19 04:57:43,608 - INFO - Subtitle 4: “of spices and” → 7 queries
+2025-11-19 05:01:21,340 - INFO - Selected clip 4 → https://videos.pexels.com/video-files/13019799/13019799-sd_240_426_25fps.mp4
+2025-11-19 05:01:33,766 - INFO - Subtitle 5: “herbs that will” → 7 queries
+2025-11-19 05:03:09,217 - INFO - Selected clip 3 → https://videos.pexels.com/video-files/18392909/18392909-sd_240_426_30fps.mp4
+2025-11-19 05:03:18,995 - INFO - Subtitle 4: “may have had a watery past” → 10 queries
+2025-11-19 05:04:46,856 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/11571662/11571662-sd_240_426_25fps.mp4
+2025-11-19 05:04:57,989 - INFO - Subtitle 6: “tantalize your taste” → 7 queries
+2025-11-19 05:08:31,859 - INFO - Selected clip 6 → https://videos.pexels.com/video-files/3139867/3139867-sd_240_426_30fps.mp4
+2025-11-19 05:08:39,476 - INFO - Selected clip 4 → https://cdn.pixabay.com/video/2025/06/03/283431_large.mp4
+2025-11-19 05:08:43,276 - INFO - Subtitle 7: “buds.” → 7 queries
+2025-11-19 05:08:49,116 - INFO - Subtitle 5: “with liquid water flowing on its
+surface. This discovery has sparked inte” → 10 queries
+2025-11-19 05:12:26,817 - INFO - Selected clip 5 → https://videos.pexels.com/video-files/34755966/14734150_360_640_30fps.mp4
+2025-11-19 05:12:27,067 - INFO - Final selected clips = 6

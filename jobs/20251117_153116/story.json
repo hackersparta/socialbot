@@ -1,0 +1,108 @@
+{
+  "main_theme": "techfacts",
+  "sub_theme": "python",
+  "language": "tamil",
+  "length_mode": "long",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "Python3 என்பது ஒரு திறன்படுத்தப்பட்ட பயன்பாட்டு மொழியாகும். இது பெரும்பாலும் பயன்பாட்டு மொழிகளில் ஒன்றாக கருதப்படுகிறது. பைத்தான் மற்றும் செல்லியால் உருவாக்கப்பட்டது. இது பல்வேறு நிரலாக்க நோக்கங்களுக்கு பயன்படுத்தப்படுகிறது. இது பல நிரலாக்க நோக்கங்களுக்கு பயன்படுத்தப்படுகிறது.",
+  "scenes": [
+    "scene1",
+    "scene2",
+    "scene3"
+  ],
+  "title": "பைத்தான் பற்றி சில புதிர்கள்",
+  "cta": "பைத்தான் பற்றிய மேலும் பல புதிர்களை காண்போம்.",
+  "visuals": {
+    "scene1": [
+      "hands typing on laptop screen closeup",
+      "laptop screen displaying python code closeup",
+      "python logo on laptop screen closeup",
+      "hands holding laptop closeup",
+      "laptop on table closeup",
+      "python code on screen closeup",
+      "hands coding on laptop closeup",
+      "laptop screen displaying python output closeup",
+      "python book on table closeup",
+      "hands reading python book closeup"
+    ],
+    "scene2": [
+      "python code on screen closeup",
+      "hands coding on laptop closeup",
+      "laptop screen displaying python output closeup",
+      "python logo on laptop screen closeup",
+      "hands holding laptop closeup",
+      "laptop on table closeup",
+      "python book on table closeup",
+      "hands reading python book closeup",
+      "python code on screen closeup",
+      "hands typing on laptop screen closeup"
+    ],
+    "scene3": [
+      "python logo on laptop screen closeup",
+      "hands holding laptop closeup",
+      "laptop on table closeup",
+      "python book on table closeup",
+      "hands reading python book closeup",
+      "python code on screen closeup",
+      "hands coding on laptop closeup",
+      "laptop screen displaying python output closeup",
+      "hands typing on laptop screen closeup",
+      "laptop screen displaying python code closeup"
+    ]
+  },
+  "raw_model_response": {
+    "story": "Python3 என்பது ஒரு திறன்படுத்தப்பட்ட பயன்பாட்டு மொழியாகும். இது பெரும்பாலும் பயன்பாட்டு மொழிகளில் ஒன்றாக கருதப்படுகிறது. பைத்தான் மற்றும் செல்லியால் உருவாக்கப்பட்டது. இது பல்வேறு நிரலாக்க நோக்கங்களுக்கு பயன்படுத்தப்படுகிறது. இது பல நிரலாக்க நோக்கங்களுக்கு பயன்படுத்தப்படுகிறது.",
+    "scenes": [
+      "scene1",
+      "scene2",
+      "scene3"
+    ],
+    "title": "பைத்தான் பற்றி சில புதிர்கள்",
+    "cta": "பைத்தான் பற்றிய மேலும் பல புதிர்களை காண்போம்.",
+    "visuals": {
+      "scene1": [
+        "hands typing on laptop screen closeup",
+        "laptop screen displaying python code closeup",
+        "python logo on laptop screen closeup",
+        "hands holding laptop closeup",
+        "laptop on table closeup",
+        "python code on screen closeup",
+        "hands coding on laptop closeup",
+        "laptop screen displaying python output closeup",
+        "python book on table closeup",
+        "hands reading python book closeup"
+      ],
+      "scene2": [
+        "python code on screen closeup",
+        "hands coding on laptop closeup",
+        "laptop screen displaying python output closeup",
+        "python logo on laptop screen closeup",
+        "hands holding laptop closeup",
+        "laptop on table closeup",
+        "python book on table closeup",
+        "hands reading python book closeup",
+        "python code on screen closeup",
+        "hands typing on laptop screen closeup"
+      ],
+      "scene3": [
+        "python logo on laptop screen closeup",
+        "hands holding laptop closeup",
+        "laptop on table closeup",
+        "python book on table closeup",
+        "hands reading python book closeup",
+        "python code on screen closeup",
+        "hands coding on laptop closeup",
+        "laptop screen displaying python output closeup",
+        "hands typing on laptop screen closeup",
+        "laptop screen displaying python code closeup"
+      ]
+    },
+    "main_theme": "techfacts",
+    "sub_theme": "python",
+    "language": "tamil",
+    "length_mode": "long",
+    "trending_mode": false
+  },
+  "created_at": "2025-11-17T15:31:17.965060Z"
+}

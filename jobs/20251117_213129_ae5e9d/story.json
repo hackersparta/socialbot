@@ -1,0 +1,72 @@
+{
+  "main_theme": "animals",
+  "sub_theme": "lion",
+  "language": "english",
+  "length_mode": "short",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "In the savannah, a majestic lion roams, its golden fur glistening in the sunlight as it searches for its next meal.",
+  "scenes": [
+    "lion roaming savannah",
+    "lion stalking prey",
+    "lion in sunlight"
+  ],
+  "title": "The King of the Savannah",
+  "cta": "Learn more about lions",
+  "visuals": {
+    "lion roaming savannah": [
+      "lion walking in savannah grasslands",
+      "lion roaming open plains",
+      "lion in grasslands with acacia trees",
+      "lion walking in wild savannah"
+    ],
+    "lion stalking prey": [
+      "lion stalking zebra in savannah",
+      "lion sneaking up on antelope",
+      "lion stalking wildebeest in grasslands",
+      "lion stalking prey in savannah grass"
+    ],
+    "lion in sunlight": [
+      "lion basking in sunlight",
+      "lion in sunlight with savannah background",
+      "lion with golden fur in sunlight",
+      "lion relaxing in sunlight"
+    ]
+  },
+  "raw_model_response": {
+    "story": "In the savannah, a majestic lion roams, its golden fur glistening in the sunlight as it searches for its next meal.",
+    "scenes": [
+      "lion roaming savannah",
+      "lion stalking prey",
+      "lion in sunlight"
+    ],
+    "title": "The King of the Savannah",
+    "cta": "Learn more about lions",
+    "visuals": {
+      "lion roaming savannah": [
+        "lion walking in savannah grasslands",
+        "lion roaming open plains",
+        "lion in grasslands with acacia trees",
+        "lion walking in wild savannah"
+      ],
+      "lion stalking prey": [
+        "lion stalking zebra in savannah",
+        "lion sneaking up on antelope",
+        "lion stalking wildebeest in grasslands",
+        "lion stalking prey in savannah grass"
+      ],
+      "lion in sunlight": [
+        "lion basking in sunlight",
+        "lion in sunlight with savannah background",
+        "lion with golden fur in sunlight",
+        "lion relaxing in sunlight"
+      ]
+    },
+    "main_theme": "animals",
+    "sub_theme": "lion",
+    "language": "english",
+    "length_mode": "short",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-17T21:31:30.829253Z"
+}

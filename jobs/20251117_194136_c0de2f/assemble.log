@@ -1,0 +1,12 @@
+2025-11-17 20:31:55,625 — INFO — Assemble started for jobdir=/app/jobs/20251117_194136_c0de2f
+2025-11-17 20:31:55,627 — INFO — Subtitle style: font=DejaVu-Sans color=white stroke=5 box=True position=bottom
+2025-11-17 20:31:55,628 — DEBUG — Processing subtitle 0 (duration=6.00) -> clip=/app/jobs/20251117_194136_c0de2f/clips/clip_0.mp4
+2025-11-17 20:31:56,845 — DEBUG — Processing subtitle 1 (duration=6.00) -> clip=/app/jobs/20251117_194136_c0de2f/clips/clip_1.mp4
+2025-11-17 20:31:58,089 — DEBUG — Processing subtitle 2 (duration=2.14) -> clip=/app/jobs/20251117_194136_c0de2f/clips/clip_2.mp4
+2025-11-17 20:31:58,986 — DEBUG — Processing subtitle 3 (duration=0.86) -> clip=/app/jobs/20251117_194136_c0de2f/clips/clip_3.mp4
+2025-11-17 20:31:59,797 — DEBUG — Processing subtitle 4 (duration=3.00) -> clip=/app/jobs/20251117_194136_c0de2f/clips/clip_4.mp4
+2025-11-17 20:32:01,260 — DEBUG — Processing subtitle 5 (duration=3.77) -> clip=/app/jobs/20251117_194136_c0de2f/clips/clip_5.mp4
+2025-11-17 20:32:02,362 — INFO — Concatenating 6 segments
+2025-11-17 20:32:02,469 — INFO — Found voice.wav (duration=21.76s), final video duration=21.76s
+2025-11-17 20:32:02,470 — INFO — Rendering final video to /app/jobs/20251117_194136_c0de2f/final_video.mp4 (fps=30)
+2025-11-17 20:38:36,872 — INFO — Final video saved: /app/jobs/20251117_194136_c0de2f/final_video.mp4

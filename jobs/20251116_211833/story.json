@@ -1,0 +1,22 @@
+{
+  "theme": "techfacts",
+  "model": "llama-3.1-8b-instant",
+  "story": "The shortest war in history was between Britain and Zanzibar on August 27, 1896, and lasted only 38 minutes. The longest word in the English language, according to the Oxford English Dictionary, is pneumonoultramicroscopicsilicovolcanoconiosis, a lung disease caused by inhaling silica particles. The Great Barrier Reef is the largest coral reef system in the world, spanning over 2,300 kilometers off the coast of Australia.",
+  "scenes": [
+    "war",
+    "dictionary",
+    "reef"
+  ],
+  "title": "Mind-Blowing Facts",
+  "cta": "",
+  "raw_model_response": {
+    "story": "The shortest war in history was between Britain and Zanzibar on August 27, 1896, and lasted only 38 minutes. The longest word in the English language, according to the Oxford English Dictionary, is pneumonoultramicroscopicsilicovolcanoconiosis, a lung disease caused by inhaling silica particles. The Great Barrier Reef is the largest coral reef system in the world, spanning over 2,300 kilometers off the coast of Australia.",
+    "scenes": [
+      "war",
+      "dictionary",
+      "reef"
+    ],
+    "title": "Mind-Blowing Facts"
+  },
+  "created_at": "2025-11-16T21:18:33.845518Z"
+}

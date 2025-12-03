@@ -1,0 +1,22 @@
+{
+  "theme": "horror",
+  "model": "llama-3.1-8b-instant",
+  "story": "As I lay in bed, I couldn't shake the feeling that something was watching me. It wasn't until I heard my own voice whisper 'goodnight' back to me that I realized I wasn't alone. The darkness seemed to coalesce into a presence, its cold breath on the back of my neck. I was paralyzed with fear as it leaned in close, its voice a chilling whisper in my ear.",
+  "scenes": [
+    "bedroom",
+    "paralysis",
+    "presence"
+  ],
+  "title": "The Watcher in the Dark",
+  "cta": "",
+  "raw_model_response": {
+    "story": "As I lay in bed, I couldn't shake the feeling that something was watching me. It wasn't until I heard my own voice whisper 'goodnight' back to me that I realized I wasn't alone. The darkness seemed to coalesce into a presence, its cold breath on the back of my neck. I was paralyzed with fear as it leaned in close, its voice a chilling whisper in my ear.",
+    "scenes": [
+      "bedroom",
+      "paralysis",
+      "presence"
+    ],
+    "title": "The Watcher in the Dark"
+  },
+  "created_at": "2025-11-17T12:09:35.174510Z"
+}

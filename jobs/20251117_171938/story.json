@@ -1,0 +1,108 @@
+{
+  "main_theme": "techfacts",
+  "sub_theme": "python",
+  "language": "english",
+  "length_mode": "medium",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "Python 3 is the latest version of the Python programming language, released in 2008. It includes several improvements over its predecessor, Python 2. Some of the key features of Python 3 include better Unicode support, improved exception handling, and a more consistent syntax. Python 3 also includes a number of built-in data types, such as bytes and bytearray, which are not available in Python 2. Additionally, Python 3 has a number of built-in functions, such as the print function, which replaces the old print statement. Overall, Python 3 is a more modern and efficient version of the Python language.",
+  "scenes": [
+    "python3 intro",
+    "python3 features",
+    "python3 benefits"
+  ],
+  "title": "Python 3 Facts",
+  "cta": "Learn more about Python 3",
+  "visuals": {
+    "python3 intro": [
+      "hands typing on laptop keyboard closeup",
+      "laptop screen displaying python code",
+      "python logo on screen",
+      "Python 3 programming language introduction",
+      "Latest version of Python language released",
+      "Python 3 features and improvements",
+      "Python 3 key features and benefits",
+      "Python 3 programming language overview",
+      "Introduction to Python 3 language",
+      "Python 3 language features and syntax"
+    ],
+    "python3 features": [
+      "infographic showing python 3 features",
+      "hands holding up a tablet with python code",
+      "closeup of a programmer's hands on a keyboard",
+      "Python 3 improved exception handling",
+      "Python 3 better Unicode support",
+      "Python 3 consistent syntax and coding",
+      "Python 3 built-in data types bytes",
+      "Python 3 built-in functions and methods",
+      "Python 3 improved performance and speed",
+      "Python 3 new features and updates"
+    ],
+    "python3 benefits": [
+      "programmers working together on a project",
+      "laptop screen displaying a successful python project",
+      "infographic highlighting python 3 benefits",
+      "Python 3 advantages and benefits",
+      "Why choose Python 3 programming language",
+      "Python 3 benefits for developers and users",
+      "Python 3 improved efficiency and productivity",
+      "Python 3 benefits for web and mobile",
+      "Python 3 advantages for data science and AI",
+      "Python 3 benefits for machine learning and more"
+    ]
+  },
+  "raw_model_response": {
+    "story": "Python 3 is the latest version of the Python programming language, released in 2008. It includes several improvements over its predecessor, Python 2. Some of the key features of Python 3 include better Unicode support, improved exception handling, and a more consistent syntax. Python 3 also includes a number of built-in data types, such as bytes and bytearray, which are not available in Python 2. Additionally, Python 3 has a number of built-in functions, such as the print function, which replaces the old print statement. Overall, Python 3 is a more modern and efficient version of the Python language.",
+    "scenes": [
+      "python3 intro",
+      "python3 features",
+      "python3 benefits"
+    ],
+    "title": "Python 3 Facts",
+    "cta": "Learn more about Python 3",
+    "visuals": {
+      "python3 intro": [
+        "hands typing on laptop keyboard closeup",
+        "laptop screen displaying python code",
+        "python logo on screen",
+        "Python 3 programming language introduction",
+        "Latest version of Python language released",
+        "Python 3 features and improvements",
+        "Python 3 key features and benefits",
+        "Python 3 programming language overview",
+        "Introduction to Python 3 language",
+        "Python 3 language features and syntax"
+      ],
+      "python3 features": [
+        "infographic showing python 3 features",
+        "hands holding up a tablet with python code",
+        "closeup of a programmer's hands on a keyboard",
+        "Python 3 improved exception handling",
+        "Python 3 better Unicode support",
+        "Python 3 consistent syntax and coding",
+        "Python 3 built-in data types bytes",
+        "Python 3 built-in functions and methods",
+        "Python 3 improved performance and speed",
+        "Python 3 new features and updates"
+      ],
+      "python3 benefits": [
+        "programmers working together on a project",
+        "laptop screen displaying a successful python project",
+        "infographic highlighting python 3 benefits",
+        "Python 3 advantages and benefits",
+        "Why choose Python 3 programming language",
+        "Python 3 benefits for developers and users",
+        "Python 3 improved efficiency and productivity",
+        "Python 3 benefits for web and mobile",
+        "Python 3 advantages for data science and AI",
+        "Python 3 benefits for machine learning and more"
+      ]
+    },
+    "main_theme": "techfacts",
+    "sub_theme": "python",
+    "language": "english",
+    "length_mode": "medium",
+    "trending_mode": false
+  },
+  "created_at": "2025-11-17T17:19:39.375125Z"
+}

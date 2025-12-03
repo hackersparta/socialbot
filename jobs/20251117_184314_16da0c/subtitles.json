@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 2.449,
+    "text": "Dogs have an incredible sense of smell,",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 2.449,
+    "end": 4.897,
+    "text": "with up to 300 million olfactory receptors",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 4.897,
+    "end": 7.836,
+    "text": "compared to only 6 million in humans.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 7.836,
+    "end": 10.634,
+    "text": "They can detect scents 10,000 times better",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 4,
+    "start": 10.634,
+    "end": 13.083,
+    "text": "than us. Their keen sense of smell",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 5,
+    "start": 13.083,
+    "end": 16.021,
+    "text": "helps them track prey and detect danger.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

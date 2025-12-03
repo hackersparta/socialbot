@@ -1,0 +1,206 @@
+{
+  "main_theme": "techfacts",
+  "sub_theme": "planet",
+  "language": "english",
+  "length_mode": "medium",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "Mars, the second smallest planet in our solar system, is a rocky world with a thin atmosphere. It's about half the size of Earth and has a highly elliptical orbit. Mars has polar ice caps and evidence of ancient rivers and lakes. Scientists believe that Mars may have had a watery past, with liquid water flowing on its surface. This discovery has sparked interest in the possibility of life on Mars.",
+  "scenes": [
+    "mars-orbit",
+    "mars-surface",
+    "mars-ice-caps",
+    "mars-rivers",
+    "mars-lakes",
+    "mars-water",
+    "mars-life",
+    "mars-research"
+  ],
+  "title": "Facts About Mars",
+  "cta": "Learn more about Mars at NASA.gov",
+  "visuals": {
+    "mars-orbit": [
+      "mars orbiting sun in space",
+      "planet mars in orbit around sun",
+      "mars orbit animation",
+      "mars orbiting around sun",
+      "mars orbit simulation",
+      "mars orbit in space",
+      "mars orbiting the sun",
+      "mars orbit visual"
+    ],
+    "mars-surface": [
+      "mars surface landscape rocky terrain",
+      "mars surface closeup",
+      "mars surface geology",
+      "mars surface features",
+      "mars surface rocky",
+      "mars surface terrain",
+      "mars surface landscape",
+      "mars surface geology closeup"
+    ],
+    "mars-ice-caps": [
+      "mars ice caps polar regions",
+      "mars ice caps closeup",
+      "mars ice caps melting",
+      "mars ice caps formation",
+      "mars ice caps polar",
+      "mars ice caps melting ice",
+      "mars ice caps polar regions closeup",
+      "mars ice caps formation process"
+    ],
+    "mars-rivers": [
+      "ancient mars rivers flowing water",
+      "mars riverbeds dry riverbeds",
+      "mars river formation",
+      "mars riverbeds",
+      "mars river system",
+      "mars riverbed dry riverbed",
+      "mars river formation process",
+      "mars riverbeds closeup"
+    ],
+    "mars-lakes": [
+      "ancient mars lakes water surface",
+      "mars lakebeds dry lakebeds",
+      "mars lake formation",
+      "mars lakebeds",
+      "mars lake system",
+      "mars lakebed dry lakebed",
+      "mars lake formation process",
+      "mars lakebeds closeup"
+    ],
+    "mars-water": [
+      "water on mars liquid water",
+      "mars water flowing",
+      "mars water formation",
+      "mars water surface",
+      "mars water flowing water",
+      "mars water formation process",
+      "mars water surface closeup",
+      "mars water flowing closeup"
+    ],
+    "mars-life": [
+      "possibility of life on mars",
+      "mars life forms",
+      "mars life discovery",
+      "mars life signs",
+      "mars life existence",
+      "mars life forms discovery",
+      "mars life signs detection",
+      "mars life existence possibility"
+    ],
+    "mars-research": [
+      "mars research scientists studying",
+      "mars research team",
+      "mars research findings",
+      "mars research discoveries",
+      "mars research team studying",
+      "mars research findings presentation",
+      "mars research discoveries presentation",
+      "mars research team presentation"
+    ]
+  },
+  "raw_model_response": {
+    "story": "Mars, the second smallest planet in our solar system, is a rocky world with a thin atmosphere. It's about half the size of Earth and has a highly elliptical orbit. Mars has polar ice caps and evidence of ancient rivers and lakes. Scientists believe that Mars may have had a watery past, with liquid water flowing on its surface. This discovery has sparked interest in the possibility of life on Mars.",
+    "scenes": [
+      "mars-orbit",
+      "mars-surface",
+      "mars-ice-caps",
+      "mars-rivers",
+      "mars-lakes",
+      "mars-water",
+      "mars-life",
+      "mars-research"
+    ],
+    "title": "Facts About Mars",
+    "cta": "Learn more about Mars at NASA.gov",
+    "visuals": {
+      "mars-orbit": [
+        "mars orbiting sun in space",
+        "planet mars in orbit around sun",
+        "mars orbit animation",
+        "mars orbiting around sun",
+        "mars orbit simulation",
+        "mars orbit in space",
+        "mars orbiting the sun",
+        "mars orbit visual"
+      ],
+      "mars-surface": [
+        "mars surface landscape rocky terrain",
+        "mars surface closeup",
+        "mars surface geology",
+        "mars surface features",
+        "mars surface rocky",
+        "mars surface terrain",
+        "mars surface landscape",
+        "mars surface geology closeup"
+      ],
+      "mars-ice-caps": [
+        "mars ice caps polar regions",
+        "mars ice caps closeup",
+        "mars ice caps melting",
+        "mars ice caps formation",
+        "mars ice caps polar",
+        "mars ice caps melting ice",
+        "mars ice caps polar regions closeup",
+        "mars ice caps formation process"
+      ],
+      "mars-rivers": [
+        "ancient mars rivers flowing water",
+        "mars riverbeds dry riverbeds",
+        "mars river formation",
+        "mars riverbeds",
+        "mars river system",
+        "mars riverbed dry riverbed",
+        "mars river formation process",
+        "mars riverbeds closeup"
+      ],
+      "mars-lakes": [
+        "ancient mars lakes water surface",
+        "mars lakebeds dry lakebeds",
+        "mars lake formation",
+        "mars lakebeds",
+        "mars lake system",
+        "mars lakebed dry lakebed",
+        "mars lake formation process",
+        "mars lakebeds closeup"
+      ],
+      "mars-water": [
+        "water on mars liquid water",
+        "mars water flowing",
+        "mars water formation",
+        "mars water surface",
+        "mars water flowing water",
+        "mars water formation process",
+        "mars water surface closeup",
+        "mars water flowing closeup"
+      ],
+      "mars-life": [
+        "possibility of life on mars",
+        "mars life forms",
+        "mars life discovery",
+        "mars life signs",
+        "mars life existence",
+        "mars life forms discovery",
+        "mars life signs detection",
+        "mars life existence possibility"
+      ],
+      "mars-research": [
+        "mars research scientists studying",
+        "mars research team",
+        "mars research findings",
+        "mars research discoveries",
+        "mars research team studying",
+        "mars research findings presentation",
+        "mars research discoveries presentation",
+        "mars research team presentation"
+      ]
+    },
+    "main_theme": "techfacts",
+    "sub_theme": "planet",
+    "language": "english",
+    "length_mode": "medium",
+    "trending_mode": false
+  },
+  "created_at": "2025-11-18T19:13:43.461703Z"
+}

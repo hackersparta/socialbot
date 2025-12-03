@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.323,
+    "text": "As she stood at the edge of the cliff, Sarah felt the wind whipping her hair into a frenzy.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 5.323,
+    "end": 7.564,
+    "text": "But she didn't let fear hold her back.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 7.564,
+    "end": 12.887,
+    "text": "With a deep breath, she took the first step, and then another, until she reached the top, where the",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 12.887,
+    "end": 14.568,
+    "text": "breathtaking view took her breath away.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 14.568,
+    "end": 19.051,
+    "text": "She realized that the only way to reach the top was to take that first step.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  }
+]

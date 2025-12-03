@@ -1,0 +1,108 @@
+{
+  "main_theme": "news",
+  "sub_theme": "tech",
+  "language": "english",
+  "length_mode": "medium",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "Facebook's latest algorithm update aims to reduce misinformation and promote high-quality content. The update will prioritize posts from trusted sources and reduce the visibility of posts that contain false information. This change is part of Facebook's ongoing efforts to improve the user experience and combat the spread of misinformation.",
+  "scenes": [
+    "algorithm update",
+    "misinformation reduction",
+    "trusted sources"
+  ],
+  "title": "Facebook Updates Algorithm to Reduce Misinformation",
+  "cta": "Learn more about Facebook's efforts to combat misinformation",
+  "visuals": {
+    "algorithm update": [
+      "hands typing on laptop with facebook open on screen",
+      "facebook logo on screen with update announcement",
+      "social media news headlines scrolling on screen",
+      "Facebook algorithm update reduces misinformation",
+      "Tech giant updates algorithm to promote quality content",
+      "Facebook's latest algorithm update explained",
+      "Social media algorithm update prioritizes trusted sources",
+      "Facebook's new algorithm update reduces fake news",
+      "Facebook updates algorithm to combat misinformation",
+      "Algorithm update aims to improve user experience"
+    ],
+    "misinformation reduction": [
+      "hands holding phone with facebook app open",
+      "facebook news feed with misinformation highlighted",
+      "infographic showing misinformation statistics",
+      "Social media misinformation reduction efforts",
+      "Facebook reduces spread of misinformation online",
+      "Tech companies combat misinformation on social media",
+      "Facebook's efforts to reduce misinformation explained",
+      "Social media misinformation reduction strategies",
+      "Facebook's algorithm update reduces misinformation spread",
+      "Misinformation reduction on social media platforms"
+    ],
+    "trusted sources": [
+      "hands holding newspaper with trusted news source",
+      "facebook news feed with trusted sources highlighted",
+      "infographic showing trusted sources statistics",
+      "Facebook prioritizes trusted sources in algorithm update",
+      "Social media trusted sources promoted by Facebook",
+      "Facebook's algorithm update favors trusted sources",
+      "Trusted sources on social media platforms explained",
+      "Facebook's trusted sources initiative explained",
+      "Social media trusted sources increase user trust",
+      "Facebook's algorithm update promotes trusted sources"
+    ]
+  },
+  "raw_model_response": {
+    "story": "Facebook's latest algorithm update aims to reduce misinformation and promote high-quality content. The update will prioritize posts from trusted sources and reduce the visibility of posts that contain false information. This change is part of Facebook's ongoing efforts to improve the user experience and combat the spread of misinformation.",
+    "scenes": [
+      "algorithm update",
+      "misinformation reduction",
+      "trusted sources"
+    ],
+    "title": "Facebook Updates Algorithm to Reduce Misinformation",
+    "cta": "Learn more about Facebook's efforts to combat misinformation",
+    "visuals": {
+      "algorithm update": [
+        "hands typing on laptop with facebook open on screen",
+        "facebook logo on screen with update announcement",
+        "social media news headlines scrolling on screen",
+        "Facebook algorithm update reduces misinformation",
+        "Tech giant updates algorithm to promote quality content",
+        "Facebook's latest algorithm update explained",
+        "Social media algorithm update prioritizes trusted sources",
+        "Facebook's new algorithm update reduces fake news",
+        "Facebook updates algorithm to combat misinformation",
+        "Algorithm update aims to improve user experience"
+      ],
+      "misinformation reduction": [
+        "hands holding phone with facebook app open",
+        "facebook news feed with misinformation highlighted",
+        "infographic showing misinformation statistics",
+        "Social media misinformation reduction efforts",
+        "Facebook reduces spread of misinformation online",
+        "Tech companies combat misinformation on social media",
+        "Facebook's efforts to reduce misinformation explained",
+        "Social media misinformation reduction strategies",
+        "Facebook's algorithm update reduces misinformation spread",
+        "Misinformation reduction on social media platforms"
+      ],
+      "trusted sources": [
+        "hands holding newspaper with trusted news source",
+        "facebook news feed with trusted sources highlighted",
+        "infographic showing trusted sources statistics",
+        "Facebook prioritizes trusted sources in algorithm update",
+        "Social media trusted sources promoted by Facebook",
+        "Facebook's algorithm update favors trusted sources",
+        "Trusted sources on social media platforms explained",
+        "Facebook's trusted sources initiative explained",
+        "Social media trusted sources increase user trust",
+        "Facebook's algorithm update promotes trusted sources"
+      ]
+    },
+    "main_theme": "news",
+    "sub_theme": "tech",
+    "language": "english",
+    "length_mode": "medium",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-17T17:49:16.356688Z"
+}

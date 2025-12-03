@@ -1,0 +1,58 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 5.032,
+    "text": "Python3 என்பது ஒரு திறன்படுத்தப்பட்ட",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 5.032,
+    "end": 12.351,
+    "text": "பயன்பாட்டு மொழியாகும். இது பெரும்பாலும்",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 12.351,
+    "end": 21.133,
+    "text": "பயன்பாட்டு மொழிகளில் ஒன்றாக கருதப்படுகிறது.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 21.133,
+    "end": 31.014,
+    "text": "பைத்தான் மற்றும் செல்லியால் உருவாக்கப்பட்டது.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 4,
+    "start": 31.014,
+    "end": 37.418,
+    "text": "இது பல்வேறு நிரலாக்க நோக்கங்களுக்கு",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 5,
+    "start": 37.418,
+    "end": 43.364,
+    "text": "பயன்படுத்தப்படுகிறது. இது பல நிரலாக்க",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 6,
+    "start": 43.364,
+    "end": 50.5,
+    "text": "நோக்கங்களுக்கு பயன்படுத்தப்படுகிறது.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

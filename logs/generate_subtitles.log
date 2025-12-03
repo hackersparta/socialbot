@@ -1,0 +1,51 @@
+2025-11-16 18:55:45,017 - INFO - Starting subtitle generation jobdir=jobs/20251116_180909
+2025-11-16 18:55:45,017 - INFO - Loaded story text (248 chars)
+2025-11-16 18:55:45,021 - INFO - Loaded voice.wav duration: 14.08 sec
+2025-11-16 18:55:45,022 - INFO - Split into 3 sentences
+2025-11-16 18:55:45,022 - INFO - Total subtitle chunks: 3
+2025-11-16 18:55:45,022 - INFO - Saved subtitles: jobs/20251116_180909/subtitles.json
+2025-11-16 21:25:16,742 - INFO - Starting subtitle generation jobdir=jobs/20251116_211833
+2025-11-16 21:25:16,743 - INFO - Loaded story text (425 chars)
+2025-11-16 21:25:16,777 - INFO - Loaded voice.wav duration: 42.30 sec
+2025-11-16 21:25:16,778 - INFO - Split into 3 sentences
+2025-11-16 21:25:16,778 - INFO - Total subtitle chunks: 5
+2025-11-16 21:25:16,779 - INFO - Saved subtitles: jobs/20251116_211833/subtitles.json
+2025-11-16 22:43:55,498 - INFO - Starting subtitle generation jobdir=jobs/20251116_224213
+2025-11-16 22:43:55,500 - INFO - Loaded story text (326 chars)
+2025-11-16 22:43:55,526 - INFO - Loaded voice.wav duration: 18.84 sec
+2025-11-16 22:43:55,527 - INFO - Split into 2 sentences
+2025-11-16 22:43:55,527 - INFO - Total subtitle chunks: 4
+2025-11-16 22:43:55,529 - INFO - Saved subtitles: jobs/20251116_224213/subtitles.json
+2025-11-16 23:04:02,755 - INFO - Starting subtitle generation jobdir=jobs/20251116_230235
+2025-11-16 23:04:02,755 - INFO - Loaded story text (347 chars)
+2025-11-16 23:04:02,758 - INFO - Loaded voice.wav duration: 19.05 sec
+2025-11-16 23:04:02,759 - INFO - Split into 4 sentences
+2025-11-16 23:04:02,759 - INFO - Total subtitle chunks: 5
+2025-11-16 23:04:02,761 - INFO - Saved subtitles: jobs/20251116_230235/subtitles.json
+2025-11-17 05:08:23,758 - INFO - Starting subtitle generation jobdir=jobs/20251117_050542
+2025-11-17 05:08:23,759 - INFO - Loaded story text (312 chars)
+2025-11-17 05:08:23,775 - INFO - Loaded voice.wav duration: 19.01 sec
+2025-11-17 05:08:23,776 - INFO - Split into 4 sentences
+2025-11-17 05:08:23,777 - INFO - Total subtitle chunks: 4
+2025-11-17 05:08:23,778 - INFO - Saved subtitles: jobs/20251117_050542/subtitles.json
+2025-11-17 12:09:55,789 - INFO - Starting subtitle generation jobdir=/app/jobs/20251117_120934
+2025-11-17 12:09:55,791 - INFO - Loaded story text (355 chars)
+2025-11-17 12:09:55,791 - ERROR - voice.wav missing in /app/jobs/20251117_120934
+2025-11-17 12:12:12,176 - INFO - Starting subtitle generation jobdir=/app/jobs/20251117_120934
+2025-11-17 12:12:12,177 - INFO - Loaded story text (355 chars)
+2025-11-17 12:12:12,189 - INFO - Loaded voice.wav duration: 18.90 sec
+2025-11-17 12:12:12,192 - INFO - Split into 4 sentences
+2025-11-17 12:12:12,192 - INFO - Total subtitle chunks: 4
+2025-11-17 12:12:12,196 - INFO - Saved subtitles: /app/jobs/20251117_120934/subtitles.json
+2025-11-17 12:34:56,782 - INFO - Starting subtitle generation jobdir=/app/jobs/20251117_123320
+2025-11-17 12:34:56,783 - INFO - Loaded story text (75 chars)
+2025-11-17 12:34:56,794 - INFO - Loaded voice.wav duration: 6.78 sec
+2025-11-17 12:34:56,795 - INFO - Split into 2 sentences
+2025-11-17 12:34:56,795 - INFO - Total subtitle chunks: 2
+2025-11-17 12:34:56,796 - INFO - Saved subtitles: /app/jobs/20251117_123320/subtitles.json
+2025-11-17 12:45:17,307 - INFO - Starting subtitle generation jobdir=/app/jobs/20251117_124235
+2025-11-17 12:45:17,309 - INFO - Loaded story text (227 chars)
+2025-11-17 12:45:17,316 - INFO - Loaded voice.wav duration: 13.72 sec
+2025-11-17 12:45:17,317 - INFO - Split into 5 sentences
+2025-11-17 12:45:17,317 - INFO - Total subtitle chunks: 5
+2025-11-17 12:45:17,339 - INFO - Saved subtitles: /app/jobs/20251117_124235/subtitles.json

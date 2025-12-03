@@ -1,0 +1,22 @@
+{
+  "theme": "MEME",
+  "model": "llama-3.1-8b-instant",
+  "story": "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+  "scenes": [
+    "text-overlay",
+    "reaction",
+    "meme-image"
+  ],
+  "title": "Eyebrow Surprise",
+  "cta": "",
+  "raw_model_response": {
+    "story": "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+    "scenes": [
+      "text-overlay",
+      "reaction",
+      "meme-image"
+    ],
+    "title": "Eyebrow Surprise"
+  },
+  "created_at": "2025-11-17T12:33:21.280093Z"
+}

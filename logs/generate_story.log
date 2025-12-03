@@ -1,0 +1,72 @@
+2025-11-16 18:09:09,055 - INFO - Starting story generation job, theme=love, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 18:09:09,062 - INFO - Job directory created: /app/jobs/20251116_180909
+2025-11-16 18:09:09,063 - INFO - Building generic fallback prompt for theme='love'
+2025-11-16 18:09:09,063 - INFO - Prompt built for theme 'love'
+2025-11-16 18:09:09,064 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 18:09:09,382 - INFO - Parsed JSON from model successfully
+2025-11-16 18:09:09,385 - INFO - Saved JSON -> jobs/20251116_180909/story.json
+2025-11-16 18:09:09,385 - INFO - Story generated and saved to jobs/20251116_180909/story.json
+2025-11-16 18:17:19,957 - INFO - Starting story generation job, theme=spooky, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 18:17:19,971 - INFO - Job directory created: /app/jobs/20251116_181719
+2025-11-16 18:17:19,971 - INFO - Building horror prompt
+2025-11-16 18:17:19,971 - INFO - Prompt built for theme 'spooky'
+2025-11-16 18:17:19,973 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 18:17:20,357 - INFO - Parsed JSON from model successfully
+2025-11-16 18:17:20,361 - INFO - Saved JSON -> jobs/20251116_181719/story.json
+2025-11-16 18:17:20,361 - INFO - Story generated and saved to jobs/20251116_181719/story.json
+2025-11-16 18:18:20,051 - INFO - Starting story generation job, theme=meme, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 18:18:20,054 - INFO - Job directory created: /app/jobs/20251116_181820
+2025-11-16 18:18:20,054 - INFO - Building meme prompt
+2025-11-16 18:18:20,054 - INFO - Prompt built for theme 'meme'
+2025-11-16 18:18:20,056 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 18:18:20,291 - INFO - Parsed JSON from model successfully
+2025-11-16 18:18:20,294 - INFO - Saved JSON -> jobs/20251116_181820/story.json
+2025-11-16 18:18:20,295 - INFO - Story generated and saved to jobs/20251116_181820/story.json
+2025-11-16 18:18:44,151 - INFO - Starting story generation job, theme=meme, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 18:18:44,153 - INFO - Job directory created: /app/jobs/20251116_181844
+2025-11-16 18:18:44,153 - INFO - Building meme prompt
+2025-11-16 18:18:44,153 - INFO - Prompt built for theme 'meme'
+2025-11-16 18:18:44,155 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 18:18:44,429 - INFO - Parsed JSON from model successfully
+2025-11-16 18:18:44,432 - INFO - Saved JSON -> jobs/20251116_181844/story.json
+2025-11-16 18:18:44,433 - INFO - Story generated and saved to jobs/20251116_181844/story.json
+2025-11-16 18:18:51,870 - INFO - Starting story generation job, theme=meme, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 18:18:51,872 - INFO - Job directory created: /app/jobs/20251116_181851
+2025-11-16 18:18:51,873 - INFO - Building meme prompt
+2025-11-16 18:18:51,873 - INFO - Prompt built for theme 'meme'
+2025-11-16 18:18:51,874 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 18:18:52,081 - INFO - Parsed JSON from model successfully
+2025-11-16 18:18:52,084 - INFO - Saved JSON -> jobs/20251116_181851/story.json
+2025-11-16 18:18:52,084 - INFO - Story generated and saved to jobs/20251116_181851/story.json
+2025-11-16 18:19:06,915 - INFO - Starting story generation job, theme=meme, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 18:19:06,927 - INFO - Job directory created: /app/jobs/20251116_181906
+2025-11-16 18:19:06,928 - INFO - Building meme prompt
+2025-11-16 18:19:06,928 - INFO - Prompt built for theme 'meme'
+2025-11-16 18:19:06,929 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 18:19:07,247 - INFO - Parsed JSON from model successfully
+2025-11-16 18:19:07,250 - INFO - Saved JSON -> jobs/20251116_181906/story.json
+2025-11-16 18:19:07,250 - INFO - Story generated and saved to jobs/20251116_181906/story.json
+2025-11-16 21:18:33,245 - INFO - Starting story generation job, theme=techfacts, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 21:18:33,256 - INFO - Job directory created: /app/jobs/20251116_211833
+2025-11-16 21:18:33,256 - INFO - Building facts/tech prompt
+2025-11-16 21:18:33,256 - INFO - Prompt built for theme 'techfacts'
+2025-11-16 21:18:33,258 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 21:18:33,843 - INFO - Parsed JSON from model successfully
+2025-11-16 21:18:33,846 - INFO - Saved JSON -> jobs/20251116_211833/story.json
+2025-11-16 21:18:33,847 - INFO - Story generated and saved to jobs/20251116_211833/story.json
+2025-11-16 22:08:35,515 - INFO - Starting story generation job, theme=affiliate, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 22:08:35,519 - INFO - Job directory created: /app/jobs/20251116_220835
+2025-11-16 22:08:35,520 - INFO - Building product-review prompt
+2025-11-16 22:08:35,520 - INFO - Prompt built for theme 'affiliate'
+2025-11-16 22:08:35,521 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 22:08:35,924 - INFO - Parsed JSON from model successfully
+2025-11-16 22:08:35,926 - INFO - Saved JSON -> jobs/20251116_220835/story.json
+2025-11-16 22:08:35,927 - INFO - Story generated and saved to jobs/20251116_220835/story.json
+2025-11-16 22:14:43,365 - INFO - Starting story generation job, theme=/app/jobs/job_20251116_221443, jobdir=None, model=llama-3.1-8b-instant
+2025-11-16 22:14:43,365 - INFO - Job directory created: /app/jobs/20251116_221443
+2025-11-16 22:14:43,366 - INFO - Building generic fallback prompt for theme='/app/jobs/job_20251116_221443'
+2025-11-16 22:14:43,366 - INFO - Prompt built for theme '/app/jobs/job_20251116_221443'
+2025-11-16 22:14:43,367 - INFO - Calling Groq (model=llama-3.1-8b-instant) attempt 1
+2025-11-16 22:14:43,718 - INFO - Parsed JSON from model successfully
+2025-11-16 22:14:43,720 - INFO - Saved JSON -> jobs/20251116_221443/story.json
+2025-11-16 22:14:43,721 - INFO - Story generated and saved to jobs/20251116_221443/story.json

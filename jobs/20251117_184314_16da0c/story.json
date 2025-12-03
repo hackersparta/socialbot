@@ -1,0 +1,96 @@
+{
+  "main_theme": "animals",
+  "sub_theme": "dog",
+  "language": "english",
+  "length_mode": "short",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "Dogs have an incredible sense of smell, with up to 300 million olfactory receptors compared to only 6 million in humans. They can detect scents 10,000 times better than us. Their keen sense of smell helps them track prey and detect danger.",
+  "scenes": [
+    "dog sniffing",
+    "dog tracking",
+    "dog detecting"
+  ],
+  "title": "Dog Superpowers",
+  "cta": "Learn more about dog facts",
+  "visuals": {
+    "dog sniffing": [
+      "dog sniffing nose closeup",
+      "dog smelling flower in garden",
+      "dog smelling something on ground",
+      "dog sniffing air with tongue out",
+      "dog sniffing nose with eyes closed",
+      "dog smelling something with paw",
+      "dog sniffing nose with ears perked",
+      "dog smelling flower in vase"
+    ],
+    "dog tracking": [
+      "dog tracking prey in forest",
+      "dog tracking scent on ground",
+      "dog tracking rabbit in field",
+      "dog tracking deer in woods",
+      "dog tracking scent in park",
+      "dog tracking nose to ground",
+      "dog tracking in slow motion",
+      "dog tracking with focus"
+    ],
+    "dog detecting": [
+      "dog detecting danger with bark",
+      "dog detecting intruder in house",
+      "dog detecting treat in air",
+      "dog detecting toy in room",
+      "dog detecting scent in car",
+      "dog detecting something with ears perked",
+      "dog detecting with nose up",
+      "dog detecting with tail wagging"
+    ]
+  },
+  "raw_model_response": {
+    "story": "Dogs have an incredible sense of smell, with up to 300 million olfactory receptors compared to only 6 million in humans. They can detect scents 10,000 times better than us. Their keen sense of smell helps them track prey and detect danger.",
+    "scenes": [
+      "dog sniffing",
+      "dog tracking",
+      "dog detecting"
+    ],
+    "title": "Dog Superpowers",
+    "cta": "Learn more about dog facts",
+    "visuals": {
+      "dog sniffing": [
+        "dog sniffing nose closeup",
+        "dog smelling flower in garden",
+        "dog smelling something on ground",
+        "dog sniffing air with tongue out",
+        "dog sniffing nose with eyes closed",
+        "dog smelling something with paw",
+        "dog sniffing nose with ears perked",
+        "dog smelling flower in vase"
+      ],
+      "dog tracking": [
+        "dog tracking prey in forest",
+        "dog tracking scent on ground",
+        "dog tracking rabbit in field",
+        "dog tracking deer in woods",
+        "dog tracking scent in park",
+        "dog tracking nose to ground",
+        "dog tracking in slow motion",
+        "dog tracking with focus"
+      ],
+      "dog detecting": [
+        "dog detecting danger with bark",
+        "dog detecting intruder in house",
+        "dog detecting treat in air",
+        "dog detecting toy in room",
+        "dog detecting scent in car",
+        "dog detecting something with ears perked",
+        "dog detecting with nose up",
+        "dog detecting with tail wagging"
+      ]
+    },
+    "main_theme": "animals",
+    "sub_theme": "dog",
+    "language": "english",
+    "length_mode": "short",
+    "trending_mode": false
+  },
+  "created_at": "2025-11-17T18:43:15.061542Z"
+}

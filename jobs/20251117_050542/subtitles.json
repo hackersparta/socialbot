@@ -1,0 +1,34 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.043,
+    "text": "As the clock struck midnight, a lone figure crept into the abandoned mansion.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 5.043,
+    "end": 9.31,
+    "text": "The creaking floorboards beneath their feet echoed through the empty halls.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 9.31,
+    "end": 13.577,
+    "text": "Suddenly, a faint light flickered to life, illuminating a mysterious portrait.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 13.577,
+    "end": 19.008,
+    "text": "The figure's eyes widened as they realized they were staring at their own face.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  }
+]

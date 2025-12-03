@@ -1,0 +1,90 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 4.572,
+    "text": "Python 3 is the latest version of the\nPython programming language",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 4.572,
+    "end": 8.729,
+    "text": "released in 2008. It includes several\nimprovements over its predecessor",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 8.729,
+    "end": 14.548,
+    "text": "Python 2. Some of the key features of\nPython 3 include better Unicode support",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 14.548,
+    "end": 15.795,
+    "text": "improved exception handling",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 4,
+    "start": 15.795,
+    "end": 22.029,
+    "text": "and a more consistent syntax. Python 3\nalso includes a number of built-in data",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 5,
+    "start": 22.029,
+    "end": 24.107,
+    "text": "such as bytes and bytearray",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 6,
+    "start": 24.107,
+    "end": 27.433,
+    "text": "which are not available in Python 2.\nAdditionally",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 7,
+    "start": 27.433,
+    "end": 31.173,
+    "text": "Python 3 has a number of built-in\nfunctions",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 8,
+    "start": 31.173,
+    "end": 33.252,
+    "text": "such as the print function",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 9,
+    "start": 33.252,
+    "end": 36.161,
+    "text": "which replaces the old print statement.\nOverall",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 10,
+    "start": 36.161,
+    "end": 42.645,
+    "text": "Python 3 is a more modern and efficient\nversion of the Python language.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

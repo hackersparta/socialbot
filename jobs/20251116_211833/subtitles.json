@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.0,
+    "end": 12.559,
+    "text": "The shortest war in history was between Britain and Zanzibar on August 27, 1896, and lasted only 38 minutes.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 12.559,
+    "end": 21.813,
+    "text": "The longest word in the English language, according to the Oxford English Dictionary, is",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 21.813,
+    "end": 27.762,
+    "text": "pneumonoultramicroscopicsilicovolcanoconiosis, a lung disease caused by inhaling silica particles.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 27.762,
+    "end": 40.321,
+    "text": "The Great Barrier Reef is the largest coral reef system in the world, spanning over 2,300 kilometers off the",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  },
+  {
+    "start": 40.321,
+    "end": 42.304,
+    "text": "coast of Australia.",
+    "fade_in": 0.15,
+    "fade_out": 0.2,
+    "pos": "bottom-center"
+  }
+]

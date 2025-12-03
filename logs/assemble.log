@@ -1,0 +1,306 @@
+2025-11-16 13:07:22,085 - INFO - Assemble pipeline started
+2025-11-16 13:07:22,085 - INFO - Total duration from subtitles: 20.39
+2025-11-16 13:07:22,086 - INFO - Existing clips: ['clips/scene_0.mp4', 'clips/scene_2.mp4']
+2025-11-16 13:07:22,086 - INFO - Pixabay search for 'sunrise success'
+2025-11-16 13:07:22,513 - INFO - Found video for 'sunrise success': https://cdn.pixabay.com/video/2020/03/11/33565-397143924_tiny.mp4
+2025-11-16 13:07:22,766 - INFO - Saved clip clips/scene_auto_2.mp4 (2755229 bytes)
+2025-11-16 13:07:22,769 - INFO - Pixabay search for 'bakery shop interior'
+2025-11-16 13:07:23,190 - INFO - Found video for 'bakery shop interior': https://cdn.pixabay.com/video/2016/11/15/6387-191695740_tiny.mp4
+2025-11-16 13:07:23,304 - INFO - Saved clip clips/scene_auto_3.mp4 (836025 bytes)
+2025-11-16 13:07:23,307 - INFO - Final clip list (4): ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:07:28,654 - INFO - Downloaded background music (from video): outputs/bg_music.mp4
+2025-11-16 13:07:29,982 - INFO - Music mixed in, duration 20.39s
+2025-11-16 13:07:29,982 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 13:07:30,012 - ERROR - Final render failed
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/io/readers.py", line 193, in get_frame
+    result[in_time] = self.buffer[indices]
+IndexError: index -100001 is out of bounds for axis 0 with size 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/assemble_video.py", line 334, in main
+    final.write_videofile(FINAL_FILE, fps=30, codec="libx264", audio_codec="aac", threads=0)
+  File "<decorator-gen-55>", line 2, in write_videofile
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 54, in requires_duration
+    return f(clip, *a, **k)
+  File "<decorator-gen-54>", line 2, in write_videofile
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 135, in use_clip_fps_by_default
+    return f(clip, *new_a, **new_kw)
+  File "<decorator-gen-53>", line 2, in write_videofile
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 22, in convert_masks_to_RGB
+    return f(clip, *a, **k)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/video/VideoClip.py", line 293, in write_videofile
+    self.audio.write_audiofile(audiofile, audio_fps,
+  File "<decorator-gen-45>", line 2, in write_audiofile
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 54, in requires_duration
+    return f(clip, *a, **k)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/AudioClip.py", line 206, in write_audiofile
+    return ffmpeg_audiowrite(self, filename, fps, nbytes, buffersize,
+  File "<decorator-gen-9>", line 2, in ffmpeg_audiowrite
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 54, in requires_duration
+    return f(clip, *a, **k)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/io/ffmpeg_audiowriter.py", line 166, in ffmpeg_audiowrite
+    for chunk in clip.iter_chunks(chunksize=buffersize,
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/AudioClip.py", line 85, in iter_chunks
+    yield self.to_soundarray(tt, nbytes=nbytes, quantize=quantize,
+  File "<decorator-gen-44>", line 2, in to_soundarray
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 54, in requires_duration
+    return f(clip, *a, **k)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/AudioClip.py", line 127, in to_soundarray
+    snd_array = self.get_frame(tt)
+  File "<decorator-gen-11>", line 2, in get_frame
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 89, in wrapper
+    return f(*new_a, **new_kw)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 93, in get_frame
+    return self.make_frame(t)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/AudioClip.py", line 296, in make_frame
+    sounds = [c.get_frame(t - c.start)*np.array([part]).T
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/AudioClip.py", line 296, in <listcomp>
+    sounds = [c.get_frame(t - c.start)*np.array([part]).T
+  File "<decorator-gen-11>", line 2, in get_frame
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 89, in wrapper
+    return f(*new_a, **new_kw)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 93, in get_frame
+    return self.make_frame(t)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 136, in <lambda>
+    newclip = self.set_make_frame(lambda t: fun(self.get_frame, t))
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/fx/audio_fadeout.py", line 13, in fading
+    gft = gf(t)
+  File "<decorator-gen-11>", line 2, in get_frame
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 89, in wrapper
+    return f(*new_a, **new_kw)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 93, in get_frame
+    return self.make_frame(t)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 136, in <lambda>
+    newclip = self.set_make_frame(lambda t: fun(self.get_frame, t))
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/fx/audio_fadein.py", line 12, in fading
+    gft = gf(t)
+  File "<decorator-gen-11>", line 2, in get_frame
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 89, in wrapper
+    return f(*new_a, **new_kw)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 93, in get_frame
+    return self.make_frame(t)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 136, in <lambda>
+    newclip = self.set_make_frame(lambda t: fun(self.get_frame, t))
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/fx/volumex.py", line 19, in <lambda>
+    return clip.fl(lambda gf, t: factor * gf(t),
+  File "<decorator-gen-11>", line 2, in get_frame
+  File "/usr/local/lib/python3.10/site-packages/moviepy/decorators.py", line 89, in wrapper
+    return f(*new_a, **new_kw)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/Clip.py", line 93, in get_frame
+    return self.make_frame(t)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/io/AudioFileClip.py", line 77, in <lambda>
+    self.make_frame = lambda t: self.reader.get_frame(t)
+  File "/usr/local/lib/python3.10/site-packages/moviepy/audio/io/readers.py", line 205, in get_frame
+    result[in_time] = self.buffer[indices]
+IndexError: index -100001 is out of bounds for axis 0 with size 0
+2025-11-16 13:14:13,394 - INFO - Assemble pipeline started
+2025-11-16 13:14:13,395 - INFO - Total duration from subtitles: 20.39
+2025-11-16 13:14:13,395 - INFO - Existing clips: ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:14:13,396 - INFO - Final clip list (4): ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:14:21,594 - INFO - Downloaded & extracted BG music: outputs/bg_music.mp4
+2025-11-16 13:14:23,430 - INFO - No music to mix
+2025-11-16 13:14:23,430 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 13:17:01,111 - INFO - Final video saved: outputs/final_video.mp4
+2025-11-16 13:29:00,493 - INFO - Assemble pipeline started
+2025-11-16 13:29:00,495 - INFO - Total duration from subtitles: 20.39
+2025-11-16 13:29:00,496 - INFO - Existing clips: ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:29:00,496 - INFO - Final clip list (4): ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:29:08,173 - INFO - Downloaded & extracted BG music: outputs/bg_music.mp3
+2025-11-16 13:29:10,414 - INFO - Music included successfully
+2025-11-16 13:29:10,414 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 13:31:42,843 - INFO - Final video saved: outputs/final_video.mp4
+2025-11-16 13:40:57,720 - INFO - Assemble pipeline started
+2025-11-16 13:40:57,720 - INFO - Total duration from subtitles: 20.39
+2025-11-16 13:40:57,720 - INFO - Existing clips: ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:40:57,721 - INFO - Final clip list (4): ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:41:04,074 - INFO - Downloaded & extracted BG music: outputs/bg_music.mp3
+2025-11-16 13:41:05,504 - INFO - Music included successfully
+2025-11-16 13:41:05,504 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 13:43:34,014 - INFO - Final video saved: outputs/final_video.mp4
+2025-11-16 13:49:33,223 - INFO - Assemble pipeline started
+2025-11-16 13:49:33,224 - INFO - Total duration from subtitles: 20.39
+2025-11-16 13:49:33,224 - INFO - Existing clips: ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:49:33,224 - INFO - Final clip list (4): ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 13:49:40,089 - INFO - Downloaded & extracted BG music: outputs/bg_music.mp3
+2025-11-16 13:49:41,986 - INFO - Background music loaded OK
+2025-11-16 13:49:41,986 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 13:52:29,327 - INFO - Final video saved: outputs/final_video.mp4
+2025-11-16 14:31:19,771 - INFO - Assemble pipeline started
+2025-11-16 14:31:25,429 - INFO - Attaching voice-only audio track...
+2025-11-16 14:31:25,468 - INFO - Voice-over attached successfully.
+2025-11-16 14:31:25,468 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 14:33:54,926 - INFO - Final video saved.
+2025-11-16 14:37:51,146 - INFO - Assemble pipeline started
+2025-11-16 14:37:51,146 - INFO - Total duration from subtitles: 20.39
+2025-11-16 14:37:51,146 - INFO - Existing clips: ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 14:37:51,146 - INFO - Final clip list (4): ['clips/scene_0.mp4', 'clips/scene_2.mp4', 'clips/scene_auto_2.mp4', 'clips/scene_auto_3.mp4']
+2025-11-16 14:37:55,245 - INFO - Downloaded & extracted BG music: outputs/bg_music.mp3
+2025-11-16 14:37:56,541 - INFO - Music included successfully
+2025-11-16 14:37:56,541 - INFO - Rendering final video to outputs/final_video.mp4
+2025-11-16 20:55:43,593 - INFO - Assemble started for jobdir=jobs/20251116_180909
+2025-11-16 20:55:43,596 - INFO - Loaded 3 subtitle entries
+2025-11-16 20:55:43,598 - INFO - Found 4 clip files in jobs/20251116_180909/clips
+2025-11-16 20:55:43,598 - INFO - Target video duration (from subtitles): 14.080
+2025-11-16 20:55:45,136 - INFO - Created segment 0 dur=4.58 clip=jobs/20251116_180909/clips/fallback_3.mp4
+2025-11-16 20:55:46,709 - INFO - Created segment 1 dur=5.63 clip=jobs/20251116_180909/clips/scene_0.mp4
+2025-11-16 20:55:47,867 - INFO - Created segment 2 dur=3.87 clip=jobs/20251116_180909/clips/scene_1.mp4
+2025-11-16 20:55:47,868 - INFO - Concatenating 3 segments
+2025-11-16 20:55:47,973 - INFO - Found narration at jobs/20251116_180909/voice.wav
+2025-11-16 20:55:47,973 - INFO - Final video duration computed: 14.080s
+2025-11-16 20:55:48,067 - INFO - Rendering final video to jobs/20251116_180909/final_video.mp4 (fps=30)
+2025-11-16 20:59:13,372 - INFO - Final video saved: jobs/20251116_180909/final_video.mp4
+2025-11-16 21:27:53,754 - INFO - Assemble started for jobdir=jobs/20251116_211833
+2025-11-16 21:27:53,757 - INFO - Loaded 5 subtitle entries
+2025-11-16 21:27:53,758 - INFO - Found 5 clip files in jobs/20251116_211833/clips
+2025-11-16 21:27:53,758 - INFO - Target video duration (from subtitles): 42.304
+2025-11-16 21:27:55,698 - INFO - Created segment 0 dur=12.56 clip=jobs/20251116_211833/clips/fallback_4.mp4
+2025-11-16 21:27:57,577 - INFO - Created segment 1 dur=9.25 clip=jobs/20251116_211833/clips/scene_0.mp4
+2025-11-16 21:27:59,462 - INFO - Created segment 2 dur=5.95 clip=jobs/20251116_211833/clips/scene_1.mp4
+2025-11-16 21:28:01,263 - INFO - Created segment 3 dur=12.56 clip=jobs/20251116_211833/clips/scene_2.mp4
+2025-11-16 21:28:01,803 - INFO - Created segment 4 dur=1.98 clip=jobs/20251116_211833/clips/scene_3.mp4
+2025-11-16 21:28:01,804 - INFO - Concatenating 5 segments
+2025-11-16 21:28:01,868 - INFO - Found narration at jobs/20251116_211833/voice.wav
+2025-11-16 21:28:01,869 - INFO - Final video duration computed: 42.304s
+2025-11-16 21:28:01,939 - INFO - Rendering final video to jobs/20251116_211833/final_video.mp4 (fps=30)
+2025-11-16 21:39:05,424 - INFO - Final video saved: jobs/20251116_211833/final_video.mp4
+2025-11-16 22:46:52,333 - INFO - Assemble started for jobdir=jobs/20251116_224213
+2025-11-16 22:46:52,334 - INFO - Loaded 4 subtitle entries
+2025-11-16 22:46:52,335 - INFO - Found 4 clip files in jobs/20251116_224213/clips
+2025-11-16 22:46:52,335 - INFO - Target video duration (from subtitles): 18.837
+2025-11-16 22:46:53,475 - INFO - Created segment 0 dur=6.99 clip=jobs/20251116_224213/clips/fallback_3.mp4
+2025-11-16 22:46:54,163 - INFO - Created segment 1 dur=1.52 clip=jobs/20251116_224213/clips/scene_0.mp4
+2025-11-16 22:46:55,903 - INFO - Created segment 2 dur=6.38 clip=jobs/20251116_224213/clips/scene_1.mp4
+2025-11-16 22:46:57,120 - INFO - Created segment 3 dur=3.95 clip=jobs/20251116_224213/clips/scene_2.mp4
+2025-11-16 22:46:57,120 - INFO - Concatenating 4 segments
+2025-11-16 22:46:57,202 - INFO - Found narration at jobs/20251116_224213/voice.wav
+2025-11-16 22:46:57,203 - INFO - Final video duration computed: 18.837s
+2025-11-16 22:46:57,280 - INFO - Rendering final video to jobs/20251116_224213/final_video.mp4 (fps=30)
+2025-11-16 22:52:23,470 - INFO - Final video saved: jobs/20251116_224213/final_video.mp4
+2025-11-16 23:04:13,556 - INFO - Assemble started for jobdir=jobs/20251116_230235
+2025-11-16 23:04:13,557 - INFO - Loaded 5 subtitle entries
+2025-11-16 23:04:13,557 - INFO - Found 5 clip files in jobs/20251116_230235/clips
+2025-11-16 23:04:13,557 - INFO - Target video duration (from subtitles): 19.051
+2025-11-16 23:04:14,518 - INFO - Created segment 0 dur=5.32 clip=jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-16 23:04:15,740 - INFO - Created segment 1 dur=2.24 clip=jobs/20251116_230235/clips/scene_0.mp4
+2025-11-16 23:04:17,749 - INFO - Created segment 2 dur=5.32 clip=jobs/20251116_230235/clips/scene_1.mp4
+2025-11-16 23:04:18,506 - INFO - Created segment 3 dur=1.68 clip=jobs/20251116_230235/clips/scene_2.mp4
+2025-11-16 23:04:19,483 - INFO - Created segment 4 dur=4.48 clip=jobs/20251116_230235/clips/scene_3.mp4
+2025-11-16 23:04:19,483 - INFO - Concatenating 5 segments
+2025-11-16 23:04:19,544 - INFO - Found narration at jobs/20251116_230235/voice.wav
+2025-11-16 23:04:19,544 - INFO - Final video duration computed: 19.051s
+2025-11-16 23:04:19,622 - INFO - Rendering final video to jobs/20251116_230235/final_video.mp4 (fps=30)
+2025-11-16 23:10:49,352 - INFO - Final video saved: jobs/20251116_230235/final_video.mp4
+2025-11-17 05:08:34,330 - INFO - Assemble started for jobdir=jobs/20251117_050542
+2025-11-17 05:08:34,331 - INFO - Loaded 4 subtitle entries
+2025-11-17 05:08:34,332 - INFO - Found 4 clip files in jobs/20251117_050542/clips
+2025-11-17 05:08:34,332 - INFO - Target video duration (from subtitles): 19.008
+2025-11-17 05:08:36,650 - INFO - Created segment 0 dur=5.04 clip=jobs/20251117_050542/clips/fallback_3.mp4
+2025-11-17 05:08:38,580 - INFO - Created segment 1 dur=4.27 clip=jobs/20251117_050542/clips/scene_0.mp4
+2025-11-17 05:08:39,985 - INFO - Created segment 2 dur=4.27 clip=jobs/20251117_050542/clips/scene_1.mp4
+2025-11-17 05:08:41,854 - INFO - Created segment 3 dur=5.43 clip=jobs/20251117_050542/clips/scene_2.mp4
+2025-11-17 05:08:41,854 - INFO - Concatenating 4 segments
+2025-11-17 05:08:41,937 - INFO - Found narration at jobs/20251117_050542/voice.wav
+2025-11-17 05:08:41,938 - INFO - Final video duration computed: 19.008s
+2025-11-17 05:08:42,037 - INFO - Rendering final video to jobs/20251117_050542/final_video.mp4 (fps=30)
+2025-11-17 05:17:09,193 - INFO - Final video saved: jobs/20251117_050542/final_video.mp4
+2025-11-17 12:13:12,230 - INFO - Assemble started for jobdir=/app/jobs/20251117_120934
+2025-11-17 12:13:12,233 - INFO - Loaded 4 subtitle entries
+2025-11-17 12:13:12,234 - INFO - Found 4 clip files in /app/jobs/20251117_120934/clips
+2025-11-17 12:13:12,235 - INFO - Target video duration (from subtitles): 18.901
+2025-11-17 12:13:15,394 - INFO - Created segment 0 dur=4.11 clip=/app/jobs/20251117_120934/clips/fallback_3.mp4
+2025-11-17 12:13:16,882 - INFO - Created segment 1 dur=5.21 clip=/app/jobs/20251117_120934/clips/scene_0.mp4
+2025-11-17 12:13:18,151 - INFO - Created segment 2 dur=4.66 clip=/app/jobs/20251117_120934/clips/scene_1.mp4
+2025-11-17 12:13:19,173 - INFO - Created segment 3 dur=4.93 clip=/app/jobs/20251117_120934/clips/scene_2.mp4
+2025-11-17 12:13:19,173 - INFO - Concatenating 4 segments
+2025-11-17 12:13:19,247 - INFO - Found narration at /app/jobs/20251117_120934/voice.wav
+2025-11-17 12:13:19,247 - INFO - Final video duration computed: 18.901s
+2025-11-17 12:13:19,313 - INFO - Rendering final video to /app/jobs/20251117_120934/final_video.mp4 (fps=30)
+2025-11-17 12:19:24,758 - INFO - Final video saved: /app/jobs/20251117_120934/final_video.mp4
+2025-11-17 12:35:22,072 - INFO - Assemble started for jobdir=/app/jobs/20251117_123320
+2025-11-17 12:35:22,073 - INFO - Loaded 2 subtitle entries
+2025-11-17 12:35:22,074 - INFO - Found 4 clip files in /app/jobs/20251117_123320/clips
+2025-11-17 12:35:22,074 - INFO - Target video duration (from subtitles): 6.784
+2025-11-17 12:35:25,285 - INFO - Created segment 0 dur=5.33 clip=/app/jobs/20251117_123320/clips/fallback_3.mp4
+2025-11-17 12:35:27,792 - INFO - Created segment 1 dur=1.45 clip=/app/jobs/20251117_123320/clips/scene_0.mp4
+2025-11-17 12:35:27,792 - INFO - Concatenating 2 segments
+2025-11-17 12:35:27,924 - INFO - Found narration at /app/jobs/20251117_123320/voice.wav
+2025-11-17 12:35:27,925 - INFO - Final video duration computed: 6.784s
+2025-11-17 12:35:28,033 - INFO - Rendering final video to /app/jobs/20251117_123320/final_video.mp4 (fps=30)
+2025-11-17 12:38:20,161 - INFO - Final video saved: /app/jobs/20251117_123320/final_video.mp4
+2025-11-17 12:45:55,600 - INFO - Assemble started for jobdir=/app/jobs/20251117_124235
+2025-11-17 12:45:55,603 - INFO - Loaded 5 subtitle entries
+2025-11-17 12:45:55,604 - INFO - Found 5 clip files in /app/jobs/20251117_124235/clips
+2025-11-17 12:45:55,604 - INFO - Target video duration (from subtitles): 13.717
+2025-11-17 12:45:58,441 - INFO - Created segment 0 dur=3.43 clip=/app/jobs/20251117_124235/clips/fallback_1.mp4
+2025-11-17 12:45:59,913 - INFO - Created segment 1 dur=3.77 clip=/app/jobs/20251117_124235/clips/fallback_2.mp4
+2025-11-17 12:46:02,189 - INFO - Created segment 2 dur=2.06 clip=/app/jobs/20251117_124235/clips/fallback_3.mp4
+2025-11-17 12:46:04,140 - INFO - Created segment 3 dur=3.77 clip=/app/jobs/20251117_124235/clips/fallback_4.mp4
+2025-11-17 12:46:05,688 - INFO - Created segment 4 dur=0.69 clip=/app/jobs/20251117_124235/clips/scene_0.mp4
+2025-11-17 12:46:05,689 - INFO - Concatenating 5 segments
+2025-11-17 12:46:05,764 - INFO - Found narration at /app/jobs/20251117_124235/voice.wav
+2025-11-17 12:46:05,764 - INFO - Final video duration computed: 13.717s
+2025-11-17 12:46:05,828 - INFO - Rendering final video to /app/jobs/20251117_124235/final_video.mp4 (fps=30)
+2025-11-17 12:51:11,533 - INFO - Final video saved: /app/jobs/20251117_124235/final_video.mp4
+2025-11-17 13:23:29,875 - INFO - Assemble started for jobdir=/app/jobs/20251116_230235
+2025-11-17 13:23:29,875 - INFO - Loaded 5 subtitle entries
+2025-11-17 13:23:29,876 - INFO - Found 5 clip files in /app/jobs/20251116_230235/clips
+2025-11-17 13:23:29,876 - INFO - Target video duration (from subtitles): 19.051
+2025-11-17 13:23:31,359 - INFO - Created segment 0 dur=5.32 clip=/app/jobs/20251116_230235/clips/fallback_3.mp4
+2025-11-17 13:23:32,478 - INFO - Created segment 1 dur=2.24 clip=/app/jobs/20251116_230235/clips/fallback_4.mp4
+2025-11-17 13:23:34,101 - INFO - Created segment 2 dur=5.32 clip=/app/jobs/20251116_230235/clips/scene_0.mp4
+2025-11-17 13:23:35,788 - INFO - Created segment 3 dur=1.68 clip=/app/jobs/20251116_230235/clips/scene_1.mp4
+2025-11-17 13:23:37,849 - INFO - Created segment 4 dur=4.48 clip=/app/jobs/20251116_230235/clips/scene_2.mp4
+2025-11-17 13:23:37,849 - INFO - Concatenating 5 segments
+2025-11-17 13:23:37,912 - INFO - Found narration at /app/jobs/20251116_230235/voice.wav
+2025-11-17 13:23:37,912 - INFO - Final video duration computed: 19.051s
+2025-11-17 13:23:37,976 - INFO - Rendering final video to /app/jobs/20251116_230235/final_video.mp4 (fps=30)
+2025-11-17 13:27:59,355 - INFO - Final video saved: /app/jobs/20251116_230235/final_video.mp4
+2025-11-17 14:03:02,703 - INFO - Assemble started for jobdir=/app/jobs/20251117_124235
+2025-11-17 14:03:02,704 - INFO - Loaded 5 subtitle entries
+2025-11-17 14:03:02,705 - INFO - Found 3 clip files in /app/jobs/20251117_124235/clips
+2025-11-17 14:03:02,705 - INFO - Target video duration (from subtitles): 13.717
+2025-11-17 14:03:03,780 - INFO - Created segment 0 dur=3.43 clip=/app/jobs/20251117_124235/clips/clip_0.mp4
+2025-11-17 14:03:04,634 - INFO - Created segment 1 dur=3.77 clip=/app/jobs/20251117_124235/clips/clip_1.mp4
+2025-11-17 14:03:05,399 - INFO - Created segment 2 dur=2.06 clip=/app/jobs/20251117_124235/clips/clip_2.mp4
+2025-11-17 14:03:06,331 - INFO - Created segment 3 dur=3.77 clip=/app/jobs/20251117_124235/clips/clip_0.mp4
+2025-11-17 14:03:06,960 - INFO - Created segment 4 dur=0.69 clip=/app/jobs/20251117_124235/clips/clip_1.mp4
+2025-11-17 14:03:06,960 - INFO - Concatenating 5 segments
+2025-11-17 14:03:07,024 - INFO - Found narration at /app/jobs/20251117_124235/voice.wav
+2025-11-17 14:03:07,024 - INFO - Final video duration computed: 13.717s
+2025-11-17 14:03:07,087 - INFO - Rendering final video to /app/jobs/20251117_124235/final_video.mp4 (fps=30)
+2025-11-17 14:06:07,721 - INFO - Final video saved: /app/jobs/20251117_124235/final_video.mp4
+2025-11-17 16:30:56,182 - INFO - Assemble started for jobdir=/app/jobs/20251117_153116
+2025-11-17 16:30:56,184 - INFO - Loaded 7 subtitle entries
+2025-11-17 16:30:56,196 - INFO - Found 7 clip files in /app/jobs/20251117_153116/clips
+2025-11-17 16:30:56,196 - INFO - Target video duration (from subtitles): 50.500
+2025-11-17 16:30:57,967 - INFO - Created segment 0 dur=5.03 clip=/app/jobs/20251117_153116/clips/clip_0.mp4
+2025-11-17 16:30:59,570 - INFO - Created segment 1 dur=7.32 clip=/app/jobs/20251117_153116/clips/clip_1.mp4
+2025-11-17 16:31:00,448 - INFO - Created segment 2 dur=8.78 clip=/app/jobs/20251117_153116/clips/clip_2.mp4
+2025-11-17 16:31:01,424 - INFO - Created segment 3 dur=9.88 clip=/app/jobs/20251117_153116/clips/clip_3.mp4
+2025-11-17 16:31:02,406 - INFO - Created segment 4 dur=6.40 clip=/app/jobs/20251117_153116/clips/clip_4.mp4
+2025-11-17 16:31:03,215 - INFO - Created segment 5 dur=5.95 clip=/app/jobs/20251117_153116/clips/clip_5.mp4
+2025-11-17 16:31:03,982 - INFO - Created segment 6 dur=7.14 clip=/app/jobs/20251117_153116/clips/clip_6.mp4
+2025-11-17 16:31:03,983 - INFO - Concatenating 7 segments
+2025-11-17 16:31:04,094 - INFO - Found narration at /app/jobs/20251117_153116/voice.wav
+2025-11-17 16:31:04,095 - INFO - Final video duration computed: 50.500s
+2025-11-17 16:31:04,168 - INFO - Rendering final video to /app/jobs/20251117_153116/final_video.mp4 (fps=30)
+2025-11-17 16:48:13,071 - INFO - Final video saved: /app/jobs/20251117_153116/final_video.mp4
+2025-11-17 16:55:57,637 - INFO - Assemble started for jobdir=/app/jobs/20251117_153116
+2025-11-17 16:55:57,646 - INFO - Loaded 7 subtitle entries
+2025-11-17 16:55:57,654 - INFO - Found 7 clip files in /app/jobs/20251117_153116/clips
+2025-11-17 16:55:57,655 - INFO - Target video duration (from subtitles): 50.500
+2025-11-17 16:56:00,926 - INFO - Created segment 0 dur=5.03 clip=/app/jobs/20251117_153116/clips/clip_0.mp4
+2025-11-17 16:56:02,014 - INFO - Created segment 1 dur=7.32 clip=/app/jobs/20251117_153116/clips/clip_1.mp4
+2025-11-17 16:56:03,012 - INFO - Created segment 2 dur=8.78 clip=/app/jobs/20251117_153116/clips/clip_2.mp4
+2025-11-17 16:56:04,164 - INFO - Created segment 3 dur=9.88 clip=/app/jobs/20251117_153116/clips/clip_3.mp4
+2025-11-17 16:56:05,076 - INFO - Created segment 4 dur=6.40 clip=/app/jobs/20251117_153116/clips/clip_4.mp4
+2025-11-17 16:56:06,179 - INFO - Created segment 5 dur=5.95 clip=/app/jobs/20251117_153116/clips/clip_5.mp4
+2025-11-17 16:56:07,389 - INFO - Created segment 6 dur=7.14 clip=/app/jobs/20251117_153116/clips/clip_6.mp4
+2025-11-17 16:56:07,389 - INFO - Concatenating 7 segments
+2025-11-17 16:56:07,549 - INFO - Found narration at /app/jobs/20251117_153116/voice.wav
+2025-11-17 16:56:07,550 - INFO - Final video duration computed: 50.500s
+2025-11-17 16:56:07,676 - INFO - Rendering final video to /app/jobs/20251117_153116/final_video.mp4 (fps=30)
+2025-11-17 17:15:04,722 - INFO - Final video saved: /app/jobs/20251117_153116/final_video.mp4

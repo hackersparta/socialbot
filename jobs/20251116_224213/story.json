@@ -1,0 +1,23 @@
+{
+  "theme": "motivational",
+  "model": "llama-3.1-8b-instant",
+  "story": "As she stood at the edge of the cliff, the wind whipping her hair into a frenzy, Sarah felt the weight of her doubts bearing down on her. But then she remembered the words of her grandfather: 'The only way to reach the top is to take the first step.' With newfound determination, Sarah took a deep breath and began her ascent.",
+  "scenes": [
+    "cliff",
+    "wind",
+    "ascent"
+  ],
+  "title": "Take the First Step",
+  "cta": "Believe in yourself and take the first step towards your dreams.",
+  "raw_model_response": {
+    "story": "As she stood at the edge of the cliff, the wind whipping her hair into a frenzy, Sarah felt the weight of her doubts bearing down on her. But then she remembered the words of her grandfather: 'The only way to reach the top is to take the first step.' With newfound determination, Sarah took a deep breath and began her ascent.",
+    "scenes": [
+      "cliff",
+      "wind",
+      "ascent"
+    ],
+    "title": "Take the First Step",
+    "cta": "Believe in yourself and take the first step towards your dreams."
+  },
+  "created_at": "2025-11-16T22:42:13.933755Z"
+}

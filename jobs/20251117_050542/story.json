@@ -1,0 +1,23 @@
+{
+  "theme": "romantic",
+  "model": "llama-3.1-8b-instant",
+  "story": "As the clock struck midnight, a lone figure crept into the abandoned mansion. The creaking floorboards beneath their feet echoed through the empty halls. Suddenly, a faint light flickered to life, illuminating a mysterious portrait. The figure's eyes widened as they realized they were staring at their own face.",
+  "scenes": [
+    "midnight",
+    "abandoned",
+    "portrait"
+  ],
+  "title": "The Mysterious Portrait",
+  "cta": "Watch the full story on our YouTube channel",
+  "raw_model_response": {
+    "story": "As the clock struck midnight, a lone figure crept into the abandoned mansion. The creaking floorboards beneath their feet echoed through the empty halls. Suddenly, a faint light flickered to life, illuminating a mysterious portrait. The figure's eyes widened as they realized they were staring at their own face.",
+    "scenes": [
+      "midnight",
+      "abandoned",
+      "portrait"
+    ],
+    "title": "The Mysterious Portrait",
+    "cta": "Watch the full story on our YouTube channel"
+  },
+  "created_at": "2025-11-17T05:05:42.842388Z"
+}

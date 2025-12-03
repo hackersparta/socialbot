@@ -1,0 +1,23 @@
+{
+  "theme": "affiliate",
+  "model": "llama-3.1-8b-instant",
+  "story": "I just got my hands on the new Anker PowerCore 20000 portable power bank. It's a beast of a charger that can juice up my phone up to 7 times on a single charge. The build quality is solid and the compact design makes it easy to carry around. The only downside is that it's a bit pricey, but if you're always on the go, it's worth the investment.",
+  "scenes": [
+    "unboxing",
+    "usage",
+    "closeup"
+  ],
+  "title": "Anker PowerCore 20000 Review",
+  "cta": "Get yours now on Amazon!",
+  "raw_model_response": {
+    "story": "I just got my hands on the new Anker PowerCore 20000 portable power bank. It's a beast of a charger that can juice up my phone up to 7 times on a single charge. The build quality is solid and the compact design makes it easy to carry around. The only downside is that it's a bit pricey, but if you're always on the go, it's worth the investment.",
+    "scenes": [
+      "unboxing",
+      "usage",
+      "closeup"
+    ],
+    "title": "Anker PowerCore 20000 Review",
+    "cta": "Get yours now on Amazon!"
+  },
+  "created_at": "2025-11-16T22:08:35.925782Z"
+}

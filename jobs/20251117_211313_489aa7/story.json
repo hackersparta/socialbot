@@ -1,0 +1,72 @@
+{
+  "main_theme": "animals",
+  "sub_theme": "lion",
+  "language": "english",
+  "length_mode": "short",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "A majestic lion roams the savannah, its mane a fiery halo in the golden light of sunset.",
+  "scenes": [
+    "lion walking in savannah",
+    "lion resting in shade",
+    "lion looking out at sunset"
+  ],
+  "title": "Meet the King of the Savannah",
+  "cta": "Learn more about lions",
+  "visuals": {
+    "lion walking in savannah": [
+      "lion walking in grassy savannah landscape",
+      "lion walking towards camera in savannah",
+      "lion walking in savannah with acacia trees",
+      "lion walking in savannah with distant hills"
+    ],
+    "lion resting in shade": [
+      "lion resting in shade of acacia tree",
+      "lion lying down in savannah shade",
+      "lion sleeping in savannah under tree",
+      "lion relaxing in savannah shade"
+    ],
+    "lion looking out at sunset": [
+      "lion looking out at sunset in savannah",
+      "lion standing at savannah sunset",
+      "lion looking out at golden savannah sunset",
+      "lion gazing out at savannah sunset"
+    ]
+  },
+  "raw_model_response": {
+    "story": "A majestic lion roams the savannah, its mane a fiery halo in the golden light of sunset.",
+    "scenes": [
+      "lion walking in savannah",
+      "lion resting in shade",
+      "lion looking out at sunset"
+    ],
+    "title": "Meet the King of the Savannah",
+    "cta": "Learn more about lions",
+    "visuals": {
+      "lion walking in savannah": [
+        "lion walking in grassy savannah landscape",
+        "lion walking towards camera in savannah",
+        "lion walking in savannah with acacia trees",
+        "lion walking in savannah with distant hills"
+      ],
+      "lion resting in shade": [
+        "lion resting in shade of acacia tree",
+        "lion lying down in savannah shade",
+        "lion sleeping in savannah under tree",
+        "lion relaxing in savannah shade"
+      ],
+      "lion looking out at sunset": [
+        "lion looking out at sunset in savannah",
+        "lion standing at savannah sunset",
+        "lion looking out at golden savannah sunset",
+        "lion gazing out at savannah sunset"
+      ]
+    },
+    "main_theme": "animals",
+    "sub_theme": "lion",
+    "language": "english",
+    "length_mode": "short",
+    "trending_mode": false
+  },
+  "created_at": "2025-11-17T21:13:14.310985Z"
+}

@@ -1,0 +1,23 @@
+{
+  "theme": "motivational",
+  "model": "llama-3.1-8b-instant",
+  "story": "As she stood at the edge of the cliff, Sarah felt the wind whipping her hair into a frenzy. But she didn't let fear hold her back. With a deep breath, she took the first step, and then another, until she reached the top, where the breathtaking view took her breath away. She realized that the only way to reach the top was to take that first step.",
+  "scenes": [
+    "cliff",
+    "fear",
+    "victory"
+  ],
+  "title": "Take the Leap",
+  "cta": "Believe in yourself and take the first step towards your dreams.",
+  "raw_model_response": {
+    "story": "As she stood at the edge of the cliff, Sarah felt the wind whipping her hair into a frenzy. But she didn't let fear hold her back. With a deep breath, she took the first step, and then another, until she reached the top, where the breathtaking view took her breath away. She realized that the only way to reach the top was to take that first step.",
+    "scenes": [
+      "cliff",
+      "fear",
+      "victory"
+    ],
+    "title": "Take the Leap",
+    "cta": "Believe in yourself and take the first step towards your dreams."
+  },
+  "created_at": "2025-11-16T23:02:36.355435Z"
+}

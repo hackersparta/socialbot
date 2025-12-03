@@ -1,0 +1,23 @@
+{
+  "theme": "love",
+  "model": "llama-3.1-8b-instant",
+  "story": "As the clock struck midnight, a lone figure crept into the abandoned mansion. The air was thick with dust and the sound of creaking floorboards echoed through the halls. Suddenly, a faint light flickered to life, illuminating a mysterious portrait.",
+  "scenes": [
+    "midnight",
+    "abandoned",
+    "mysterious"
+  ],
+  "title": "The Midnight Portrait",
+  "cta": "Watch the full story on our YouTube channel",
+  "raw_model_response": {
+    "story": "As the clock struck midnight, a lone figure crept into the abandoned mansion. The air was thick with dust and the sound of creaking floorboards echoed through the halls. Suddenly, a faint light flickered to life, illuminating a mysterious portrait.",
+    "scenes": [
+      "midnight",
+      "abandoned",
+      "mysterious"
+    ],
+    "title": "The Midnight Portrait",
+    "cta": "Watch the full story on our YouTube channel"
+  },
+  "created_at": "2025-11-16T18:09:09.384089Z"
+}

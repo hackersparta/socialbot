@@ -1,0 +1,206 @@
+{
+  "main_theme": "product",
+  "sub_theme": "mobile",
+  "language": "english",
+  "length_mode": "medium",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "I've been using the Samsung S24 for a week now, and I'm blown away by its performance. The 6.1-inch AMOLED display is stunning, and the 4500mAh battery lasts all day. The camera is also impressive, with features like 8K video recording and a 50MP primary sensor. But what really sets it apart is its sleek design and seamless software experience. I've tried many smartphones in the past, but this one is definitely a game-changer.",
+  "scenes": [
+    "unboxing",
+    "hands holding phone",
+    "closeup camera",
+    "lifestyle shot",
+    "charging",
+    "plugging in earbuds",
+    "hands typing on phone",
+    "product in use"
+  ],
+  "title": "Samsung S24 Review",
+  "cta": "Get yours now with a 10% discount using my affiliate link!",
+  "visuals": {
+    "unboxing": [
+      "hands unboxing small tech gadget on table closeup",
+      "unboxing smartphone from box on desk",
+      "person unboxing new phone on couch",
+      "hands pulling out phone from box",
+      "unboxing samsung s24 on table",
+      "unboxing new smartphone on bed",
+      "person unboxing phone on table",
+      "hands holding unboxed phone"
+    ],
+    "hands holding phone": [
+      "hands holding smartphone in hand closeup",
+      "person holding phone in hand on couch",
+      "hands holding phone in hand on desk",
+      "hands holding new phone in hand",
+      "person holding phone in hand on bed",
+      "hands holding samsung s24 in hand",
+      "person holding phone in hand on table",
+      "hands holding phone in hand"
+    ],
+    "closeup camera": [
+      "closeup shot of smartphone camera lens",
+      "camera lens closeup on smartphone",
+      "person taking closeup photo with smartphone",
+      "closeup shot of phone camera",
+      "smartphone camera lens closeup",
+      "person taking photo with smartphone closeup",
+      "closeup shot of camera on phone",
+      "camera lens closeup on phone"
+    ],
+    "lifestyle shot": [
+      "person using smartphone on couch",
+      "person holding phone on bed",
+      "person using phone on desk",
+      "person taking photo with smartphone",
+      "person using smartphone on table",
+      "person holding phone on couch",
+      "person using phone on bed",
+      "person using smartphone on floor"
+    ],
+    "charging": [
+      "hands plugging in phone charger",
+      "person charging phone on desk",
+      "phone charging on table",
+      "hands holding phone charger",
+      "person charging phone on couch",
+      "phone charging on bed",
+      "hands plugging in phone",
+      "phone charging on floor"
+    ],
+    "plugging in earbuds": [
+      "hands plugging in earbuds into phone",
+      "person plugging in earbuds on desk",
+      "phone with earbuds plugged in",
+      "hands holding earbuds",
+      "person plugging in earbuds on couch",
+      "phone with earbuds plugged in on table",
+      "hands plugging in earbuds",
+      "phone with earbuds plugged in"
+    ],
+    "hands typing on phone": [
+      "hands typing on smartphone keyboard",
+      "person typing on phone on couch",
+      "hands typing on phone on desk",
+      "person typing on phone on bed",
+      "hands typing on samsung s24",
+      "person typing on phone on table",
+      "hands typing on phone",
+      "person typing on phone"
+    ],
+    "product in use": [
+      "person using smartphone on couch",
+      "person holding phone on bed",
+      "person using phone on desk",
+      "person taking photo with smartphone",
+      "person using smartphone on table",
+      "person holding phone on couch",
+      "person using phone on bed",
+      "person using smartphone on floor"
+    ]
+  },
+  "raw_model_response": {
+    "story": "I've been using the Samsung S24 for a week now, and I'm blown away by its performance. The 6.1-inch AMOLED display is stunning, and the 4500mAh battery lasts all day. The camera is also impressive, with features like 8K video recording and a 50MP primary sensor. But what really sets it apart is its sleek design and seamless software experience. I've tried many smartphones in the past, but this one is definitely a game-changer.",
+    "scenes": [
+      "unboxing",
+      "hands holding phone",
+      "closeup camera",
+      "lifestyle shot",
+      "charging",
+      "plugging in earbuds",
+      "hands typing on phone",
+      "product in use"
+    ],
+    "title": "Samsung S24 Review",
+    "cta": "Get yours now with a 10% discount using my affiliate link!",
+    "visuals": {
+      "unboxing": [
+        "hands unboxing small tech gadget on table closeup",
+        "unboxing smartphone from box on desk",
+        "person unboxing new phone on couch",
+        "hands pulling out phone from box",
+        "unboxing samsung s24 on table",
+        "unboxing new smartphone on bed",
+        "person unboxing phone on table",
+        "hands holding unboxed phone"
+      ],
+      "hands holding phone": [
+        "hands holding smartphone in hand closeup",
+        "person holding phone in hand on couch",
+        "hands holding phone in hand on desk",
+        "hands holding new phone in hand",
+        "person holding phone in hand on bed",
+        "hands holding samsung s24 in hand",
+        "person holding phone in hand on table",
+        "hands holding phone in hand"
+      ],
+      "closeup camera": [
+        "closeup shot of smartphone camera lens",
+        "camera lens closeup on smartphone",
+        "person taking closeup photo with smartphone",
+        "closeup shot of phone camera",
+        "smartphone camera lens closeup",
+        "person taking photo with smartphone closeup",
+        "closeup shot of camera on phone",
+        "camera lens closeup on phone"
+      ],
+      "lifestyle shot": [
+        "person using smartphone on couch",
+        "person holding phone on bed",
+        "person using phone on desk",
+        "person taking photo with smartphone",
+        "person using smartphone on table",
+        "person holding phone on couch",
+        "person using phone on bed",
+        "person using smartphone on floor"
+      ],
+      "charging": [
+        "hands plugging in phone charger",
+        "person charging phone on desk",
+        "phone charging on table",
+        "hands holding phone charger",
+        "person charging phone on couch",
+        "phone charging on bed",
+        "hands plugging in phone",
+        "phone charging on floor"
+      ],
+      "plugging in earbuds": [
+        "hands plugging in earbuds into phone",
+        "person plugging in earbuds on desk",
+        "phone with earbuds plugged in",
+        "hands holding earbuds",
+        "person plugging in earbuds on couch",
+        "phone with earbuds plugged in on table",
+        "hands plugging in earbuds",
+        "phone with earbuds plugged in"
+      ],
+      "hands typing on phone": [
+        "hands typing on smartphone keyboard",
+        "person typing on phone on couch",
+        "hands typing on phone on desk",
+        "person typing on phone on bed",
+        "hands typing on samsung s24",
+        "person typing on phone on table",
+        "hands typing on phone",
+        "person typing on phone"
+      ],
+      "product in use": [
+        "person using smartphone on couch",
+        "person holding phone on bed",
+        "person using phone on desk",
+        "person taking photo with smartphone",
+        "person using smartphone on table",
+        "person holding phone on couch",
+        "person using phone on bed",
+        "person using smartphone on floor"
+      ]
+    },
+    "main_theme": "product",
+    "sub_theme": "mobile",
+    "language": "english",
+    "length_mode": "medium",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-17T21:19:09.449321Z"
+}

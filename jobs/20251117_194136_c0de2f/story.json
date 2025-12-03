@@ -1,0 +1,162 @@
+{
+  "main_theme": "product",
+  "sub_theme": "apple 17 pro",
+  "language": "english",
+  "length_mode": "medium",
+  "trending_mode": false,
+  "model": "llama-3.1-8b-instant",
+  "story": "The Apple 17 Pro camera is a game-changer. With its advanced quad-camera setup and powerful A17 Bionic chip, you can capture stunning photos and videos. But how does it perform in real-world scenarios? I put the camera through its paces, testing its low-light capabilities, portrait mode, and video recording. The results are impressive, but is it worth the hefty price tag?",
+  "scenes": [
+    "unboxing",
+    "camera_features",
+    "low_light_testing",
+    "portrait_mode",
+    "video_recording",
+    "lifestyle_use"
+  ],
+  "title": "Apple 17 Pro Camera Review",
+  "cta": "Buy now and experience the power of Apple's latest camera technology!",
+  "visuals": {
+    "unboxing": [
+      "hands unboxing apple 17 pro on table closeup",
+      "apple 17 pro box contents on table",
+      "hands holding apple 17 pro in hand",
+      "apple 17 pro front and back views on table",
+      "apple 17 pro camera module closeup",
+      "apple 17 pro charging cable and adapter",
+      "apple 17 pro quick start guide on table",
+      "apple 17 pro packaging materials on table"
+    ],
+    "camera_features": [
+      "apple 17 pro camera module closeup",
+      "apple 17 pro quad-camera setup on table",
+      "apple 17 pro camera app interface on screen",
+      "apple 17 pro camera settings menu on screen",
+      "apple 17 pro camera modes on screen",
+      "apple 17 pro camera features on screen",
+      "apple 17 pro camera specs on screen",
+      "apple 17 pro camera comparison on screen"
+    ],
+    "low_light_testing": [
+      "hands holding apple 17 pro in low light",
+      "apple 17 pro camera module in low light",
+      "low light scene with apple 17 pro camera",
+      "apple 17 pro camera low light mode on screen",
+      "apple 17 pro camera low light settings on screen",
+      "apple 17 pro camera low light results on screen",
+      "apple 17 pro camera low light comparison on screen",
+      "hands holding apple 17 pro in dark room"
+    ],
+    "portrait_mode": [
+      "hands holding apple 17 pro in portrait mode",
+      "apple 17 pro camera module in portrait mode",
+      "portrait mode scene with apple 17 pro camera",
+      "apple 17 pro camera portrait mode on screen",
+      "apple 17 pro camera portrait mode settings on screen",
+      "apple 17 pro camera portrait mode results on screen",
+      "apple 17 pro camera portrait mode comparison on screen",
+      "hands holding apple 17 pro in bokeh mode"
+    ],
+    "video_recording": [
+      "hands holding apple 17 pro for video recording",
+      "apple 17 pro camera module for video recording",
+      "video recording scene with apple 17 pro camera",
+      "apple 17 pro camera video recording mode on screen",
+      "apple 17 pro camera video recording settings on screen",
+      "apple 17 pro camera video recording results on screen",
+      "apple 17 pro camera video recording comparison on screen",
+      "hands holding apple 17 pro for slow-motion video"
+    ],
+    "lifestyle_use": [
+      "hands holding apple 17 pro in everyday life",
+      "apple 17 pro camera module in everyday life",
+      "lifestyle scene with apple 17 pro camera",
+      "apple 17 pro camera in vlog mode on screen",
+      "apple 17 pro camera in selfie mode on screen",
+      "apple 17 pro camera in night mode on screen",
+      "apple 17 pro camera in landscape mode on screen",
+      "hands holding apple 17 pro in outdoor scene"
+    ]
+  },
+  "raw_model_response": {
+    "story": "The Apple 17 Pro camera is a game-changer. With its advanced quad-camera setup and powerful A17 Bionic chip, you can capture stunning photos and videos. But how does it perform in real-world scenarios? I put the camera through its paces, testing its low-light capabilities, portrait mode, and video recording. The results are impressive, but is it worth the hefty price tag?",
+    "scenes": [
+      "unboxing",
+      "camera_features",
+      "low_light_testing",
+      "portrait_mode",
+      "video_recording",
+      "lifestyle_use"
+    ],
+    "title": "Apple 17 Pro Camera Review",
+    "cta": "Buy now and experience the power of Apple's latest camera technology!",
+    "visuals": {
+      "unboxing": [
+        "hands unboxing apple 17 pro on table closeup",
+        "apple 17 pro box contents on table",
+        "hands holding apple 17 pro in hand",
+        "apple 17 pro front and back views on table",
+        "apple 17 pro camera module closeup",
+        "apple 17 pro charging cable and adapter",
+        "apple 17 pro quick start guide on table",
+        "apple 17 pro packaging materials on table"
+      ],
+      "camera_features": [
+        "apple 17 pro camera module closeup",
+        "apple 17 pro quad-camera setup on table",
+        "apple 17 pro camera app interface on screen",
+        "apple 17 pro camera settings menu on screen",
+        "apple 17 pro camera modes on screen",
+        "apple 17 pro camera features on screen",
+        "apple 17 pro camera specs on screen",
+        "apple 17 pro camera comparison on screen"
+      ],
+      "low_light_testing": [
+        "hands holding apple 17 pro in low light",
+        "apple 17 pro camera module in low light",
+        "low light scene with apple 17 pro camera",
+        "apple 17 pro camera low light mode on screen",
+        "apple 17 pro camera low light settings on screen",
+        "apple 17 pro camera low light results on screen",
+        "apple 17 pro camera low light comparison on screen",
+        "hands holding apple 17 pro in dark room"
+      ],
+      "portrait_mode": [
+        "hands holding apple 17 pro in portrait mode",
+        "apple 17 pro camera module in portrait mode",
+        "portrait mode scene with apple 17 pro camera",
+        "apple 17 pro camera portrait mode on screen",
+        "apple 17 pro camera portrait mode settings on screen",
+        "apple 17 pro camera portrait mode results on screen",
+        "apple 17 pro camera portrait mode comparison on screen",
+        "hands holding apple 17 pro in bokeh mode"
+      ],
+      "video_recording": [
+        "hands holding apple 17 pro for video recording",
+        "apple 17 pro camera module for video recording",
+        "video recording scene with apple 17 pro camera",
+        "apple 17 pro camera video recording mode on screen",
+        "apple 17 pro camera video recording settings on screen",
+        "apple 17 pro camera video recording results on screen",
+        "apple 17 pro camera video recording comparison on screen",
+        "hands holding apple 17 pro for slow-motion video"
+      ],
+      "lifestyle_use": [
+        "hands holding apple 17 pro in everyday life",
+        "apple 17 pro camera module in everyday life",
+        "lifestyle scene with apple 17 pro camera",
+        "apple 17 pro camera in vlog mode on screen",
+        "apple 17 pro camera in selfie mode on screen",
+        "apple 17 pro camera in night mode on screen",
+        "apple 17 pro camera in landscape mode on screen",
+        "hands holding apple 17 pro in outdoor scene"
+      ]
+    },
+    "main_theme": "product",
+    "sub_theme": "apple 17 pro",
+    "language": "english",
+    "length_mode": "medium",
+    "trending_mode": true
+  },
+  "created_at": "2025-11-17T19:41:37.981666Z"
+}

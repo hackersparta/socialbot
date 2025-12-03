@@ -1,0 +1,58 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 5.736,
+    "text": "Facebook's latest algorithm update aims to reduce misinformation",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 1,
+    "start": 5.736,
+    "end": 11.471,
+    "text": "and promote high-quality content. The update will prioritize",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 2,
+    "start": 11.471,
+    "end": 16.57,
+    "text": "posts from trusted sources and reduce the visibility",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 3,
+    "start": 16.57,
+    "end": 21.668,
+    "text": "of posts that contain false information. This change",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 4,
+    "start": 21.668,
+    "end": 27.404,
+    "text": "is part of Facebook's ongoing efforts to improve",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 5,
+    "start": 27.404,
+    "end": 32.502,
+    "text": "the user experience and combat the spread of",
+    "style": "tiktok_bold",
+    "font_size": 64
+  },
+  {
+    "index": 6,
+    "start": 32.502,
+    "end": 33.302,
+    "text": "misinformation.",
+    "style": "tiktok_bold",
+    "font_size": 64
+  }
+]

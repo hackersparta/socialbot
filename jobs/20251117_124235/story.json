@@ -1,0 +1,23 @@
+{
+  "theme": "affiliate",
+  "model": "llama-3.1-8b-instant",
+  "story": "I'm obsessed with the new portable power bank from Anker! It's compact, lightweight, and charges my phone up to 3 times. The 20,000mAh battery life is insane. I've taken it on the go and it's been a lifesaver. Highly recommend!",
+  "scenes": [
+    "unboxing",
+    "usage",
+    "closeup"
+  ],
+  "title": "Anker Portable Power Bank Review",
+  "cta": "Get yours now on Amazon!",
+  "raw_model_response": {
+    "story": "I'm obsessed with the new portable power bank from Anker! It's compact, lightweight, and charges my phone up to 3 times. The 20,000mAh battery life is insane. I've taken it on the go and it's been a lifesaver. Highly recommend!",
+    "scenes": [
+      "unboxing",
+      "usage",
+      "closeup"
+    ],
+    "title": "Anker Portable Power Bank Review",
+    "cta": "Get yours now on Amazon!"
+  },
+  "created_at": "2025-11-17T12:42:35.927919Z"
+}
